@@ -14,6 +14,9 @@ Cost per accepted task is the total cost of a coding-agent workflow divided by t
 - Hypothetical scenario across 40 attempts: US$ 25.39 for a US$ 20 subscription (34 accepted, 25 human minutes per attempt), US$ 22.50 for a US$ 100 subscription (36 accepted, 21 minutes), and US$ 28.67 for a lower-cost API route (33 accepted, 28 minutes). The post states these are illustrative inputs, not measurements ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - The post's pilot method fixes the starting state, acceptance criteria, and budget, keeps hidden tests in a separate runner, and re-runs a subset with a new requirement after the first delivery ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - If the team cannot log everything, the post suggests exporting invoices, metering each task family, and marking interrupted or abandoned sessions ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
+- The autonomy post uses the same cost structure, with all costs including failed and human-assisted cases in the numerator, but counts verified resolutions in the denominator instead of accepted tasks ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+
+> Maintainer note: The two posts define success differently, so their per-unit figures are not comparable. The autonomy post's USD 3 per verified resolution is a hypothetical example. See [[concepts/verified-outcome-measurement]].
 
 ## Tensions and open questions
 
@@ -32,3 +35,5 @@ Cost per accepted task is the total cost of a coding-agent workflow divided by t
 - [[concepts/developer-intervention-points]]
 - [[concepts/approval-evidence]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[concepts/verified-outcome-measurement]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

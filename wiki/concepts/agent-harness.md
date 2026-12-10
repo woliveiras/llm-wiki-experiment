@@ -13,6 +13,7 @@ An agent harness is the layer around a model that adds context, tools, permissio
 - Spotify reported a 90% reduction in bulk-context token reads with a Claude Code worker, but the worker also consumed inference and could miss concurrency problems ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - Context files and generic retrieval can increase inference cost. A short, verified specification can be cheaper to reason about than a large set of maps ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - A benchmark can show that a model and harness perform well on its tests, but it cannot show the cost of an accepted task in a particular repository ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
+- The autonomy post defines the harness as the application code around the model. It assembles state, invokes the model, enforces budgets, executes permitted actions, and records results. It also keeps pending approvals outside the active run ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
 
 ## Tensions and open questions
 
@@ -27,3 +28,5 @@ An agent harness is the layer around a model that adds context, tools, permissio
 - [[concepts/approval-policy]]
 - [[tools/codex]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]
+- [[concepts/idempotent-retry]]

@@ -47,6 +47,7 @@ A Codex sandbox is not a label on the repository or on the agent session. It is 
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]. The host-sandbox model that this post applies to Codex. (Maintainer note: my synthesis. The earlier post names Codex as its example and links here; the Codex mechanism is described only in this post.)
 - [[posts/human-approval-agent-workflows-evidence]]. Both posts are about controls on what an agent can do. This post separates an authorization decision from the OS boundary, which the approval post does not discuss. (Maintainer note: my synthesis.)
 - The post links to `/posts/coding-agent-execution-boundaries/`, which is not in the wiki.
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]. Both posts separate what a process may do from what it may do after approval. The autonomy post's "authority" is a different term from the Codex post's. (Maintainer note: my synthesis.)
 
 > Maintainer note: The post's Codex mechanism rests on its own account. The Bolin article and the OpenAI docs are listed in the references, but the body does not link them, so which claim each one supports is my inference from topic. I did not fetch or verify them, because web access was not permitted in this operation.
 

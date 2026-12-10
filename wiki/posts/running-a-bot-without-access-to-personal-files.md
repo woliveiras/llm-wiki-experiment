@@ -43,6 +43,7 @@ An agent's access is set by what it can reach, not by what the task description 
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]. The earlier post follows a file read through several isolation layers. This post applies the same resource-by-resource check to one assistant and one task. (Maintainer note: my synthesis. The post links to the earlier one, but the two do not share a reference list.)
 - [[posts/how-codex-sandboxes-local-commands]]. Both posts separate what a process is allowed to do from what the surrounding setup exposes. This post covers accounts and model providers, which the Codex post does not discuss. (Maintainer note: my synthesis.)
 - [[posts/human-approval-agent-workflows-evidence]]. Both posts ask what a human approval shows. This post's example is an approval to send mail, which the approval post does not cover. (Maintainer note: my synthesis.)
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]. Both posts tie an agent's reach to the accounts and credentials it holds, and route outbound actions through approval. (Maintainer note: my synthesis.)
 
 > Maintainer note: The body has no inline external links. The OWASP, OpenBot, and Lima references are listed at the end. Mapping each to a claim is my inference from topic, and the source pages say so. I did not fetch any of them, because web access was not permitted in this operation.
 

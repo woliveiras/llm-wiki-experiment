@@ -11,6 +11,7 @@ The practice of granting a sandboxed process only the specific resources it need
 - Broad host access would satisfy all three requirements at once, but every other command launched with that profile would also gain them ([[posts/how-codex-sandboxes-local-commands]]).
 - Widening access should follow the resource, not the error message ([[posts/how-codex-sandboxes-local-commands]]).
 - The post recommends comparing a failing process with the same process outside the sandbox only when that comparison is safe and authorized ([[posts/how-codex-sandboxes-local-commands]]).
+- The autonomy post applies the same idea to business actions. Authorization is checked in the service that owns the record or commits the action, using the authenticated identity and the actual resource ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
 
 ## Tensions and open questions
 
@@ -31,3 +32,5 @@ The practice of granting a sandboxed process only the specific resources it need
 - [[concepts/indirect-prompt-injection]]
 - [[posts/how-codex-sandboxes-local-commands]]
 - [[posts/running-a-bot-without-access-to-personal-files]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]
+- [[concepts/delegation-contract]]

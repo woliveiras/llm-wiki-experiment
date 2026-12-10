@@ -5,6 +5,7 @@ Catalog of every wiki page. Read this first.
 ## Posts
 
 - [[posts/how-codex-sandboxes-local-commands]] — Post separating Codex's permission profile, approval policy, and platform backend, and the processes a command's sandbox does not cover (2026-11-23)
+- [[posts/how-much-autonomy-should-an-ai-agent-have]] — Post defining agent autonomy by decision, with a delegation contract, runtime checks, and verified-outcome measures (2026-12-10)
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] — Post following a file read through a host sandbox, Linux container, gVisor, and microVM (2026-11-23)
 - [[posts/human-approval-agent-workflows-evidence]] — Post on what recent studies show about human approval in agent workflows (2026-10-22)
 - [[posts/running-a-bot-without-access-to-personal-files]] — Post on giving a bot one file, a Lima VM, and no personal accounts, with checks on each route back to the host (2026-11-28)
@@ -12,16 +13,19 @@ Catalog of every wiki page. Read this first.
 
 ## Concepts
 
-- [[concepts/ambient-account-access]] — Authority an agent inherits from signed-in sessions, tokens, and forwarded credentials
+- [[concepts/agent-autonomy]] — Autonomy as decisions an agent may make under application-enforced authority, separate from capability
 - [[concepts/agent-harness]] — Model, harness, and subscription are separate; the harness can change results for the same model
+- [[concepts/ambient-account-access]] — Authority an agent inherits from signed-in sessions, tokens, and forwarded credentials
 - [[concepts/approval-evidence]] — An approval records a decision, not the evidence the approver checked
 - [[concepts/approval-policy]] — Decides whether an action is authorized now; separate from the OS sandbox
 - [[concepts/automated-review]] — Using a model or agent to review or escalate other agents' actions
 - [[concepts/cost-per-accepted-task]] — Total workflow cost divided by accepted tasks, counting failed attempts and human review
+- [[concepts/delegation-contract]] — Written scope, actions, approval, evidence, limits, and stop conditions that the application enforces
 - [[concepts/developer-intervention-points]] — Workflow stages where a developer can examine evidence or decide
 - [[concepts/execution-authority-accountability]] — Separating who executes, who has authority, and who is accountable
 - [[concepts/execution-boundary-scope]] — Which processes a sandbox policy covers; repository state can carry effects across processes
 - [[concepts/human-oversight-strategies]] — Approval for every action, risk-based escalation, and plan approval
+- [[concepts/idempotent-retry]] — Retrying an external action under the original operation's identity so a repeat creates no second effect
 - [[concepts/indirect-prompt-injection]] — Instructions in content an agent reads can change its next action
 - [[concepts/least-privilege-boundary]] — Grant a sandboxed process only the specific resources it needs, found from the process and resource
 - [[concepts/linux-container-isolation]] — Containers share the host kernel; namespaces, mounts, and filters change the view
@@ -34,6 +38,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/review-habituation]] — Repeated review leading to more approvals and fewer comments
 - [[concepts/risk-based-escalation]] — Agent proceeds within boundaries and calls a person only for flagged actions
 - [[concepts/userspace-kernel]] — An application kernel in user space that intercepts system calls before the host kernel
+- [[concepts/verified-outcome-measurement]] — Grading agent work against the system of record over all in-scope requests
 
 ## Tools
 
@@ -54,6 +59,8 @@ Catalog of every wiki page. Read this first.
 ## Sources
 
 - [[sources/agache-2020-firecracker]] — Agache et al., "Firecracker: Lightweight Virtualization for Serverless Applications" (NSDI '20, 2020)
+- [[sources/anthropic-building-effective-agents]] — Anthropic, "Building effective AI agents" (Engineering article, 2024-12-19)
+- [[sources/anthropic-demystifying-evals-2026]] — Anthropic, "Demystifying evals for AI agents" (Engineering article, 2026-01-09)
 - [[sources/anthropic-plans-docs]] — Anthropic, Claude plans and Claude Code documentation (product docs, accessed 2026-11-25)
 - [[sources/becker-2025-measuring-early-2025-ai-productivity]] — Becker et al., arXiv 2507.09089v2: early-2025 AI and experienced developer productivity (preprint, revised 2025-07-25)
 - [[sources/bolin-2026-inside-codex-sandbox]] — Bolin, "Inside the Codex sandbox" (OpenAI engineering article, 2026-11-18)
@@ -62,6 +69,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/cursor-pricing-docs]] — Cursor, pricing and models documentation (product docs, accessed 2026-11-25)
 - [[sources/docker-desktop-networking]] — Docker, "Networking on Docker Desktop" (documentation, date not listed)
 - [[sources/docker-engine-security]] — Docker, "Docker Engine security" (documentation, date not listed)
+- [[sources/featonby-2021-idempotent-apis]] — Featonby, "Making retries safe with idempotent APIs" (Amazon Builders' Library, 2021-01-15)
 - [[sources/firecracker-design]] — Firecracker project, "Firecracker Design" (design documentation, date not listed)
 - [[sources/gemini-cli-antigravity-transition-2026]] — Lyalin and Mullen, Google Developers Blog: Gemini CLI transition (2026-05-19)
 - [[sources/github-copilot-plans-docs]] — GitHub, Copilot plans and billing documentation (product docs, accessed 2026-11-25)
@@ -84,8 +92,10 @@ Catalog of every wiki page. Read this first.
 - [[sources/opencode-docs]] — OpenCode, intro, Go, and providers documentation (product docs, accessed 2026-11-25)
 - [[sources/owasp-llm01-prompt-injection]] — OWASP, LLM01:2025 Prompt Injection (2025 edition)
 - [[sources/owasp-llm06-excessive-agency]] — OWASP, LLM06:2025 Excessive Agency (2025 edition)
+- [[sources/parasuraman-2000-types-and-levels-automation]] — Parasuraman, Sheridan, and Wickens, types and levels of automation (IEEE SMC-A, 2000)
 - [[sources/park-2026-the-work-behind-delegation]] — Park et al., arXiv 2609.24234 (under review): work behind delegating to coding agents
 - [[sources/trebacz-2026-auto-review-agent-actions]] — OpenAI, "Auto-review of agent actions without synchronous human oversight" (2026-04-30)
 - [[sources/willison-2025-parallel-coding-agents]] — Willison, "Embracing the parallel coding agent lifestyle" (practitioner account, 2025-10-05)
 - [[sources/yan-2026-user-authored-permission-policies]] — Yan, arXiv 2608.27443: user-authored permission policies for agents
+- [[sources/yao-2025-tau-bench]] — Yao et al., "τ-bench" (ICLR 2025 proceedings)
 - [[sources/yu-2026-habituation-at-the-gate]] — Yu et al., arXiv 2606.22721 (accepted at KDD 2026 SE 3.0 workshop): habituation in agent code review

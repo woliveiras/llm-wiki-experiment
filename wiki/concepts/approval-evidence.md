@@ -12,6 +12,9 @@ The point that an approval records a decision but not what the approver checked 
 - Approved pull requests and time to integration do not answer questions about quality or effort ([[posts/human-approval-agent-workflows-evidence]]).
 - Approval by another agent does not by itself show that a fix is safe ([[posts/human-approval-agent-workflows-evidence]]).
 - For sending mail from an agent, the post says an approval should show the recipient and the attachment. A general prompt to approve "finish reconciling expenses" does not show either ([[posts/running-a-bot-without-access-to-personal-files]]). See [[concepts/indirect-prompt-injection]].
+- The autonomy post binds an approval to the exact proposal (order, amount, currency) and checks it again against current permissions and payment state when the run resumes ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+
+> Maintainer note: The autonomy post's requirement covers what an approval names and how it is rechecked. It does not say what else an approver should check. See [[concepts/delegation-contract]].
 
 ## Tensions and open questions
 
@@ -26,3 +29,5 @@ The point that an approval records a decision but not what the approver checked 
 - [[concepts/developer-intervention-points]]
 - [[concepts/automated-review]]
 - [[concepts/cost-per-accepted-task]]. Maintainer note: my synthesis. The cost post defines an accepted task as one that remains maintainable, which depends on the evidence behind each acceptance.
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]
+- [[concepts/verified-outcome-measurement]]

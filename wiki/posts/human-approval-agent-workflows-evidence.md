@@ -45,6 +45,7 @@ No product or tool is named as a subject. The post refers to "computer-use agent
 - The post links to an earlier blog article, `/posts/code-review-in-the-ai-era-we-need-to-change/`, which is not in the wiki.
 - [[posts/how-codex-sandboxes-local-commands]]. Both posts are about controls on agent actions. The Codex post separates a per-action authorization decision (approval policy) from the OS boundary (profile and backend), which this post does not discuss. (Maintainer note: my synthesis.)
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]. Both posts argue that an accepted or completed agent action is not the same as a good outcome. This one measures the human review and rework cost of that gap for buying decisions. (Maintainer note: my synthesis; the cost post does not cite the approval studies.)
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]. The autonomy post gives design rules for approval and autonomy without new studies. (Maintainer note: my synthesis.)
 
 > Maintainer note: The post mixes a controlled navigation experiment, a simulated personal-task study, observational pull-request data, and two industry sources. The post itself says these are not equivalent. The concept pages keep that separation.
 

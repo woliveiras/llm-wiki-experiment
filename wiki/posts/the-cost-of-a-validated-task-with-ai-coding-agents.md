@@ -48,6 +48,7 @@ A subscription should be compared by the cost of a task that is accepted and rem
 
 - [[posts/human-approval-agent-workflows-evidence]]. Both posts argue that a finished agent action is not the same as a trustworthy outcome. This post measures that gap in cost terms, the other in review terms. (Maintainer note: my synthesis; the post does not link to it.)
 - [[posts/how-codex-sandboxes-local-commands]]. The post links to it when it mentions Codex sandboxing. The post does not discuss the sandbox mechanism itself.
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]. The autonomy post also counts human review and failed attempts, but defines success as independently verified resolution. (Maintainer note: my synthesis. Figures are not comparable.)
 
 > Maintainer note: The file slug and the frontmatter title differ. The slug is `the-cost-of-a-validated-task-with-ai-coding-agents`; the title is "Which AI Coding Tool Should You Pay For?". The wiki uses the slug as the page name.
 

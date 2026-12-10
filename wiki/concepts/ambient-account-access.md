@@ -26,3 +26,5 @@ The permissions an agent inherits from signed-in browser sessions, API tokens, a
 - [[concepts/resource-exposure]]
 - [[concepts/provider-data-disclosure]]
 - [[posts/running-a-bot-without-access-to-personal-files]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]
+- [[concepts/delegation-contract]]

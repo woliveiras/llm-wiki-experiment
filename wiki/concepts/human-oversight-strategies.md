@@ -16,6 +16,9 @@ The ways a workflow brings a person into an agent's actions: approving every act
 - In Yan, 81.4% of user-defined rules chose "ask", which suggests many participants preferred to be consulted ([[sources/yan-2026-user-authored-permission-policies]], [[posts/human-approval-agent-workflows-evidence]]).
 - The post frames the studies' tasks (navigation, simulated personal tasks, pull requests) as differing from software development approvals, so the results should not be assumed to transfer to coding agents ([[posts/human-approval-agent-workflows-evidence]]).
 - Anthropic telemetry associates more experience using agents with more automatic approvals and more interruptions. The post says this does not show which policy yields better outcomes ([[sources/mccain-2026-measuring-agent-autonomy]], [[posts/human-approval-agent-workflows-evidence]]).
+- The autonomy post advises placing approval where the approver's information can change the decision, and not on reads that are easy to verify. It gives no measured comparison for that rule, so it is a design judgment ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+
+> Maintainer note: The autonomy post's placement rule is not one of the studies above. The closest result is Chen et al.'s tie between approval for every action and escalation, which neither supports nor rejects that rule. See [[concepts/delegation-contract]].
 
 ## Tensions and open questions
 
@@ -31,3 +34,6 @@ The ways a workflow brings a person into an agent's actions: approving every act
 - [[concepts/review-habituation]]
 - [[concepts/developer-intervention-points]]
 - [[posts/human-approval-agent-workflows-evidence]]
+- [[concepts/agent-autonomy]]
+- [[concepts/delegation-contract]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]
