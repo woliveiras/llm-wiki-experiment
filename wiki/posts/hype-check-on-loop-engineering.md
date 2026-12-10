@@ -33,6 +33,7 @@ Loop engineering names a real shift: engineers design the system around a coding
 - [[concepts/closed-and-open-loops]]
 - [[concepts/safe-execution]]
 - [[concepts/loop-failure-modes]]
+- [[concepts/comprehension-debt]] (named as one of the six proposed metrics)
 - [[tools/geremmyas]] (repository the post names for its example loops)
 
 ## External sources cited
@@ -58,4 +59,5 @@ Loop engineering names a real shift: engineers design the system around a coding
 
 ## Related posts
 
-- None ingested yet. The post links to `/posts/code-review-in-the-ai-era-we-need-to-change/`, which is not in the wiki and was not ingested.
+- [[posts/your-code-looks-professional-can-you-explain-it]]. Shares the comprehension-debt concern. The hype check lists it as a loop metric; this post treats it as an individual diagnostic.
+- The post links to `/posts/code-review-in-the-ai-era-we-need-to-change/`, which is not in the wiki and was not ingested.
