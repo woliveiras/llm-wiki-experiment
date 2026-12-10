@@ -11,6 +11,7 @@ The post does not describe Claude Code directly. It cites Anthropic documentatio
 - Mentioned in passing: could the author debug a system during an incident while Claude Code is offline? ([[posts/your-code-looks-professional-can-you-explain-it]])
 - The post lists "Codex, Claude, Pi, and OpenCode" as adding internal architecture and failure modes; the harness determines what they see and do. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The code cleanliness study ran Claude Sonnet 4.6 in Claude Code; CodeCompass ran Claude Sonnet 4.5 through Claude Code. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- The navigable-code post describes the cleanliness study's 660 trials as Claude Code runs with Claude Sonnet 4.6. ([[posts/writing-code-coding-agents-can-navigate]])
 
 ## Version-specific claims
 
@@ -31,3 +32,4 @@ The post does not describe Claude Code directly. It cites Anthropic documentatio
 - [[sources/trivedi-code-cleanliness]]
 - [[sources/paipuru-codecompass]]
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
+- [[posts/writing-code-coding-agents-can-navigate]]

@@ -29,3 +29,4 @@ The post's principle: "a prompt can describe a workflow; it cannot prove that th
 - [[sources/paipuru-codecompass]]
 - [[sources/claude-code-hooks-guide]]
 - [[sources/openai-codex-hooks]]
+- [[concepts/hidden-dependency]]

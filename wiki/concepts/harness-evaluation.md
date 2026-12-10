@@ -14,6 +14,7 @@ A harness should not accumulate prompts, agents, tools, and gates without measur
 - In the cleanliness study, the most expensive of ten repeated runs typically used about 2.5 times the input tokens of the cheapest. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Evaluate repeated runs, report distributions, pair comparisons by task, report cost with correctness, and define outlier handling in advance. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Tokens are a resource measure, not money; financial cost also depends on pricing, caching, model, queueing, and infrastructure. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- A companion post cites the same token study to argue avoidable navigation is worth removing, while noting it does not show navigable code removes variance. ([[posts/writing-code-coding-agents-can-navigate]])
 
 ## Tensions and open questions
 
@@ -30,3 +31,4 @@ A harness should not accumulate prompts, agents, tools, and gates without measur
 - [[concepts/repository-navigation]]
 - [[sources/bai-ai-agents-spend-money]]
 - [[sources/trivedi-code-cleanliness]]
+- [[posts/writing-code-coding-agents-can-navigate]]

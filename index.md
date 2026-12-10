@@ -7,6 +7,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — A research synthesis (2026-08-04) proposing a coding-agent harness architecture built on navigation maps, executable controls, independent oracles, telemetry, and longitudinal evaluation.
 - [[posts/hype-check-on-loop-engineering]] — A hype check (2026-06-14) that treats loop engineering as a real but evolutionary shift toward designing control systems around coding agents.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — A guided tour (2026-07-23) of the layers behind `uv run fastapi dev`: uv, the FastAPI CLI, Uvicorn, ASGI, and auto-reload.
+- [[posts/writing-code-coding-agents-can-navigate]] — A guide (2026-08-05) arguing navigable code lowers agent tokens and revisits but not correctness, with rules for names, boundaries, wiring, and review.
 - [[posts/your-code-looks-professional-can-you-explain-it]] — A post (2026-07-21) arguing AI-generated code can look mature while its author cannot explain it, with five questions to test your command of a system.
 
 ## Concepts
@@ -25,8 +26,10 @@ Catalog of every wiki page. Read this first.
 - [[concepts/context-engineering]] — Context engineering is choosing what information an agent receives on each step.
 - [[concepts/development-vs-production-server]] — The dev server optimizes for fast feedback; production optimizes for stability and predictable operation.
 - [[concepts/diff-coverage]] — Diff coverage measures whether tests execute the lines a patch changed; it reveals unexercised changes but cannot judge assertions.
+- [[concepts/discoverable-boundary]] — A discoverable boundary is an extracted unit that owns a searchable concept, not a split made only to shorten code.
 - [[concepts/executable-controls]] — Executable controls enforce critical workflow steps through the harness instead of relying on written instructions.
 - [[concepts/harness-evaluation]] — Harness evaluation measures each harness component with ablations, stratified metrics, and repeated runs.
+- [[concepts/hidden-dependency]] — A hidden dependency is a structural relationship a change must follow that shares no vocabulary with the task (the Navigation Paradox).
 - [[concepts/illusion-of-explanatory-depth]] — Believing you understand a mechanism in more depth than you do, until you try to explain it.
 - [[concepts/illusion-of-sophistication]] — Reading the signals of engineering maturity in AI-generated code as evidence that someone understands it.
 - [[concepts/import-string]] — An import string such as `main:app` tells an ASGI server which module and object to load.
@@ -42,6 +45,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/prompt-injection]] — Prompt injection is an attack in which untrusted content steers an agent into actions its user did not intend.
 - [[concepts/proportional-verification]] — Proportional verification scales verification layers to a change's risk.
 - [[concepts/repository-navigation]] — Repository navigation is how an agent discovers the change surface through names, search, retrieval, and structural tools.
+- [[concepts/smallest-coherent-change]] — The smallest coherent change puts required behavior behind the right existing boundary without adjacent cleanup or speculative abstraction.
 - [[concepts/spec-driven-development]] — Spec Driven Development is the spec-first workflow from the author's book Hands-on Coding Assistants.
 - [[concepts/structural-erosion]] — Structural erosion is complexity accumulating in already-complex code across successive agent patches.
 - [[concepts/subagent]] — A subagent is a specialized agent used for a narrow role inside a larger task.

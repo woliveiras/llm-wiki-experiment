@@ -9,6 +9,7 @@ The post does not describe the benchmark itself. It reports that the agent-gener
 - With mini-SWE-agent, six models showed test-writing rates unrelated to resolution within each model. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - At least one semantic variant of the reference patch survived the original regression suite in 77.0% of instances; augmenting the suites lowered ten agents' resolved rates by 4.2 to 9.0 points and changed leaderboard order. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Token use on the same task varied up to 30 times across runs (OpenHands, four runs per problem). ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- The navigable-code post cites the token study's SWE-bench Verified setup (eight frontier models, four runs per problem) for the 30x same-task variation. ([[posts/writing-code-coding-agents-can-navigate]])
 
 ## Version-specific claims
 
@@ -24,3 +25,4 @@ The post does not describe the benchmark itself. It reports that the agent-gener
 - [[sources/chen-agent-generated-tests]]
 - [[sources/li-sting-mutation-regression-suites]]
 - [[sources/bai-ai-agents-spend-money]]
+- [[posts/writing-code-coding-agents-can-navigate]]

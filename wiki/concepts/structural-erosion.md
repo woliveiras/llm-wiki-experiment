@@ -12,6 +12,9 @@ SlopCodeBench, as the post describes it, defines structural erosion as complexit
 - Quality guidance lowered initial erosion by up to 62.3% but did not stop degradation, raised cost per checkpoint 12.1%, and reduced strict correctness 2.3 points in aggregate. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - A harness needs sequential benchmarks, regression retention, complexity and duplication trajectories, repeated-hotspot tracking, architectural-boundary checks, and tests for earlier requirements. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - "Evaluate a patch by what it fixes and what it makes easier or harder next." ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- The companion post adds that quality prompts cut initial verbosity by up to 34.8% and that average quality velocity still degraded about 1.3 percentage points per checkpoint. ([[posts/writing-code-coding-agents-can-navigate]])
+- It concludes that a one-time "write clean code" prompt did not stop the drift, so navigability must recur in implementation instructions, review criteria, and longitudinal observation. ([[posts/writing-code-coding-agents-can-navigate]])
+- It proposes watching navigation as a trend over a series of changes, including repeated hotspot growth. See [[concepts/trajectory-observability]]. ([[posts/writing-code-coding-agents-can-navigate]])
 
 ## Tensions and open questions
 
@@ -19,6 +22,7 @@ SlopCodeBench, as the post describes it, defines structural erosion as complexit
 - The cleanliness study links structure to per-task navigation cost, and SlopCodeBench shows degradation over repeated changes; no study shows how the two compound. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 
 > Maintainer note: this is a code-level counterpart to [[concepts/comprehension-debt]] (the human-understanding side) and to "scope creep by iteration" in [[concepts/loop-failure-modes]]. The posts do not connect them.
+- Both posts state that no cited study shows how the per-task footprint effect of cleaner code compounds into long-horizon erosion in the same repositories. ([[posts/writing-code-coding-agents-can-navigate]])
 
 ## Related
 
@@ -28,3 +32,6 @@ SlopCodeBench, as the post describes it, defines structural erosion as complexit
 - [[concepts/loop-failure-modes]]
 - [[sources/orlanski-slopcodebench]]
 - [[sources/trivedi-code-cleanliness]]
+- [[concepts/discoverable-boundary]]
+- [[concepts/smallest-coherent-change]]
+- [[posts/writing-code-coding-agents-can-navigate]]

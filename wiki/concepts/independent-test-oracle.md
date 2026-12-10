@@ -16,6 +16,7 @@ The post's oracle requirement: "the test suite must contain information that did
 - Practical consequences: define acceptance criteria before implementation, build part of the oracle in a fresh context, keep held-out scenarios, and protect independent tests from the implementation agent. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The implementation agent can see public criteria and tests but "should not control everything that judges it." ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - An independent evaluator agent may share the implementation model's biases, so independence is relative. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- A navigability reviewer agent may share the implementation agent's blind spots, so it is not an independent oracle by default; it is useful because it asks a different question and demands concrete locations. ([[posts/writing-code-coding-agents-can-navigate]])
 
 ## Tensions and open questions
 
@@ -34,3 +35,4 @@ The post's oracle requirement: "the test suite must contain information that did
 - [[sources/chen-agent-generated-tests]]
 - [[sources/konstantinou-coding-before-testing]]
 - [[sources/li-sting-mutation-regression-suites]]
+- [[posts/writing-code-coding-agents-can-navigate]]

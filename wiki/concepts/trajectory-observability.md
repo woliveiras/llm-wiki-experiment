@@ -10,6 +10,9 @@ The final diff does not show why the agent chose its files, which tools it ignor
 - Do not store or expose hidden chain-of-thought. Observable actions, artifacts, decisions, commands, and outcomes are enough. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Without this data, a harness cannot tell a weak graph from one never called, a weak oracle from one that missed the changed path, or a failed gate from a bypassed one. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The reference architecture ends with an evidence manifest: what changed, what ran, what passed or failed, what was not applicable, remaining uncertainty, approvals, and artifact and tool versions. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Navigation signals to watch as trends over many changes: files revisited, distinct files read, time or tokens before the first relevant edit, repeated hotspot growth, unrelated files changed. Each has a caveat (legitimate verification, cross-cutting tasks, model and harness changes, metric limits, real hidden dependencies). ([[posts/writing-code-coding-agents-can-navigate]])
+- Do not turn these signals into universal thresholds without calibration; compare similar tasks, repeat runs, and inspect outliers. Token count alone does not prove architecture quality. ([[posts/writing-code-coding-agents-can-navigate]])
+- File revisitation is observable behavior, not a direct measure of confidence or confusion, but a useful proxy for an uncertain route. ([[posts/writing-code-coding-agents-can-navigate]])
 
 ## Tensions and open questions
 
@@ -21,3 +24,5 @@ The final diff does not show why the agent chose its files, which tools it ignor
 - [[concepts/harness-evaluation]]
 - [[concepts/executable-controls]]
 - [[concepts/context-engineering]]
+- [[concepts/structural-erosion]]
+- [[posts/writing-code-coding-agents-can-navigate]]

@@ -17,6 +17,7 @@ The environment around an agent in a real project: repo instructions, coding con
 - Five responsibilities: maps, controls, oracles, evidence, and evolution. See [[concepts/repository-navigation]], [[concepts/executable-controls]], [[concepts/independent-test-oracle]], [[concepts/trajectory-observability]], [[concepts/structural-erosion]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The proposed reference architecture runs from task normalization and risk classification through semantic localization, structural impact mapping, independent oracle construction, implementation, deterministic gates, independent evaluation, human review, an evidence manifest, and longitudinal evaluation. The post says no study evaluated it as a whole. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The harness itself should be measured with ablations; see [[concepts/harness-evaluation]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- A companion post covers the code side of the harness: rules in AGENTS.md for naming, boundaries, and wiring, plus a navigability review pass. It says harness-level impact analysis and code-level searchable wiring are both needed. ([[posts/writing-code-coding-agents-can-navigate]])
 
 ## Tensions and open questions
 
@@ -42,3 +43,4 @@ The environment around an agent in a real project: repo instructions, coding con
 - [[concepts/structural-erosion]]
 - [[concepts/harness-evaluation]]
 - [[concepts/proportional-verification]]
+- [[posts/writing-code-coding-agents-can-navigate]]

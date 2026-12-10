@@ -11,6 +11,7 @@ Paipuru's 2026 arXiv preprint CodeCompass, on semantic vs structural navigation 
 ## Cited by
 
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — linked in the body next to the claims it supports and listed under References. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- [[posts/writing-code-coding-agents-can-navigate]] — linked in the body next to the claims it supports and listed under References. ([[posts/writing-code-coding-agents-can-navigate]])
 
 ## Used to support
 
@@ -19,6 +20,8 @@ Paipuru's 2026 arXiv preprint CodeCompass, on semantic vs structural navigation 
 - The graph tool was ignored in 58% of trials and in all structural tasks; moving a checklist to the prompt's end raised adoption to 100%. (Section 5.3) ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The post notes the paper's discussion contains inconsistent rounded adoption figures and uses the result table's 58%/42% split. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 
+- Source of the term "Navigation Paradox" and the `BaseRepository.__init__` logger example; hidden-dependency final required-file coverage was 76.2% (vanilla), 78.2% (BM25), and 99.4% (graph). The post stresses this is coverage in one FastAPI repository, not correctness. ([[posts/writing-code-coding-agents-can-navigate]])
+
 > Maintainer note: no arXiv version or review status is listed.
 
 Related wiki pages:
@@ -26,3 +29,5 @@ Related wiki pages:
 - [[concepts/repository-navigation]]
 - [[concepts/executable-controls]]
 - [[tools/claude-code]]
+- [[concepts/hidden-dependency]]
+- [[posts/writing-code-coding-agents-can-navigate]]

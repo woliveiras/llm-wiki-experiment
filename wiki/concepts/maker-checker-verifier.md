@@ -15,6 +15,7 @@ The maker changes the system. The checker reviews the output against the spec an
 - Implementation should be separated from its oracle: the test suite must contain information that did not originate from the implementation it judges. See [[concepts/independent-test-oracle]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The reference architecture adds an independent evaluator after deterministic gates; because another agent may share the implementation model's biases, "independence is relative." ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Deterministic gates each produce an explicit, reproducible result, and human review follows risk. See [[concepts/proportional-verification]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- A focused navigability review pass (vocabulary, hidden dependencies, extraction value, scattering, wiring comments) runs separately from correctness review and must report exact files and symbols or say no issue exists. ([[posts/writing-code-coding-agents-can-navigate]])
 
 ## Tensions and open questions
 
@@ -33,3 +34,5 @@ The maker changes the system. The checker reviews the output against the spec an
 - [[concepts/independent-test-oracle]]
 - [[concepts/proportional-verification]]
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
+- [[concepts/smallest-coherent-change]]
+- [[posts/writing-code-coding-agents-can-navigate]]

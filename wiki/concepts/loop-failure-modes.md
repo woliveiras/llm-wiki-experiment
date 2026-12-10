@@ -31,3 +31,4 @@ The post names six: goal drift, verification theater, scope creep by iteration, 
 - [[concepts/independent-test-oracle]]
 - [[concepts/diff-coverage]]
 - [[concepts/structural-erosion]]
+- [[concepts/smallest-coherent-change]]

@@ -14,6 +14,12 @@ Agents see a repository through files, names, imports, search results, tool outp
 - A production harness should combine symbol search, grep, lexical or embedding retrieval, and structural relations such as imports, calls, inheritance, routes, events, schemas, and public contracts. CodeCompass evaluated only imports, inheritance, and instantiation; the rest are engineering extensions. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - "More context is not the same as a better map." ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Proposed navigation metrics: required-file recall, dependency coverage, precision of inspected files, time to first relevant file, hidden dependencies found, edits outside the impact map. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- A companion post treats the repository itself as "an interface the agent has to navigate" and describes a discover, map, edit, recheck trajectory. ([[posts/writing-code-coding-agents-can-navigate]])
+- Capacity and discovery are different problems: a file that fits in context contributes nothing if the agent never has a reason to open it. ([[posts/writing-code-coding-agents-can-navigate]])
+- The same cleanliness study, reported with more metrics: on cleaner code output tokens fell 8.5%, reasoning characters 11.1%, and messages 7.0%, alongside the 7.1% input-token and 33.8% revisitation drops. ([[posts/writing-code-coding-agents-can-navigate]])
+- Names are the retrieval interface; use stable domain and behavior vocabulary across implementation, tests, configuration, and docs so one search reveals a coherent path. The post calls the link from names to lower navigation cost its own engineering inference. ([[posts/writing-code-coding-agents-can-navigate]])
+- Navigability is "a cost-and-navigation lever, not a correctness guarantee." ([[posts/writing-code-coding-agents-can-navigate]])
+- Code-side responses: [[concepts/discoverable-boundary]], [[concepts/hidden-dependency]], and [[concepts/smallest-coherent-change]]. ([[posts/writing-code-coding-agents-can-navigate]])
 
 ## Tensions and open questions
 
@@ -21,6 +27,9 @@ Agents see a repository through files, names, imports, search results, tool outp
 - Architectural Coverage Score measures files accessed, not implementation correctness. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 
 > Maintainer note: this sits close to [[concepts/context-engineering]], which [[posts/hype-check-on-loop-engineering]] frames as choosing what information the agent receives. This post shifts the emphasis from amount of context to structure ("map").
+- The identifier study tested summarization and execution prediction, not repository search or the naming rules the companion post proposes. ([[posts/writing-code-coding-agents-can-navigate]])
+
+> Maintainer note: [[posts/how-to-build-a-reliable-coding-agent-harness]] approaches navigation from the harness side (retrieval and graph tools); [[posts/writing-code-coding-agents-can-navigate]] approaches it from the code side (names, boundaries, wiring). The posts call themselves companions and agree on the evidence.
 
 ## Related
 
@@ -31,3 +40,7 @@ Agents see a repository through files, names, imports, search results, tool outp
 - [[sources/trivedi-code-cleanliness]]
 - [[sources/le-when-names-disappear]]
 - [[sources/paipuru-codecompass]]
+- [[concepts/discoverable-boundary]]
+- [[concepts/hidden-dependency]]
+- [[concepts/smallest-coherent-change]]
+- [[posts/writing-code-coding-agents-can-navigate]]

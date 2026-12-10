@@ -11,14 +11,18 @@ Le et al.'s 2025 arXiv preprint on how identifier obfuscation affects LLM code u
 ## Cited by
 
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — linked in the body next to the claims it supports and listed under References. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- [[posts/writing-code-coding-agents-can-navigate]] — linked in the body next to the claims it supports and listed under References. ([[posts/writing-code-coding-agents-can-navigate]])
 
 ## Used to support
 
 - Semantics-preserving identifier obfuscation lowered GPT-4o's ClassEval class-level summarization rubric score from 87.3% to 58.7%; effects varied by model, task, and benchmark. (Table 2) ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The post uses it to argue identifiers carry intent for some models, not that models rely only on names. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 
+- The companion post reports GPT-4o's ClassEval summarization score falling from 87.3 to 58.7 (no percent sign) and that other models also declined. It uses this for the rule that names are the retrieval interface, and flags that the study tested summarization and execution prediction, not repository search. ([[posts/writing-code-coding-agents-can-navigate]])
+
 > Maintainer note: no arXiv version or review status is listed.
 
 Related wiki pages:
 
 - [[concepts/repository-navigation]]
+- [[posts/writing-code-coding-agents-can-navigate]]
