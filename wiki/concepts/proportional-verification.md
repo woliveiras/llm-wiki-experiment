@@ -10,6 +10,7 @@ The post's principle: apply verification layers by risk, not uniformly. Its veri
 - The post suggests classifying changes by architectural reach, data and security risk, external contracts, migrations, reversibility, observability, and blast radius. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Deterministic gates should cover the checks each risk class requires: formatting, build, type checking, linting, regression tests, coverage, static analysis, security and dependency scanning, secret detection, compatibility, schemas, migrations, and policy. Each gate should produce an explicit, reproducible result. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Human review should follow risk, especially for architecture, security, privacy, migrations, financial behavior, legal constraints, irreversible operations, public APIs, and production incidents. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Name the claim before choosing evidence. For a duplicate-charge fix, "check whether two simultaneous requests can still produce two charges" points to a concrete test, inspection, or observation. The right evidence depends on that claim. ([[posts/human-approval-agent-workflows-evidence]])
 
 ## Tensions and open questions
 
@@ -26,3 +27,4 @@ The post's principle: apply verification layers by risk, not uniformly. Its veri
 - [[concepts/executable-controls]]
 - [[concepts/maker-checker-verifier]]
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
+- [[posts/human-approval-agent-workflows-evidence]]

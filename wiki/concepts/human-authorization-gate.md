@@ -12,8 +12,11 @@ The post separates a notification from a decision. Slack tells the team that a c
 - In the pilot, the approved state does not start the agent. A maintainer assigns the issue to Copilot by hand, and the post says this avoids storing a user-to-server token. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]], [[tools/github-copilot]])
 - Approval covers the investigation and a draft pull request. A person still reviews and merges the pull request. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - The post's approval comment says the resulting pull request "must remain draft until human review." ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- An approval records a decision, not what the approver checked or which evidence supported it. The later human-approval post makes this point about approval buttons in general. ([[posts/human-approval-agent-workflows-evidence]])
 
 ## Tensions and open questions
+
+> Maintainer note: The Sentry post's gate is a start gate: one approval before the agent runs. The later human-approval post contrasts this with approval for every action, which is a gate on each covered action. The two are different designs, and that post reports no test of either in software development. See [[concepts/risk-based-escalation]].
 
 > Maintainer note: The decision workflow runs on any `labeled` event and checks only the label name and the `sentry-triage` label. The gate therefore depends on who holds label permission in the repository. The post treats that as an admin setting and does not show how it is configured. Not verified.
 
@@ -26,7 +29,9 @@ The post separates a notification from a decision. Slack tells the team that a c
 - [[concepts/executable-controls]]
 - [[concepts/hard-gates-before-scoring]]
 - [[concepts/maker-checker-verifier]]
+- [[concepts/risk-based-escalation]]
 - [[concepts/safe-execution]]
 - [[tools/slack]]
 - [[tools/github-actions]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[posts/human-approval-agent-workflows-evidence]]

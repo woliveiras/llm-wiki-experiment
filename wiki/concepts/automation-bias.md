@@ -15,10 +15,14 @@ The post describes automation bias as a pattern in which polished output lowers 
 
 > Maintainer note: The security finding is not attributed by name in the body. The reference list includes Perry and colleagues (2023), which matches the content, but the link is inferred.
 
+> Maintainer note: The human-approval post describes repeated approvals becoming less attentive, which it attributes to habituation, a different mechanism from trusting polished output. The two are related but not the same, and no source here connects them. See [[concepts/habituation-in-review]].
+
 ## Related
 
 - [[concepts/comprehension-debt]]
+- [[concepts/habituation-in-review]]
 - [[concepts/loop-failure-modes]]
+- [[posts/human-approval-agent-workflows-evidence]]
 - [[sources/skitka-automation-bias-1999]]
 - [[sources/perry-insecure-code-ai-assistants-2023]]
 - [[posts/your-code-looks-professional-can-you-explain-it]]

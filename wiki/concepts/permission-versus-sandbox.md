@@ -8,6 +8,7 @@ Permission and sandbox are separate controls. The post uses the distinction to e
 
 - Permission and sandbox are separate concepts. Either can be broad, unavailable, disabled, or reopened through a mount, socket, tool, or credential. ([[posts/coding-agent-execution-boundaries]])
 - Approval is a decision boundary, not a replacement for sandboxing. A prompt can stop a cooperative mistake, but it does not make a permitted command harmless. ([[posts/coding-agent-execution-boundaries]])
+- A permission policy can allow, block, or ask, but it does not explain how a system decides which actions need a person. That is a separate design question, covered by escalation. ([[posts/human-approval-agent-workflows-evidence]], [[concepts/risk-based-escalation]])
 - Codex local tasks run commands under OS sandbox controls by default, with a separate approval policy. The post says both are configurable and can be bypassed. ([[posts/coding-agent-execution-boundaries]])
 - Claude Code local runs use permissions, with optional OS sandboxing for Bash on supported platforms. If the sandbox fails to start, the default is to warn and run unsandboxed unless `sandbox.failIfUnavailable` is set. ([[posts/coding-agent-execution-boundaries]])
 - Cursor's "Run Everything" mode auto-runs tool calls without the run-mode sandbox or classifier. The post says separate browser, deletion, and external-file protections may still intervene. ([[posts/coding-agent-execution-boundaries]])
@@ -25,6 +26,7 @@ Permission and sandbox are separate controls. The post uses the distinction to e
 - [[concepts/coordination-versus-containment]]
 - [[concepts/ambient-authority]]
 - [[concepts/safe-execution]]
+- [[concepts/risk-based-escalation]]
 - [[tools/claude-code]]
 - [[tools/codex]]
 - [[tools/cursor]]

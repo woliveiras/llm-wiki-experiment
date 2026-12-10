@@ -9,6 +9,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — Argues companies unbundle AI coding subscriptions, moving control in-house first and adding private inference only where internal evaluations justify it.
 - [[posts/how-early-bubble-warnings-ai-2026]] — Argues the age of an AI bubble warning is weak evidence, and that its mechanism and explicit endpoint decide its value.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — Argues a reliable coding-agent harness must make the repository navigable for agents and move verification into executable, independent, measurable checks.
+- [[posts/human-approval-agent-workflows-evidence]] — Reviews studies on human approval for agent actions and pull requests, finds no direct evidence for a general oversight recipe, and proposes judging each decision by its evidence.
 - [[posts/hype-check-on-loop-engineering]] — Hype check arguing loop engineering is a real but narrower practice than its coverage suggests.
 - [[posts/turning-unknown-duplication-into-solid-architecture]] — Reviews a 636-clone monorepo duplication report group by group, giving each clone one canonical owner or a recorded reason to stay duplicated.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — Walkthrough of what `uv run fastapi dev` starts, from environment setup through ASGI, auto-reload, and the limits of the dev server.
@@ -39,6 +40,8 @@ Catalog of every wiki page. Read this first.
 - [[concepts/dev-server-vs-production]] — Why a dev server optimized for fast feedback is not a production setup.
 - [[concepts/economic-life-of-hardware]] — The period in which an AI accelerator still earns enough to justify its cost, which can end before its physical life.
 - [[concepts/executable-controls]] — Workflow requirements enforced by gates or state transitions, as opposed to instructions the model is asked to follow.
+- [[concepts/execution-authority-accountability]] — Separates who performs agent work, who can approve or interrupt it, and who answers for its consequences.
+- [[concepts/habituation-in-review]] — Repeated exposure to an approval process may lower reviewer attention; the post's reading of a study of rising approvals.
 - [[concepts/hard-gates-before-scoring]] — Selection rule where binary eligibility gates run before any score, so a score only ranks candidates that are already allowed.
 - [[concepts/harness-engineering]] — The operating environment that makes a coding agent useful, at project level or as the execution and verification system around the model.
 - [[concepts/hidden-dependencies]] — Structural dependencies, such as imports, inheritance, instantiation, and registration, that a change needs but text search for the task's words does not reveal.
@@ -60,6 +63,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/private-inference]] — Model endpoints run inside an approved data boundary: on-premises, a private cloud account, or dedicated capacity.
 - [[concepts/proportional-verification]] — Matching verification depth to a change's risk, so routine and critical changes get different gates.
 - [[concepts/return-calculation-chain]] — The chain of costs and payments from a chip sale to the end customer, where each layer must earn enough to pay upstream.
+- [[concepts/risk-based-escalation]] — The agent continues within set boundaries and calls a person only when a mechanism flags a risky or out-of-scope action.
 - [[concepts/run-variance]] — Spread in cost and outcome across repeated runs of the same agent task.
 - [[concepts/safe-execution]] — Worktrees, sandboxing, and scoped credentials that bound what a loop can touch.
 - [[concepts/scale-of-command]] — Seven-level scale from running code to reconstructing it from requirements.
@@ -123,6 +127,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/anthropic-claude-code-goal]] — Anthropic docs on keeping Claude Code working toward a goal.
 - [[sources/anthropic-claude-code-hooks]] — Anthropic docs on automating actions with hooks.
 - [[sources/anthropic-claude-code-sandboxing]] — Anthropic article on secure, autonomous Claude Code (October 2025, as listed).
+- [[sources/anthropic-measuring-agent-autonomy]] — Anthropic research (February 2026) linking agent experience with more automatic approvals and interruptions.
 - [[sources/asgi-spec]] — ASGI specification, the server and application interface (undated, as listed).
 - [[sources/bai-token-consumption-agentic-coding-2026]] — Bai et al., _How Do AI Agents Spend Your Money?_ (arXiv 2604.22750, 2026, as listed).
 - [[sources/barke-grounded-copilot-2023]] — Barke et al., _Grounded Copilot_ (OOPSLA 2023).
@@ -133,6 +138,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/business-insider-japan-walmart-code-puppy-2026]] — Business Insider Japan, Code Puppy at Walmart (June 2026, as listed).
 - [[sources/caid-asynchronous-agents-2026]] — Geng and Neubig, _Effective Strategies for Asynchronous Software Engineering Agents_ (arXiv 2603.21489, version 2, 2026, preprint as listed).
 - [[sources/chen-agent-generated-tests-2026]] — Chen et al., _Rethinking the Value of Agent-Generated Tests_ (arXiv 2602.07900, 2026, as listed).
+- [[sources/chen-human-oversight-computer-use-agents-2026]] — Chen et al., arXiv 2604.04918, comparing four human oversight strategies for computer-use agents.
 - [[sources/cisco-2001-annual-report]] — Cisco 2001 Annual Report, cited for fiscal 2000 results and a fiscal 2001 provision.
 - [[sources/claude-code-cli-usage]] — Anthropic, Claude Code CLI reference (date not listed).
 - [[sources/claude-code-desktop]] — Anthropic, Claude Code desktop documentation (date not listed).
@@ -236,6 +242,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/oci-runtime-spec-config]] — Open Container Initiative runtime specification, configuration section, listed by the post as a general reference for container runtime settings.
 - [[sources/oci-runtime-spec-linux-config]] — OCI runtime specification page for Linux-specific configuration, which the post cites for how a runtime combines namespaces, mounts, devices, capabilities, and resource limits.
 - [[sources/openai-agent-approvals-security]] — OpenAI documentation on agent approvals and security, listed by the post among its coding-agent execution references.
+- [[sources/openai-auto-review-2026]] — OpenAI Alignment Research Blog (April 2026) on automated review of agent actions without synchronous human oversight.
 - [[sources/openai-codex-cloud-environments]] — OpenAI, Codex cloud environments (date not listed).
 - [[sources/openai-codex-follow-goals]] — OpenAI Codex docs on following a goal.
 - [[sources/openai-codex-hooks]] — OpenAI Codex docs on hooks.
@@ -248,6 +255,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/owasp-top-10-agentic-applications-2026]] — OWASP Top 10 for Agentic Applications for 2026 (December 2025, as listed).
 - [[sources/owasp-top-10-llm-applications]] — OWASP Top 10 for Large Language Model Applications.
 - [[sources/paipuru-codecompass-2026]] — Paipuru, _CodeCompass_ (arXiv 2602.20048, 2026, as listed).
+- [[sources/park-work-behind-delegation-2026]] — Park et al., arXiv 2609.24234 (under review), a framework for the activities around delegating work to coding agents.
 - [[sources/perry-insecure-code-ai-assistants-2023]] — Perry et al., _Do Users Write More Insecure Code with AI Assistants?_ (CCS 2023).
 - [[sources/pnpm-build-settings]] — pnpm documentation on dependency build settings, listed by the post for controls over which dependency builds run.
 - [[sources/pnpm-dlx-docs]] — pnpm documentation on `pnpm dlx`, cited by the duplication post for running jscpd without a project install.
@@ -291,7 +299,9 @@ Catalog of every wiki page. Read this first.
 - [[sources/vscode-nonroot-devcontainers]] — Visual Studio Code documentation on non-root users in Dev Containers, listed by the post.
 - [[sources/vscode-sharing-git-credentials]] — Visual Studio Code documentation on sharing Git credentials with a container, listed by the post.
 - [[sources/watchfiles-docs]] — watchfiles project documentation.
+- [[sources/yan-user-authored-permission-policies-2026]] — Yan, arXiv 2608.27443, comparing approval for every action, automated routing, and user-authored permission rules.
 - [[sources/yao-react-2022]] — Yao et al., ReAct (arXiv 2210.03629, 2022).
+- [[sources/yu-habituation-at-the-gate-2026]] — Yu et al., arXiv 2606.22721 (accepted at a KDD 2026 workshop), approval rising and comments falling in agent pull-request reviews.
 - [[sources/zhou-lats-2023]] — Zhou et al., Language Agent Tree Search (arXiv 2310.04406, 2023).
 - [[sources/zup-internal-coding-agent-2026]] — Zup Innovation, _Building an Internal Coding Agent_ (arXiv 2604.09805, April 2026, preprint as listed by the post).
 

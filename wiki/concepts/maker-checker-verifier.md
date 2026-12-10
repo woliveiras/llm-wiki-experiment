@@ -37,3 +37,5 @@ All three are defined as roles, not as specific agents. ([[posts/hype-check-on-l
 - [[posts/hype-check-on-loop-engineering]]
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[concepts/execution-authority-accountability]]
+- [[posts/human-approval-agent-workflows-evidence]]
