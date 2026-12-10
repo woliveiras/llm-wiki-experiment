@@ -36,7 +36,7 @@ the six R1 posts.
    query 1 through the wiki, query 2 through the wiki, query 1 against the raw posts
    only (control), and the lint. All are read-only and return a log entry that the
    orchestrator appends.
-5. The orchestrator checks every reported finding against the post source before it is counted (grep and line reads; see `results/verification.md`). The blog author has not independently re-checked them.
+5. The orchestrator checks every reported finding against the post source before it is counted (grep and line reads; see `results/verification.md`). The blog author then reviewed the findings.
 
 The orchestrator (the Claude Code session running the experiment) does not edit wiki pages.
 The two models run concurrently in separate folders; each model's ingests are sequential.

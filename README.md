@@ -49,6 +49,10 @@ I ran each operation as a Claude Code subagent. Its system prompt and tools are 
 ## Limits
 
 - Each condition ran once, so there is no measure of variance between runs.
-- Problems in the posts were checked by the orchestrating agent session against the post source, not by an independent human annotator.
+- Problems in the posts were checked against the post source by the orchestrating agent session and then reviewed by me, the author of the posts. There was no independent annotator.
 - The reported token totals do not separate input from output, so costs are given as ranges at list prices.
 - The 6-post and 20-post runs ingested some posts in a different order.
+
+## License
+
+The contents of this repository are licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0).
