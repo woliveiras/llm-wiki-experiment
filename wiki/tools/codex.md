@@ -21,6 +21,7 @@ OpenAI's coding agent, named by the post in two interfaces: Codex in the ChatGPT
 - `default_permissions` selects a profile, and `[permissions]` defines custom profiles. `CODEX_HOME` defines the configuration directory. ([[posts/how-codex-sandboxes-local-commands]])
 - The cost post gives Codex plans as Plus at US$ 20, and Pro at US$ 100, US$ 200, or US$ 500 by usage route. Business starts at US$ 25 per seat (Standard) or US$ 125 (Premium), with annual equivalents. API usage is billed separately. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]], [[sources/openai-chatgpt-pricing]])
 - The post names Codex among agents that can read files, run commands, use browsers, or call APIs, depending on setup. It does not check Codex's current defaults. ([[posts/running-a-bot-without-access-to-personal-files]])
+- In the software-factory tutorial, Codex runs through the Codex GitHub Action to answer each role prompt. The post's workflow runs it on a checkout in a read-only sandbox and expects output that matches a JSON schema. A separate job applies and tests the result. ([[posts/software-factory-with-github-actions]], [[sources/openai-codex-github-action]])
 
 ## Version-specific claims
 
@@ -33,6 +34,8 @@ OpenAI's coding agent, named by the post in two interfaces: Codex in the ChatGPT
 > Maintainer note: This wiki also holds OpenAI's sandbox documentation ([[sources/openai-codex-sandboxing]]). The worktree post does not discuss the sandbox, and it does not say whether a worktree-managed chat runs in that sandbox. That is not determined.
 
 > Maintainer note: The sandbox post ([[posts/how-codex-sandboxes-local-commands]]) also leaves this open. It covers local commands only and does not discuss Codex cloud or worktree-managed chats.
+
+> Maintainer note: The factory post names the Codex GitHub Action and its read-only sandbox. It does not say whether that sandbox matches the local CLI sandbox described in [[sources/openai-codex-sandboxing]]. Not determined.
 
 ## Related
 
@@ -53,4 +56,6 @@ OpenAI's coding agent, named by the post in two interfaces: Codex in the ChatGPT
 - [[tools/k2-3d-printing-skill]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
 - [[posts/running-a-bot-without-access-to-personal-files]]
+- [[posts/software-factory-with-github-actions]]
+- [[tools/github-software-factory]]
 

@@ -61,6 +61,7 @@ Slack:
 - [[posts/coding-agent-execution-boundaries]]. Its ambient-authority and credential boundary points explain why the post uses separate, read-only tokens.
 - [[posts/hype-check-on-loop-engineering]]. Its stop conditions and budget limits match the pilot's stop conditions and per-repository caps.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]. Discusses limiting an agent's egress and credentials. This post applies the same idea to one scheduled task.
+- [[posts/software-factory-with-github-actions]]. Also uses GitHub Actions and labels to gate agent work. The factory post places its gates on issue start, per-PR repair, and merge, and does not use required-reviewer environments.
 
 > Maintainer note: The post's frontmatter gives `pubDate` 2026-08-24 and `published: true`. The wiki records these as stated and does not change the publication state.
 

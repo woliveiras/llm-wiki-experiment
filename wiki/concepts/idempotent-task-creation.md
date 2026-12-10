@@ -12,6 +12,7 @@ The post treats idempotency as part of correctness for an automated selector. A 
 - "Retries without these controls can create duplicate issues, Copilot sessions, and pull requests." ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - Only calls that are safe to repeat should be retried. The deduplication check should run again before any issue, task, or pull request is created on a retry. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - If selection, authentication, or deduplication fails, the workflow creates no task and starts no agent. The post calls this failing closed. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- The software-factory tutorial's Incident Response role creates or reuses one issue for each failed smoke run. After a rerun, the same issue should be the only one for that run. ([[posts/software-factory-with-github-actions]])
 
 ## Tensions and open questions
 
@@ -19,9 +20,12 @@ The post treats idempotency as part of correctness for an automated selector. A 
 
 > Maintainer note: The post's `Selected-At` and `Automation-Policy-Version` fields are in its prose. The shown report template writes the policy version as a line of text, not as the marker the key format describes.
 
+> Maintainer note: The factory post says "create or reuse" for incident issues but does not say how an existing issue is found. Its key format is not described, unlike the Sentry post's. Not determined. See [[posts/software-factory-with-github-actions]].
+
 ## Related
 
 - [[concepts/hard-gates-before-scoring]]
 - [[concepts/stop-conditions]]
 - [[concepts/human-authorization-gate]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[posts/software-factory-with-github-actions]]

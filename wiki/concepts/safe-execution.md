@@ -24,6 +24,7 @@ Boundaries around an agent loop: isolated worktrees or branches, filesystem and 
 - The pipeline fails closed. If selection, authentication, or deduplication fails, it creates no triage issue and starts no agent. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]], [[concepts/idempotent-task-creation]])
 - For one CSV task, the post's smallest useful boundary is a copy of the file in a disposable guest, with no shared Mac directories, no personal account, and no unnecessary network route. ([[posts/running-a-bot-without-access-to-personal-files]])
 - The post treats a read-and-send combination as the main route for injected instructions. Removing one connector does not close the route through an unrestricted shell or outbound network. ([[posts/running-a-bot-without-access-to-personal-files]], [[concepts/indirect-prompt-injection]])
+- The software-factory tutorial runs the agent step read-only and runs the proposed tests in a network-disabled container. Publishing uses a separate GitHub App identity rather than the agent's credentials. ([[posts/software-factory-with-github-actions]])
 
 ## Tensions and open questions
 
@@ -48,3 +49,4 @@ Boundaries around an agent loop: isolated worktrees or branches, filesystem and 
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
 - [[concepts/indirect-prompt-injection]]
 - [[posts/running-a-bot-without-access-to-personal-files]]
+- [[posts/software-factory-with-github-actions]]

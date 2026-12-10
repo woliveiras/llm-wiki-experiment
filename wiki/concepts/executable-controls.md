@@ -13,6 +13,8 @@ The post's operating principle: a prompt can describe a workflow, but it cannot 
 - The more important the constraint, the less enforcement should depend on model memory. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The weekly Sentry pipeline uses GitHub labels as its state machine. `awaiting-approval` keeps any agent from starting until a maintainer applies `copilot-approved`. The post says this holds only if trusted maintainers are the only people who can apply the label. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]], [[concepts/human-authorization-gate]])
 - The same post says Copilot's repository instructions do not enforce permissions. Read-only credentials, protected branches, limited tools, and human review do that work. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- The software-factory tutorial's Issue to Code role must return structured file contents, and a verify job checks the returned paths before anything is published. ([[posts/software-factory-with-github-actions]])
+- The factory's repair role may edit implementation files but not tests or workflows. The post describes this as a scope rule and does not show the code that checks it. ([[posts/software-factory-with-github-actions]], [[concepts/evidence-bound-repair]])
 
 ## Tensions and open questions
 
@@ -34,3 +36,5 @@ The post's operating principle: a prompt can describe a workflow, but it cannot 
 - [[concepts/human-authorization-gate]]
 - [[concepts/untrusted-observability-data]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[posts/software-factory-with-github-actions]]
+- [[concepts/evidence-bound-repair]]

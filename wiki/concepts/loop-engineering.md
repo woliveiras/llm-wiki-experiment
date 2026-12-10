@@ -33,3 +33,4 @@ Designing the system that decides when an agent works, how it works, with what c
 - [[concepts/safe-execution]]
 - [[concepts/loop-failure-modes]]
 - [[posts/hype-check-on-loop-engineering]]
+- [[concepts/software-factory]]

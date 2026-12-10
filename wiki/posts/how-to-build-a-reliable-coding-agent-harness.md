@@ -73,4 +73,5 @@ A coding agent can find the right files, pass the build, and still leave a wrong
 > Maintainer note: The figures in this wiki are the post's figures as stated. They were not checked against the arXiv records, because the operation did not fetch the web.
 - [[posts/why-git-worktrees-matter-coding-agents]]. Places the worktree inside the harness as one environment step in a task's lifecycle. This post's evidence is about navigation and verification; the worktree post adds the source-state layer.
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]. Also asks for cost reported alongside correctness, applied in a buyer's pilot. It does not cite the harness studies.
+- [[posts/software-factory-with-github-actions]]. Applies the harness's executable-controls and independent-verification ideas to a GitHub Issues and Actions workflow.
 

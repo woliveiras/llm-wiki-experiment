@@ -15,6 +15,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/hype-check-on-loop-engineering]] — Hype check arguing loop engineering is a real but narrower practice than its coverage suggests.
 - [[posts/intention-is-all-you-need]] — Argues generative AI work can be good when its author intends good work, and that intention is judged through choices made after disappointing output.
 - [[posts/running-a-bot-without-access-to-personal-files]] — Tests a tool-using agent's file, browser, credential, and network routes in a Lima VM with OpenBot, using one CSV task.
+- [[posts/software-factory-with-github-actions]] — Tutorial that builds a GitHub Issues and Actions software factory and runs one Go API change from labeled issue to draft pull request, with review, repair, and incident steps.
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — Proposes cost per accepted task, including failed attempts and human review, as the comparison unit for six AI coding tools, with a pilot to measure it.
 - [[posts/turning-unknown-duplication-into-solid-architecture]] — Reviews a 636-clone monorepo duplication report group by group, giving each clone one canonical owner or a recorded reason to stay duplicated.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — Walkthrough of what `uv run fastapi dev` starts, from environment setup through ASGI, auto-reload, and the limits of the dev server.
@@ -46,6 +47,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/cost-per-accepted-task]] — Total cost, including failed attempts and human review, divided by tasks that are accepted and remain maintainable.
 - [[concepts/dev-server-vs-production]] — Why a dev server optimized for fast feedback is not a production setup.
 - [[concepts/economic-life-of-hardware]] — The period in which an AI accelerator still earns enough to justify its cost, which can end before its physical life.
+- [[concepts/evidence-bound-repair]] — One scoped repair attempt, allowed only when its evidence matches the current commit and its write scope excludes the tests that produced the failure.
 - [[concepts/executable-controls]] — Workflow requirements enforced by gates or state transitions, as opposed to instructions the model is asked to follow.
 - [[concepts/execution-authority-accountability]] — Separates who performs agent work, who can approve or interrupt it, and who answers for its consequences.
 - [[concepts/habituation-in-review]] — Repeated exposure to an approval process may lower reviewer attention; the post's reading of a study of rising approvals.
@@ -81,6 +83,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/run-variance]] — Spread in cost and outcome across repeated runs of the same agent task.
 - [[concepts/safe-execution]] — Worktrees, sandboxing, and scoped credentials that bound what a loop can touch.
 - [[concepts/scale-of-command]] — Seven-level scale from running code to reconstructing it from requirements.
+- [[concepts/software-factory]] — A repeatable path from a work request to a verified change, where agents do judgment steps inside controls the workflow sets.
 - [[concepts/stop-conditions]] — Checkable rules that end an agent loop: success, failure, budget, or unclear progress.
 - [[concepts/subagents]] — A specialized agent for a narrow role, treated as an optional loop component.
 - [[concepts/task-service-resources]] — Task-specific service resources are databases, schemas, queues, buckets, tenants, storage prefixes, or ports allocated to one task, so that mutable application state from different tasks does not collide.
@@ -110,6 +113,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/geremmyas]] — The author's GitHub repository named as the planned home for example loops.
 - [[tools/git]] — Version-control system behind `git worktree`, with its shared and per-worktree state and version history.
 - [[tools/github-actions]] — GitHub's workflow runner, used in the post for the weekly schedule, selector, issue creation, Slack notice, and approval-label handling.
+- [[tools/github-software-factory]] — The author's public template repository for the software-factory tutorial, with a Go todo API, workflows, and role prompts.
 - [[tools/github-copilot]] — GitHub's AI coding assistant, the subject of two studies cited by the code-understanding post.
 - [[tools/gvisor]] — Open-source userspace application kernel written in Go, used as a container execution layer, with the Sentry and Gofer.
 - [[tools/jetbrains-mellum]] — JetBrains' code-completion model under four billion parameters, with cloud, local, and enterprise options.
@@ -251,6 +255,12 @@ Catalog of every wiki page. Read this first.
 - [[sources/github-copilot-extending-with-mcp]] — GitHub documentation on extending the Copilot coding agent with MCP servers, cited by the post for its MCP configuration (date not listed).
 - [[sources/github-copilot-models-and-pricing]] — GitHub, _Models and pricing for GitHub Copilot_ (accessed November 25, 2026, as listed).
 - [[sources/github-copilot-plans]] — GitHub, _Plans for GitHub Copilot_ (accessed November 25, 2026, as listed).
+- [[sources/github-software-factory-issue-2-smoke-incident]] — Incident issue from a simulated laboratory smoke failure in the author's example repository.
+- [[sources/github-software-factory-pr-3-completion-filter]] — Recorded completion-filter pull request in the example repository, with a Review and QA run.
+- [[sources/github-software-factory-pr-4-api-docs]] — Draft documentation pull request from the factory's Documentation role.
+- [[sources/github-software-factory-pr-8-review-repair]] — Recorded repair from a Code Review finding in the example repository.
+- [[sources/github-software-factory-pr-9-check-repair]] — Recorded repair from a failed Go check in the example repository.
+- [[sources/github-software-factory-repository]] — The author's public example repository and template for the software factory.
 - [[sources/github-ssh-agent-forwarding]] — GitHub documentation on SSH agent forwarding, listed by the post.
 - [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on self-hosted Duo models and the AI gateway.
 - [[sources/google-ai-plans-individual]] — Google, _Google AI Pro & Ultra_ subscription page (accessed November 25, 2026, as listed).
@@ -302,6 +312,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/openai-chatgpt-pricing]] — OpenAI, _Pricing_ page for ChatGPT and Codex plans (accessed November 25, 2026, as listed).
 - [[sources/openai-codex-cloud-environments]] — OpenAI, Codex cloud environments (date not listed).
 - [[sources/openai-codex-follow-goals]] — OpenAI Codex docs on following a goal.
+- [[sources/openai-codex-github-action]] — OpenAI documentation for the Codex GitHub Action, which runs the factory's agent step.
 - [[sources/openai-codex-hooks]] — OpenAI Codex docs on hooks.
 - [[sources/openai-codex-permissions]] — OpenAI Codex permissions documentation, listed by the sandbox post and not linked inline.
 - [[sources/openai-codex-prompting]] — OpenAI Codex docs on prompting and goal mode.
@@ -324,6 +335,8 @@ Catalog of every wiki page. Read this first.
 - [[sources/opencode-go-plan]] — OpenCode, Go plan documentation (accessed November 25, 2026, as listed).
 - [[sources/opencode-providers]] — OpenCode, providers documentation (accessed November 25, 2026, as listed).
 - [[sources/orlanski-slopcodebench-2026]] — Orlanski et al., _SlopCodeBench_ (arXiv 2603.24755, version 2, 2026, as listed).
+- [[sources/osmani-factory-model-2026]] — Osmani, _The Factory Model_ (February 25, 2026), listed in References only.
+- [[sources/osmani-software-factories-light-dark-2026]] — Osmani, _Software Factories, Light and Dark_ (July 20, 2026), listed in References only.
 - [[sources/owasp-llm01-prompt-injection]] — OWASP, _LLM01:2025 Prompt Injection_.
 - [[sources/owasp-llm06-excessive-agency]] — OWASP, _LLM06:2025 Excessive Agency_.
 - [[sources/owasp-top-10-agentic-applications-2026]] — OWASP Top 10 for Agentic Applications for 2026 (December 2025, as listed).
@@ -361,6 +374,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/skills-cli-docs]] — Documentation for the skills CLI, linked for installing Agent Skills.
 - [[sources/skitka-automation-bias-1999]] — Skitka et al., _Does Automation Bias Decision-Making?_ (IJHCS 1999).
 - [[sources/slack-incoming-webhooks]] — Slack documentation on Incoming Webhooks, cited by the post for its notification-only messaging setup (date not listed).
+- [[sources/sonarsource-agentic-software-factory]] — SonarSource, _What Is an Agentic Software Factory?_ (November 2, 2026), listed in References only.
 - [[sources/stack-overflow-developer-survey-2026]] — Stack Overflow's 2026 developer survey AI sentiment data, a voluntary survey with a different population.
 - [[sources/starlette-source-applications]] — Starlette source file `applications.py` on GitHub (master branch, as listed).
 - [[sources/starlette-website]] — Starlette project website.
@@ -382,6 +396,8 @@ Catalog of every wiki page. Read this first.
 - [[sources/vscode-devcontainers-containers]] — Visual Studio Code documentation on developing inside a container, cited by the post for local mounts and container-volume clones.
 - [[sources/vscode-nonroot-devcontainers]] — Visual Studio Code documentation on non-root users in Dev Containers, listed by the post.
 - [[sources/vscode-sharing-git-credentials]] — Visual Studio Code documentation on sharing Git credentials with a container, listed by the post.
+- [[sources/warp-cloud-software-factory-self-improving-review]] — Warp, _How to build a cloud software factory_ (July 15, 2026), listed in References only.
+- [[sources/warp-coding-agents-to-software-factory]] — Warp, _How do you move from coding agents to a software factory?_ (August 25, 2026), listed in References only.
 - [[sources/watchfiles-docs]] — watchfiles project documentation.
 - [[sources/willison-embracing-parallel-coding-agents-2025]] — Simon Willison, _Embracing the parallel coding agent lifestyle_ (practitioner account, October 5, 2025).
 - [[sources/yan-user-authored-permission-policies-2026]] — Yan, arXiv 2608.27443, comparing approval for every action, automated routing, and user-authored permission rules.

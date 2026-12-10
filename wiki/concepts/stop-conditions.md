@@ -13,6 +13,7 @@ Rules a loop can evaluate to decide that it should halt. The post treats a loop 
 - The post gives a sample operational contract: continue while each iteration makes measurable progress; stop after 5 iterations, 30 minutes, 5 changed files, or one iteration with no progress; pause for changes to public APIs, tests, auth, payments, migrations, or production credentials. ([[posts/hype-check-on-loop-engineering]])
 - The weekly Sentry pipeline returns to report-only mode when a secret or personal data appears in an issue, log, artifact, or pull request. Among its other stop conditions are more than one pull request per repository per cycle, and selection precision below 50% after tuning. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - The same post caps each repository at one selected candidate and one Copilot session per week, and says a no-candidate run is a successful run. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- The software-factory tutorial's repair stage stops after one completed automatic attempt per PR. A failed repair, or evidence that does not match the current commit, goes to the maintainer. ([[posts/software-factory-with-github-actions]], [[concepts/evidence-bound-repair]])
 
 ## Tensions and open questions
 
@@ -28,3 +29,5 @@ Rules a loop can evaluate to decide that it should halt. The post treats a loop 
 - [[posts/hype-check-on-loop-engineering]]
 - [[concepts/idempotent-task-creation]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[posts/software-factory-with-github-actions]]
+- [[concepts/evidence-bound-repair]]

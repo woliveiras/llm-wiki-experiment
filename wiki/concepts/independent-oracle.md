@@ -17,6 +17,7 @@ The post's oracle requirement: a test suite needs information that did not origi
 - Before choosing a duplicated copy as the canonical one, a test of the expected behavior was written and run against the package copy. It failed, because that copy had fallen behind the web application. The test decided which copy was the source of truth, not the copy's location. ([[posts/turning-unknown-duplication-into-solid-architecture]], [[concepts/canonical-owner]])
 - The 3D printing post treats the physical print as the last check on a slicing hypothesis. A Preview screenshot can support a review, but it cannot show that the print will succeed. ([[posts/ai-agent-3d-printing-creality-k2]], [[tools/creality-print]])
 - The acceptance criterion must exist outside the model's confidence. A suspected bug must reproduce and survive triage, a program must pass an evaluator, and an apparent clinical benefit must be compared with a defined control. ([[posts/intention-is-all-you-need]], [[concepts/intention-as-necessary-condition]])
+- The software-factory tutorial keeps tests and workflows out of the repair step's write scope, so a repair cannot change the tests that flagged it. The post describes this as scope, and the enforcement is not shown. ([[posts/software-factory-with-github-actions]], [[concepts/evidence-bound-repair]])
 
 ## Tensions and open questions
 
@@ -45,4 +46,6 @@ The post's oracle requirement: a test suite needs information that did not origi
 - [[posts/intention-is-all-you-need]]
 - [[concepts/intention-as-necessary-condition]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]. Applies the same independence rule to a buyer's pilot of coding tools.
+- [[posts/software-factory-with-github-actions]]. Its CI and QA steps run the repository's own tests against a proposal, and its repair scope excludes those tests.
+- [[concepts/evidence-bound-repair]]. The repair step that consumes this evidence.
 
