@@ -101,3 +101,4 @@ Replacing an AI coding subscription does not require replacing every proprietary
 - Not ingested: run-copilot-style-assistant-locally-llm-vs-code, linked as the individual-workstation guide using Continue and a local model. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - [[posts/why-git-worktrees-matter-coding-agents]] — also recommends containers or VMs beyond worktrees and names Cursor's local and cloud agents. (maintainer link; neither post links the other)
 - [[posts/coding-agent-execution-boundaries]] — details which container and microVM configurations keep the sandbox layer meaningful. (maintainer link; neither post links the other)
+- [[posts/how-early-bubble-warnings-ai-2026]] — looks at GPU utilization and short economic life from the investor side, where this post looks from the enterprise side. (maintainer link; neither post links the other)

@@ -13,10 +13,13 @@ Inference capacity economics is the shift from paying for per-developer seats to
 - Without isolated pools and budgets, one agent request can evict cache state or delay many completions; production needs capacity planning, backpressure, priorities, and graceful fallback. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - Self-hosting fits high, predictable, pooled demand, repeated workloads, controlled-data requirements, models that pass internal evaluations, and an existing platform team. Subscriptions or APIs fit sporadic use, small teams, unpredictable concurrency, frontier-quality needs, or urgency. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - There is no universal break-even number. Cloudflare's 77% saving describes one enormous, repetitive security workload, not a bank, a 20-person startup, or autonomous debugging. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- From the investor side: token usage can grow tenfold while an infrastructure operator still earns a poor return if prices fall faster, capacity idles, energy costs rise, or new hardware makes the old obsolete early. ([[posts/how-early-bubble-warnings-ai-2026]])
 
 ## Tensions and open questions
 
 > Maintainer note: [[concepts/harness-evaluation]] (harness post) says tokens are a resource measure, not money. This post makes the same point from the operator side: cost depends on utilization and staff, not token counts alone.
+
+> Maintainer note: the bubble post ([[posts/how-early-bubble-warnings-ai-2026]]) applies the same utilization logic to datacenter operators and their financiers rather than to an enterprise platform team. Cheaper compute helps the buyer here and hurts the asset owner there; the two posts do not reference each other.
 
 ## Related
 
@@ -31,3 +34,6 @@ Inference capacity economics is the shift from paying for per-developer seats to
 - [[sources/sglang-hyperparameter-tuning-docs]]
 - [[sources/gitlab-vllm-gpt-oss-120b-reference]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[concepts/ai-infrastructure-overinvestment]]
+- [[concepts/gpu-economic-life]]
+- [[posts/how-early-bubble-warnings-ai-2026]]

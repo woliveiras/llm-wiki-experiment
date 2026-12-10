@@ -44,3 +44,4 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - [[posts/coding-agent-execution-boundaries]]
 - [[concepts/agent-skill]]
 - [[posts/ai-agent-3d-printing-creality-k2]]
+- [[tools/chatgpt]]
