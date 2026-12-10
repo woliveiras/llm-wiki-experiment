@@ -54,6 +54,7 @@ Replacing an AI coding subscription does not require replacing every proprietary
 
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]. The post links to it for making the harness verifiable. This post covers who operates each harness layer; that one covers navigation and verification evidence.
 - [[posts/hype-check-on-loop-engineering]]. Both treat the environment around the agent as the control system. The hype check is about loop design; this post is about platform ownership.
+- [[posts/how-early-bubble-warnings-ai-2026]]. Both treat utilization of owned or reserved GPU capacity as a return question. This post applies it to a company's platform; the bubble post applies it to investors and the industry.
 - The post also links to /posts/run-copilot-style-assistant-locally-llm-vs-code/, which is not in the wiki and was not ingested.
 
 > Maintainer note: The post uses its own evidence labels: confirmed, company-reported, vendor-reported, and reported substitution. This wiki keeps those labels inside each "What the blog says" bullet.

@@ -7,6 +7,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]] — Argues weekly Sentry selection should use fixed rules and one human approval before GitHub Copilot gets a bounded, read-only investigation task.
 - [[posts/coding-agent-execution-boundaries]] — A post arguing that a Git worktree is only one layer of a coding agent's execution boundary.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — Argues companies unbundle AI coding subscriptions, moving control in-house first and adding private inference only where internal evaluations justify it.
+- [[posts/how-early-bubble-warnings-ai-2026]] — Argues the age of an AI bubble warning is weak evidence, and that its mechanism and explicit endpoint decide its value.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — Argues a reliable coding-agent harness must make the repository navigable for agents and move verification into executable, independent, measurable checks.
 - [[posts/hype-check-on-loop-engineering]] — Hype check arguing loop engineering is a real but narrower practice than its coverage suggests.
 - [[posts/turning-unknown-duplication-into-solid-architecture]] — Reviews a 636-clone monorepo duplication report group by group, giving each clone one canonical owner or a recorded reason to stay duplicated.
@@ -26,14 +27,17 @@ Catalog of every wiki page. Read this first.
 - [[concepts/asgi]] — Contract between an ASGI server and a Python web app: an async callable taking scope, receive, and send.
 - [[concepts/auto-reload]] — Dev-server cycle that restarts the whole server process when a watched file changes.
 - [[concepts/automation-bias]] — Tendency to lower scrutiny of polished automated output.
+- [[concepts/bubble-claim-layers]] — "AI bubble" as four separate claims about what might be mispriced, each with its own evidence.
 - [[concepts/canonical-owner]] — The single module that holds a shared rule, so changes to that rule happen in one place.
 - [[concepts/capacity-pool-economics]] — Compares per-seat subscriptions with shared internal capacity, whose cost depends on utilization, staff, and fallback.
+- [[concepts/circular-demand]] — Contracts and investments among chip suppliers, operators, labs, and hyperscalers that rest on one demand assumption.
 - [[concepts/closed-and-open-loops]] — Constrained loops versus exploratory loops, distinguished by verifiability.
 - [[concepts/comprehension-debt]] — Gap between what a team knows about its codebase and what it needs to maintain it.
 - [[concepts/control-plane-access]] — Control-plane access is authority to direct a runtime, such as a container daemon's API, rather than to run code inside one container.
 - [[concepts/control-plane-replacement]] — Replacing a per-seat client with a centrally governed agent or gateway, while model inference may stay external.
 - [[concepts/coordination-versus-containment]] — Coordination keeps one task's source, processes, and mutable services from colliding with another's.
 - [[concepts/dev-server-vs-production]] — Why a dev server optimized for fast feedback is not a production setup.
+- [[concepts/economic-life-of-hardware]] — The period in which an AI accelerator still earns enough to justify its cost, which can end before its physical life.
 - [[concepts/executable-controls]] — Workflow requirements enforced by gates or state transitions, as opposed to instructions the model is asked to follow.
 - [[concepts/hard-gates-before-scoring]] — Selection rule where binary eligibility gates run before any score, so a score only ranks candidates that are already allowed.
 - [[concepts/harness-engineering]] — The operating environment that makes a coding agent useful, at project level or as the execution and verification system around the model.
@@ -42,6 +46,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/idempotent-task-creation]] — Property that a rerun or retry produces the same task rather than a duplicate, built from stable keys, markers, and a search before creation.
 - [[concepts/illusion-of-explanatory-depth]] — Belief that one understands a mechanism better than one does, until asked to explain it.
 - [[concepts/independent-oracle]] — Tests or evaluators that can contradict an implementation because they carry information not drawn from it.
+- [[concepts/infrastructure-overbuild]] — Long-run demand that is directionally right while the amount, timing, price, or financing of construction is wrong.
 - [[concepts/intentional-duplication]] — A clone group kept on purpose, with a recorded reason, because its copies serve different domains, roles, or control points.
 - [[concepts/isolation-boundaries]] — Layers (branch, worktree, container or VM, dedicated service resources) that each separate one kind of shared state, and none covers the others.
 - [[concepts/lifespan-events]] — Startup and shutdown hooks an ASGI app runs once per server process, re-run on every reload.
@@ -54,6 +59,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/permission-versus-sandbox]] — A permission decides whether an operation needs consent.
 - [[concepts/private-inference]] — Model endpoints run inside an approved data boundary: on-premises, a private cloud account, or dedicated capacity.
 - [[concepts/proportional-verification]] — Matching verification depth to a change's risk, so routine and critical changes get different gates.
+- [[concepts/return-calculation-chain]] — The chain of costs and payments from a chip sale to the end customer, where each layer must earn enough to pay upstream.
 - [[concepts/run-variance]] — Spread in cost and outcome across repeated runs of the same agent task.
 - [[concepts/safe-execution]] — Worktrees, sandboxing, and scoped credentials that bound what a loop can touch.
 - [[concepts/scale-of-command]] — Seven-level scale from running code to reconstructing it from requirements.
@@ -62,9 +68,12 @@ Catalog of every wiki page. Read this first.
 - [[concepts/task-service-resources]] — Task-specific service resources are databases, schemas, queues, buckets, tenants, storage prefixes, or ports allocated to one task, so that mutable application state from different tasks does not collide.
 - [[concepts/trajectory-telemetry]] — Recorded actions of an agent run (reads, tools, gates, permissions) kept as evidence beyond the final diff.
 - [[concepts/untrusted-observability-data]] — Telemetry text such as exception messages, URLs, and tags that can carry user-controlled content and must be treated as data, not instructions.
+- [[concepts/warning-indicators]] — Observable signals an AI investment cycle may be turning, such as capex outrunning revenue and persistent negative free cash flow.
+- [[concepts/warning-lead-time]] — Elapsed time from a public warning that named a mechanism to an explicit endpoint.
 
 
 ## Tools
+- [[tools/chatgpt]] — OpenAI's chat product, whose public release starts the post's AI-bubble timeline.
 - [[tools/claude-code]] — Anthropic's coding agent, named as the environment for two cited studies.
 - [[tools/code-puppy]] — Walmart's open-source, MIT-licensed coding agent with multiple providers and local endpoints.
 - [[tools/codecompose]] — Meta's internal completion system on a fine-tuned InCoder model, with 2023 deployment figures.
@@ -107,6 +116,9 @@ Catalog of every wiki page. Read this first.
 - [[sources/ahmad-comprehension-debt-2026]] — Ahmad, _Comprehension Debt in GenAI-Assisted Software Engineering Projects_ (arXiv 2604.13277, 2026).
 - [[sources/al-madi-copilot-readability-2022]] — Al Madi, readability and visual inspection of GitHub Copilot code (ASE 2022).
 - [[sources/alibaba-cloud-qoder-agent]] — Alibaba Cloud, documentation for the Qoder agent (date not listed).
+- [[sources/alphabet-10q-q2-2026]] — Alphabet Form 10-Q for the quarter ended June 30, 2026.
+- [[sources/alphabet-q2-2026-results]] — Alphabet second-quarter 2026 results, SEC Exhibit 99.1.
+- [[sources/amazon-q2-2026-results]] — Amazon second-quarter 2026 results release, with AWS and free cash flow figures.
 - [[sources/ant-codefuse-13b-2023]] — Ant Group, _CodeFuse-13B_ (arXiv 2310.06266v2, date not listed).
 - [[sources/anthropic-claude-code-goal]] — Anthropic docs on keeping Claude Code working toward a goal.
 - [[sources/anthropic-claude-code-hooks]] — Anthropic docs on automating actions with hooks.
@@ -114,9 +126,14 @@ Catalog of every wiki page. Read this first.
 - [[sources/asgi-spec]] — ASGI specification, the server and application interface (undated, as listed).
 - [[sources/bai-token-consumption-agentic-coding-2026]] — Bai et al., _How Do AI Agents Spend Your Money?_ (arXiv 2604.22750, 2026, as listed).
 - [[sources/barke-grounded-copilot-2023]] — Barke et al., _Grounded Copilot_ (OOPSLA 2023).
+- [[sources/bis-annual-economic-report-2026]] — BIS 2026 Annual Economic Report, _Progress and peril_, on debt-financed AI investment.
+- [[sources/bis-bulletin-130-ai-global-economy]] — BIS Bulletin 130, _AI and the global economy_ (References only in the post).
+- [[sources/bis-caruana-spanish-parliament-2017]] — BIS speech by Caruana (2017) describing the Spanish housing warning of 2003.
+- [[sources/bis-working-paper-1367-ai-investment-race]] — BIS working paper 1367, _The AI investment race_ (July 2026, as the post gives it).
 - [[sources/business-insider-japan-walmart-code-puppy-2026]] — Business Insider Japan, Code Puppy at Walmart (June 2026, as listed).
 - [[sources/caid-asynchronous-agents-2026]] — Geng and Neubig, _Effective Strategies for Asynchronous Software Engineering Agents_ (arXiv 2603.21489, version 2, 2026, preprint as listed).
 - [[sources/chen-agent-generated-tests-2026]] — Chen et al., _Rethinking the Value of Agent-Generated Tests_ (arXiv 2602.07900, 2026, as listed).
+- [[sources/cisco-2001-annual-report]] — Cisco 2001 Annual Report, cited for fiscal 2000 results and a fiscal 2001 provision.
 - [[sources/claude-code-cli-usage]] — Anthropic, Claude Code CLI reference (date not listed).
 - [[sources/claude-code-desktop]] — Anthropic, Claude Code desktop documentation (date not listed).
 - [[sources/claude-code-devcontainer-docs]] — Anthropic documentation on running Claude Code in Dev Containers, listed by the post.
@@ -133,6 +150,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/compose-ps]] — Docker Compose CLI reference for `ps`, listed by the post for inspecting a project before cleanup.
 - [[sources/compose-service-reference]] — Docker Compose file reference for services, listed by the post for `container_name`, ports, and volume behavior.
 - [[sources/compose-volume-reference]] — Docker Compose file reference for volumes, listed by the post for the rule that custom global names and `external: true` volumes escape project naming.
+- [[sources/coreweave-10q-q2-2026]] — CoreWeave Form 10-Q for the quarter ended June 30, 2026, with debt figures.
 - [[sources/creality-cloud]] — Creality Cloud model website, named as a place the author downloaded models.
 - [[sources/creality-support-wiki]] — Creality's support wiki, listed in the K2 post's references only.
 - [[sources/cursor-3-changelog]] — Cursor, _Cursor 3: New Cursor Interface_ (date not listed).
@@ -156,11 +174,15 @@ Catalog of every wiki page. Read this first.
 - [[sources/docker-run-containers]] — Docker documentation on running containers, listed by the post; the body's privileged-mode description is attributed to Docker's run documentation.
 - [[sources/docker-userns-remap]] — Docker documentation on user-namespace remapping, listed by the post.
 - [[sources/docker-volumes]] — Docker documentation on volumes, listed by the post.
+- [[sources/ecb-fsr-november-2023]] — ECB Financial Stability Review, November 2023, discussing an AI-related asset-price bubble.
+- [[sources/ecb-fsr-november-2024]] — ECB Financial Stability Review, November 2024, as the ECB's return to the subject.
+- [[sources/ecb-fsr-november-2025]] — ECB Financial Stability Review, November 2025, with survey results on AI stocks.
 - [[sources/fastapi-async-docs]] — FastAPI docs on concurrency and async/await.
 - [[sources/fastapi-cli-docs]] — FastAPI docs on the FastAPI CLI, `fastapi dev`, and `fastapi run`.
 - [[sources/fastapi-deployment-docs]] — FastAPI docs on deployment.
 - [[sources/fastapi-lifespan-events]] — FastAPI docs on lifespan startup and shutdown events.
 - [[sources/fastapi-source-applications]] — FastAPI source file `applications.py` on GitHub (master branch, as listed).
+- [[sources/federal-reserve-history-paul-warburg]] — Federal Reserve History page on Paul M. Warburg and his 1929 warning.
 - [[sources/ferdowsi-live-programming-2024]] — Ferdowsi et al., validating AI-generated code with live programming (CHI 2024).
 - [[sources/firecracker-design]] — Firecracker design document, cited by the post for its Linux/KVM design and Linux-guest scope.
 - [[sources/firecracker-prod-host-setup]] — Firecracker production host setup guide, listed by the post.
@@ -186,6 +208,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/github-copilot-extending-with-mcp]] — GitHub documentation on extending the Copilot coding agent with MCP servers, cited by the post for its MCP configuration (date not listed).
 - [[sources/github-ssh-agent-forwarding]] — GitHub documentation on SSH agent forwarding, listed by the post.
 - [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on self-hosted Duo models and the AI gateway.
+- [[sources/greenspan-challenge-central-banking-1996]] — Greenspan speech, December 5, 1996, with the "irrational exuberance" warning.
 - [[sources/infralovers-mac-mini-opencode-2026]] — Infralovers, Mac Mini and OpenCode proof of concept (March 3, 2026).
 - [[sources/jetbrains-mellum-training-2025]] — JetBrains, how Mellum was trained for code completion (April 2025).
 - [[sources/jscpd-documentation]] — jscpd project README, cited by the duplication post for the tool it ran.
@@ -200,11 +223,16 @@ Catalog of every wiki page. Read this first.
 - [[sources/linux-namespaces-manual]] — Linux manual page for namespaces, listed by the post for the process, mount, network, and user isolation mechanisms behind containers.
 - [[sources/makerworld]] — MakerWorld model website, named as a place the author downloaded models.
 - [[sources/meta-codecompose-2023]] — Meta, _AI-assisted Code Authoring at Scale_ (2023, as listed; arXiv 2305.12050).
+- [[sources/meta-q2-2026-results]] — Meta second-quarter 2026 results release, with full-year capex guidance.
 - [[sources/microsoft-containers-vs-vms]] — Microsoft documentation comparing containers and virtual machines, listed by the post.
+- [[sources/microsoft-fy2026-q4-earnings-call]] — Microsoft fiscal 2026 fourth-quarter earnings call, with capex and short-lived assets.
 - [[sources/microsoft-windows-container-security]] — Microsoft documentation on Windows container security boundaries, listed by the post.
 - [[sources/microsoft-windows-hyperv-containers]] — Microsoft documentation on Windows container isolation modes, listed by the post for process-isolated and Hyper-V-isolated containers.
 - [[sources/mindstudio-what-is-loop-engineering]] — MindStudio article on loop engineering for AI coding agents (June 2026, as listed).
 - [[sources/mistral-introducing-mistral-code]] — Mistral AI, _Introducing Mistral Code_ (June 4, 2025, as listed).
+- [[sources/multpl-shiller-pe-by-month]] — Multpl table of the Shiller PE ratio by month, used for the September 2026 CAPE reading.
+- [[sources/nasdaq-ai-another-bubble-nasdaq-100]] — Nasdaq Global Indexes, _Is AI Another Bubble for the Nasdaq-100?_ (2025).
+- [[sources/nvidia-q2-fy2027-results]] — Nvidia second-quarter fiscal 2027 results release.
 - [[sources/oci-runtime-spec-config]] — Open Container Initiative runtime specification, configuration section, listed by the post as a general reference for container runtime settings.
 - [[sources/oci-runtime-spec-linux-config]] — OCI runtime specification page for Linux-specific configuration, which the post cites for how a runtime combines namespaces, mounts, devices, capabilities, and resource limits.
 - [[sources/openai-agent-approvals-security]] — OpenAI documentation on agent approvals and security, listed by the post among its coding-agent execution references.
@@ -215,6 +243,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/openai-codex-sandboxing]] — OpenAI Codex docs on the sandbox.
 - [[sources/openai-codex-skills]] — OpenAI Codex docs on Agent Skills.
 - [[sources/openai-codex-worktrees]] — OpenAI, _Git worktrees in Codex_ (date not listed).
+- [[sources/openai-introducing-chatgpt]] — OpenAI, _Introducing ChatGPT_, cited for the November 30, 2022 public release.
 - [[sources/orlanski-slopcodebench-2026]] — Orlanski et al., _SlopCodeBench_ (arXiv 2603.24755, version 2, 2026, as listed).
 - [[sources/owasp-top-10-agentic-applications-2026]] — OWASP Top 10 for Agentic Applications for 2026 (December 2025, as listed).
 - [[sources/owasp-top-10-llm-applications]] — OWASP Top 10 for Large Language Model Applications.
@@ -228,6 +257,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/printables]] — Printables model website, named as a place the author downloaded models.
 - [[sources/pydantic-docs]] — Pydantic documentation for data validation and serialization.
 - [[sources/qiao-genai-code-comprehension-review-2025]] — Qiao et al., systematic review of GenAI assistants for code comprehension (TOCE 2025).
+- [[sources/rajan-financial-development-riskier-2005]] — Rajan, _Has Financial Development Made the World Riskier?_ (2005).
 - [[sources/reuters-alibaba-claude-code-ban-2026]] — Reuters, via Investing.com, on Alibaba's Claude Code decision (July 3, 2026, as listed).
 - [[sources/risko-cognitive-offloading-2016]] — Risko and Gilbert, _Cognitive Offloading_ (Trends in Cognitive Sciences 2016).
 - [[sources/rozenblit-keil-explanatory-depth-2002]] — Rozenblit and Keil, illusion of explanatory depth (Cognitive Science 2002).
@@ -239,6 +269,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/sentry-api-rate-limits]] — Sentry documentation on API rate limits, cited by the post for its retry and backoff rule (date not listed).
 - [[sources/sentry-mcp]] — Sentry documentation on its remote MCP server, cited by the post for read-only context after approval; the post calls it beta (date not listed).
 - [[sources/sglang-hyperparameter-tuning-docs]] — SGLang documentation on serving hyperparameters.
+- [[sources/shiller-online-data]] — Robert Shiller's online data page (References only in the post).
 - [[sources/shinn-reflexion-2023]] — Shinn et al., Reflexion (arXiv 2303.11366, 2023).
 - [[sources/simon-willison-designing-agentic-loops]] — Simon Willison, _Designing agentic loops_ (September 2025, as listed).
 - [[sources/skills-cli-docs]] — Documentation for the skills CLI, linked for installing Agent Skills.
@@ -248,6 +279,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/starlette-website]] — Starlette project website.
 - [[sources/swe-agent-2024]] — Yang et al., _SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering_ (arXiv 2405.15793; post lists NeurIPS 2024).
 - [[sources/tang-eye-tracking-llm-code-2024]] — Tang et al., eye tracking of developers validating LLM-generated code (arXiv 2405.16081, 2024).
+- [[sources/techcrunch-generative-ai-bubble-2023]] — TechCrunch, _Whoops! Is generative AI already becoming a bubble?_ (January 5, 2023).
 - [[sources/trivedi-code-cleanliness-2026]] — Trivedi and Schmitt, _Does Code Cleanliness Affect Coding Agents?_ (arXiv 2605.20049, 2026, as listed).
 - [[sources/uv-projects-guide]] — uv guide on working on projects, `pyproject.toml`, and the lockfile.
 - [[sources/uv-run-docs]] — uv docs on running commands in projects.

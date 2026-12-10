@@ -25,3 +25,4 @@ The post's model for comparing a subscription with an internal platform. A subsc
 - [[concepts/private-inference]]
 - [[concepts/model-routing]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[concepts/infrastructure-overbuild]]. The same utilization logic at industry scale. This link is the wiki's synthesis, not a claim the platforms post makes.
