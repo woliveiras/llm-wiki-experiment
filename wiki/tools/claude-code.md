@@ -14,8 +14,11 @@ Anthropic's coding agent. The harness post does not describe its internals and u
 - Local Claude Code runs on the local machine under permissions, with optional OS sandboxing for Bash on supported platforms. Native Windows sandboxing is unsupported. ([[posts/coding-agent-execution-boundaries]], [[sources/claude-code-sandboxing-docs]])
 - If the sandbox cannot start, Claude Code warns and runs unsandboxed by default, unless `sandbox.failIfUnavailable` is enabled. The post says an unsandboxed retry is a separate policy. ([[posts/coding-agent-execution-boundaries]], [[sources/claude-code-sandboxing-docs]])
 - Claude Code on the web runs in an Anthropic-managed isolated VM per session, described as a research preview, or on organization-managed infrastructure. Connected account scope still matters. ([[posts/coding-agent-execution-boundaries]], [[sources/claude-code-on-the-web-docs]])
+- The cost post describes Claude Code as combining terminal, IDE, app, hooks, skills, subagents, MCP, and isolated cloud environments. It lists Pro at US$ 20, and US$ 100 and US$ 200 plans for more usage, and says usage and API credits may follow separate rules. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]], [[sources/anthropic-claude-plans-pricing]], [[sources/anthropic-claude-code-features-overview]])
 
 ## Version-specific claims
+
+- Plan prices and the feature list are as the cost post documented them on November 25, 2026. Not verified; the web was not fetched.
 
 - The sandbox and web-VM bullets above reflect documentation checked on August 15, 2026, and the post describes the web VM as a research preview at that date.
 - Claude Sonnet 4.6 in Claude Code, from the cleanliness study (arXiv:2605.20049, 2026, as listed by the post). The pass-rate and token results are specific to this model and harness.
@@ -39,3 +42,6 @@ Anthropic's coding agent. The harness post does not describe its internals and u
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
 - [[concepts/isolation-boundaries]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[tools/antigravity]]
+

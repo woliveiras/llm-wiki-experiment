@@ -12,9 +12,13 @@ METR's randomized study of early-2025 AI tools with experienced open-source deve
 ## Cited by
 
 - [[posts/intention-is-all-you-need]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] (the body names the study; the reference list gives the arXiv version, see [[sources/becker-early-2025-ai-open-source-productivity-2025]])
 
 ## Used to support
 
 - 16 developers worked on 246 tasks in familiar repositories. ([[posts/intention-is-all-you-need]])
 - Developers took 19% longer when AI was allowed. ([[posts/intention-is-all-you-need]])
 - The post says the result does not measure participants' intentions, and should not be presented as a verdict on today's tools. ([[posts/intention-is-all-you-need]])
+
+> Maintainer note: The cost post cites the same study through its arXiv version. The identification rests on matching counts (16 developers or maintainers, 246 tasks, 19% longer). This is the wiki's inference; neither source states the link. Not verified.
+

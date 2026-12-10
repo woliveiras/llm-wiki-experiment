@@ -20,9 +20,13 @@ The post's efficiency requirement: evaluate repeated runs, report distributions,
 
 > Maintainer note: Financial cost also depends on pricing, cache behavior, queueing, and infrastructure, which the post lists but does not quantify. Not verified.
 
+> Maintainer note: The cost post's pilot ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]) asks for repeated measurements of tokens, retries, review, and rework on a buyer's own tasks. It does not cite the run-variance studies on this page.
+
 ## Related
 
 - [[concepts/trajectory-telemetry]]
 - [[concepts/longitudinal-erosion]]
 - [[concepts/loop-engineering]]
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
+- [[concepts/cost-per-accepted-task]]. Averages cost over accepted tasks; this page covers the spread the average can hide.
+

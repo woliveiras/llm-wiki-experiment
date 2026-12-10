@@ -54,6 +54,7 @@ Industry:
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]. Places one human approval before the agent starts. The approval-before-start model is the one the post compares with per-action approval.
 - [[posts/coding-agent-execution-boundaries]]. Argues that approval prompts do not replace a sandbox. This post's permission and escalation questions rest on the same distinction.
 - [[posts/hype-check-on-loop-engineering]]. Describes maker, checker, and verifier roles. Comparing them with the execution, authority, and accountability split is this wiki's synthesis, not the post's claim.
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]. Also counts review and oversight time as costs, using cost per accepted task rather than approval counts.
 
 > Maintainer note: The post refers to an earlier article, code-review-in-the-ai-era-we-need-to-change, which is not in the wiki. The interrupt criteria and the cost measures are the post's own proposals; the post says they are for a team to evaluate, and no cited study tests them.
 
@@ -66,3 +67,4 @@ Industry:
 > Maintainer note: The post lists Park et al. as "under review" and Yu et al. as accepted at a workshop. The wiki records these statuses as the post gives them, and does not treat either as published in a peer-reviewed venue.
 
 > Maintainer note: Frontmatter pubDate is 2026-10-22, published true. Not changed.
+

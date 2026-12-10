@@ -61,6 +61,7 @@ Treating the presence of generative AI as enough to dismiss work is a mistake. G
 
 - [[posts/your-code-looks-professional-can-you-explain-it]]. The post links to it for the gap between polished code and understanding. It supports the point that generated code still needs to be understood enough to maintain.
 - [[posts/human-approval-agent-workflows-evidence]]. Also reads habituation and approval evidence as incomplete. The intention post does not cite it, and the link is this wiki's synthesis.
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]. Cites the same METR 2025 study as a slower result, and does not treat it as a verdict on tools.
 
 > Maintainer note: The introduction says intention should be recognized "before starting to judge the result." The closing section says to judge intention "through the choices people make when the output disappoints them." The two are not contradictory, but the post does not reconcile them. Both are kept here as stated.
 
@@ -79,3 +80,4 @@ Treating the presence of generative AI as enough to dismiss work is a mistake. G
 > Maintainer note: The Therabot trial result is an initial benefit in one trial, against a waiting list, in a subgroup with depressive symptoms. The post says so. The wiki keeps that scope.
 
 > Maintainer note: The post's frontmatter gives pubDate 2026-10-24 and published true. Not changed.
+

@@ -19,6 +19,8 @@ The post's model for comparing a subscription with an internal platform. A subsc
 
 > Maintainer note: The post's cost list (power, cooling, staff, patches, fallback) is not quantified anywhere in the post.
 
+> Maintainer note: The cost post ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]) applies a similar break-even test to one developer's plan upgrade, using cost per accepted task, and does not discuss shared capacity. The two share the logic of comparing a fixed cost with utilization. This link is the wiki's synthesis.
+
 ## Related
 
 - [[concepts/control-plane-replacement]]
@@ -26,3 +28,5 @@ The post's model for comparing a subscription with an internal platform. A subsc
 - [[concepts/model-routing]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
 - [[concepts/infrastructure-overbuild]]. The same utilization logic at industry scale. This link is the wiki's synthesis, not a claim the platforms post makes.
+- [[concepts/cost-per-accepted-task]]. The per-task measure the cost post uses for an individual plan decision.
+

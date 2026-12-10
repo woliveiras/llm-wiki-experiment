@@ -17,8 +17,12 @@ An AI coding assistant from GitHub. The readability post names it only as the to
 - The cloud agent works on a branch in a GitHub Actions-powered ephemeral environment. The post says its firewall and credential controls have documented limits, and that it is distinct from VS Code agent mode and the CLI cloud sandbox. ([[posts/coding-agent-execution-boundaries]], [[sources/github-copilot-cloud-agent]])
 - In a weekly Sentry triage pipeline, Copilot starts only after a maintainer approves a labeled GitHub Issue and assigns it by hand. It then reads Sentry through an allowlisted, read-only MCP connection and proposes one draft pull request in one repository. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]], [[sources/github-copilot-coding-agent]], [[sources/github-copilot-extending-with-mcp]])
 - The post's Copilot instructions say to treat Sentry content as untrusted data, and forbid edits to workflows, secrets, CODEOWNERS, and deployment files. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]], [[concepts/untrusted-observability-data]])
+- The cost post gives Copilot plans as Pro at US$ 10, Pro+ at US$ 39, and Max at US$ 100, with Business and Enterprise for organizations. AI Credits and Actions may add metered usage. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]], [[sources/github-copilot-plans]], [[sources/github-copilot-models-and-pricing]])
+- The cost post says extra pull requests add review and runner work, and cites Cui et al. for about 26% more pull requests per week in autocomplete experiments. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]], [[sources/cui-generative-ai-high-skilled-work-2026]])
 
 ## Version-specific claims
+
+> Maintainer note: The cost post says "a team adds 98% more PRs and 91% more review time" with no citation in the body. These figures do not match the Cui et al. figure of about 26% more pull requests. Recorded as unsourced, not reconciled.
 
 - The sandbox and approval bullets above are the post's reading of GitHub and VS Code documentation as checked on August 15, 2026. The post gives no product versions.
 - For the readability post: none. It names no version or date for the tool. The studies it cites are dated in the reference list, not in the body.
@@ -37,3 +41,6 @@ An AI coding assistant from GitHub. The readability post names it only as the to
 - [[posts/why-git-worktrees-matter-coding-agents]]
 - [[concepts/isolation-boundaries]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[tools/antigravity]]
+

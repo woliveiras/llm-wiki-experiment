@@ -14,6 +14,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/human-approval-agent-workflows-evidence]] — Reviews studies on human approval for agent actions and pull requests, finds no direct evidence for a general oversight recipe, and proposes judging each decision by its evidence.
 - [[posts/hype-check-on-loop-engineering]] — Hype check arguing loop engineering is a real but narrower practice than its coverage suggests.
 - [[posts/intention-is-all-you-need]] — Argues generative AI work can be good when its author intends good work, and that intention is judged through choices made after disappointing output.
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — Proposes cost per accepted task, including failed attempts and human review, as the comparison unit for six AI coding tools, with a pilot to measure it.
 - [[posts/turning-unknown-duplication-into-solid-architecture]] — Reviews a 636-clone monorepo duplication report group by group, giving each clone one canonical owner or a recorded reason to stay duplicated.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — Walkthrough of what `uv run fastapi dev` starts, from environment setup through ASGI, auto-reload, and the limits of the dev server.
 - [[posts/why-git-worktrees-matter-coding-agents]] — Argues Git worktrees give concurrent agents separate checked-out files, but isolate source state only, not processes, services, or integration.
@@ -41,6 +42,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/control-plane-access]] — Control-plane access is authority to direct a runtime, such as a container daemon's API, rather than to run code inside one container.
 - [[concepts/control-plane-replacement]] — Replacing a per-seat client with a centrally governed agent or gateway, while model inference may stay external.
 - [[concepts/coordination-versus-containment]] — Coordination keeps one task's source, processes, and mutable services from colliding with another's.
+- [[concepts/cost-per-accepted-task]] — Total cost, including failed attempts and human review, divided by tasks that are accepted and remain maintainable.
 - [[concepts/dev-server-vs-production]] — Why a dev server optimized for fast feedback is not a production setup.
 - [[concepts/economic-life-of-hardware]] — The period in which an AI accelerator still earns enough to justify its cost, which can end before its physical life.
 - [[concepts/executable-controls]] — Workflow requirements enforced by gates or state transitions, as opposed to instructions the model is asked to follow.
@@ -64,6 +66,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/loop-failure-modes]] — Recurring ways agent loops fail even when each step looks reasonable.
 - [[concepts/maker-checker-verifier]] — Role split for changing, judging, and objectively checking agent output.
 - [[concepts/microvm]] — A virtual machine with a narrow device model and its own guest kernel, contrasted with containers and gVisor.
+- [[concepts/model-harness-plan-separation]] — Separates the model, the harness, and the commercial plan so a cost comparison can hold one layer fixed.
 - [[concepts/model-routing]] — Choosing a model backend per request by task class, sensitivity, latency, and cost.
 - [[concepts/mutation-testing]] — Deliberate code alterations used to check whether a test suite rejects them; surviving alterations show suite gaps.
 - [[concepts/permission-profile]] — A named set of filesystem and network rules that the host backend enforces on a launched process, separate from the approval policy.
@@ -87,6 +90,7 @@ Catalog of every wiki page. Read this first.
 
 
 ## Tools
+- [[tools/antigravity]] — Google coding product that the cost post groups with Gemini CLI, since the plan and access route depends on the account and product.
 - [[tools/bubblewrap]] — Linux sandboxing utility that Codex's Linux backend uses for mount, network, and seccomp controls, as the post describes it.
 - [[tools/chatgpt]] — OpenAI's chat product, whose public release starts the post's AI-bubble timeline.
 - [[tools/claude-code]] — Anthropic's coding agent, named as the environment for two cited studies.
@@ -137,14 +141,20 @@ Catalog of every wiki page. Read this first.
 - [[sources/alphabet-q2-2026-results]] — Alphabet second-quarter 2026 results, SEC Exhibit 99.1.
 - [[sources/amazon-q2-2026-results]] — Amazon second-quarter 2026 results release, with AWS and free cash flow figures.
 - [[sources/ant-codefuse-13b-2023]] — Ant Group, _CodeFuse-13B_ (arXiv 2310.06266v2, date not listed).
+- [[sources/anthropic-claude-code-features-overview]] — Anthropic, _Extend Claude Code_ (accessed November 25, 2026, as listed).
 - [[sources/anthropic-claude-code-goal]] — Anthropic docs on keeping Claude Code working toward a goal.
 - [[sources/anthropic-claude-code-hooks]] — Anthropic docs on automating actions with hooks.
 - [[sources/anthropic-claude-code-sandboxing]] — Anthropic article on secure, autonomous Claude Code (October 2025, as listed).
+- [[sources/anthropic-claude-plans-pricing]] — Anthropic, _Plans & pricing_ (accessed November 25, 2026, as listed).
 - [[sources/anthropic-measuring-agent-autonomy]] — Anthropic research (February 2026) linking agent experience with more automatic approvals and interruptions.
+- [[sources/antigravity-browser-use]] — Google, Antigravity _Browser use_ documentation (accessed November 25, 2026, as listed).
+- [[sources/antigravity-plans]] — Google, Antigravity _Plans_ documentation (accessed November 25, 2026, as listed).
+- [[sources/antigravity-remote-agents]] — Google, Antigravity _Remote Agents_ documentation (accessed November 25, 2026, as listed).
 - [[sources/apple-app-store-transparency-reports]] — Apple's App Store Transparency Reports 2022 to 2025: catalog and review counts.
 - [[sources/asgi-spec]] — ASGI specification, the server and application interface (undated, as listed).
 - [[sources/bai-token-consumption-agentic-coding-2026]] — Bai et al., _How Do AI Agents Spend Your Money?_ (arXiv 2604.22750, 2026, as listed).
 - [[sources/barke-grounded-copilot-2023]] — Barke et al., _Grounded Copilot_ (OOPSLA 2023).
+- [[sources/becker-early-2025-ai-open-source-productivity-2025]] — Becker et al., _Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity_ (arXiv 2507.09089v2, preprint).
 - [[sources/bis-annual-economic-report-2026]] — BIS 2026 Annual Economic Report, _Progress and peril_, on debt-financed AI investment.
 - [[sources/bis-bulletin-130-ai-global-economy]] — BIS Bulletin 130, _AI and the global economy_ (References only in the post).
 - [[sources/bis-caruana-spanish-parliament-2017]] — BIS speech by Caruana (2017) describing the Spanish housing warning of 2003.
@@ -173,9 +183,13 @@ Catalog of every wiki page. Read this first.
 - [[sources/coreweave-10q-q2-2026]] — CoreWeave Form 10-Q for the quarter ended June 30, 2026, with debt figures.
 - [[sources/creality-cloud]] — Creality Cloud model website, named as a place the author downloaded models.
 - [[sources/creality-support-wiki]] — Creality's support wiki, listed in the K2 post's references only.
+- [[sources/cui-generative-ai-high-skilled-work-2026]] — Cui et al., _The Effects of Generative AI on High-Skilled Work_ (_Management Science_, published online February 27, 2026, as listed).
 - [[sources/cursor-3-changelog]] — Cursor, _Cursor 3: New Cursor Interface_ (date not listed).
 - [[sources/cursor-background-agents]] — Cursor, background agents documentation (date not listed).
+- [[sources/cursor-cloud-agent-capabilities]] — Cursor, cloud agent _Capabilities_ documentation (accessed November 25, 2026, as listed).
 - [[sources/cursor-cloud-agent-security]] — Cursor documentation on Cloud Agent security, cited by the post for its dedicated managed Firecracker microVM.
+- [[sources/cursor-models-and-pricing]] — Cursor, _Models & Pricing_ documentation (accessed November 25, 2026, as listed).
+- [[sources/cursor-pricing]] — Cursor, _Pricing_ page (accessed November 25, 2026, as listed).
 - [[sources/cursor-run-modes-docs]] — Cursor documentation on local Agent run modes, cited by the post for approvals, optional OS sandboxing, and the "Run Everything" mode.
 - [[sources/dartmouth-therabot-development-2025]] — Dartmouth news on Therabot's development with specialist involvement and monitoring.
 - [[sources/devcontainers-spec]] — Development Containers specification, cited by the post as a format that can define either a bind-mounted or an in-environment clone workflow.
@@ -231,8 +245,11 @@ Catalog of every wiki page. Read this first.
 - [[sources/github-copilot-cloud-and-local-sandboxes]] — GitHub documentation on Copilot cloud and local sandboxes, cited by the post for the CLI's host execution default and opt-in sandbox modes.
 - [[sources/github-copilot-coding-agent]] — GitHub documentation on the Copilot coding agent, cited by the post for the investigation and draft pull request flow (date not listed).
 - [[sources/github-copilot-extending-with-mcp]] — GitHub documentation on extending the Copilot coding agent with MCP servers, cited by the post for its MCP configuration (date not listed).
+- [[sources/github-copilot-models-and-pricing]] — GitHub, _Models and pricing for GitHub Copilot_ (accessed November 25, 2026, as listed).
+- [[sources/github-copilot-plans]] — GitHub, _Plans for GitHub Copilot_ (accessed November 25, 2026, as listed).
 - [[sources/github-ssh-agent-forwarding]] — GitHub documentation on SSH agent forwarding, listed by the post.
 - [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on self-hosted Duo models and the AI gateway.
+- [[sources/google-ai-plans-individual]] — Google, _Google AI Pro & Ultra_ subscription page (accessed November 25, 2026, as listed).
 - [[sources/greenspan-challenge-central-banking-1996]] — Greenspan speech, December 5, 1996, with the "irrational exuberance" warning.
 - [[sources/gvisor-filesystem]] — gVisor user guide on the filesystem, listed by the post.
 - [[sources/gvisor-performance-guide]] — gVisor architecture guide on performance, listed by the post.
@@ -251,6 +268,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/linux-namespaces-manual]] — Linux manual page for namespaces, listed by the post for the process, mount, network, and user isolation mechanisms behind containers.
 - [[sources/linux-seccomp-bpf]] — Linux kernel documentation on seccomp BPF filters, listed by the post.
 - [[sources/lossin-e-flux-unsupervised]] — R. H. Lossin's e-flux critique of *Unsupervised*.
+- [[sources/lyalin-mullen-gemini-cli-antigravity-transition-2026]] — Lyalin and Mullen, _An important update: Transitioning Gemini CLI to Antigravity CLI_ (Google Developers Blog, May 19, 2026).
 - [[sources/makerworld]] — MakerWorld model website, named as a place the author downloaded models.
 - [[sources/meta-codecompose-2023]] — Meta, _AI-assisted Code Authoring at Scale_ (2023, as listed; arXiv 2305.12050).
 - [[sources/meta-q2-2026-results]] — Meta second-quarter 2026 results release, with full-year capex guidance.
@@ -273,6 +291,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/oci-runtime-spec-v1-3-0-linux-config]] — OCI Runtime Specification 1.3.0 Linux configuration page, listed by the post; the wiki's other copy tracks the main branch.
 - [[sources/openai-agent-approvals-security]] — OpenAI documentation on agent approvals and security, listed by the post among its coding-agent execution references.
 - [[sources/openai-auto-review-2026]] — OpenAI Alignment Research Blog (April 2026) on automated review of agent actions without synchronous human oversight.
+- [[sources/openai-chatgpt-pricing]] — OpenAI, _Pricing_ page for ChatGPT and Codex plans (accessed November 25, 2026, as listed).
 - [[sources/openai-codex-cloud-environments]] — OpenAI, Codex cloud environments (date not listed).
 - [[sources/openai-codex-follow-goals]] — OpenAI Codex docs on following a goal.
 - [[sources/openai-codex-hooks]] — OpenAI Codex docs on hooks.
@@ -284,6 +303,10 @@ Catalog of every wiki page. Read this first.
 - [[sources/openai-codex-worktrees]] — OpenAI, _Git worktrees in Codex_ (date not listed).
 - [[sources/openai-inside-the-codex-sandbox]] — OpenAI engineering article "Inside the Codex sandbox" (November 18, 2026), listed by the sandbox post and not linked inline.
 - [[sources/openai-introducing-chatgpt]] — OpenAI, _Introducing ChatGPT_, cited for the November 30, 2022 public release.
+- [[sources/openai-what-is-chatgpt-plus]] — OpenAI, _What is ChatGPT Plus?_ help article (accessed November 25, 2026, as listed).
+- [[sources/opencode-docs]] — OpenCode, documentation introduction (accessed November 25, 2026, as listed).
+- [[sources/opencode-go-plan]] — OpenCode, Go plan documentation (accessed November 25, 2026, as listed).
+- [[sources/opencode-providers]] — OpenCode, providers documentation (accessed November 25, 2026, as listed).
 - [[sources/orlanski-slopcodebench-2026]] — Orlanski et al., _SlopCodeBench_ (arXiv 2603.24755, version 2, 2026, as listed).
 - [[sources/owasp-top-10-agentic-applications-2026]] — OWASP Top 10 for Agentic Applications for 2026 (December 2025, as listed).
 - [[sources/owasp-top-10-llm-applications]] — OWASP Top 10 for Large Language Model Applications.
@@ -342,6 +365,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/vscode-nonroot-devcontainers]] — Visual Studio Code documentation on non-root users in Dev Containers, listed by the post.
 - [[sources/vscode-sharing-git-credentials]] — Visual Studio Code documentation on sharing Git credentials with a container, listed by the post.
 - [[sources/watchfiles-docs]] — watchfiles project documentation.
+- [[sources/willison-embracing-parallel-coding-agents-2025]] — Simon Willison, _Embracing the parallel coding agent lifestyle_ (practitioner account, October 5, 2025).
 - [[sources/yan-user-authored-permission-policies-2026]] — Yan, arXiv 2608.27443, comparing approval for every action, automated routing, and user-authored permission rules.
 - [[sources/yao-react-2022]] — Yao et al., ReAct (arXiv 2210.03629, 2022).
 - [[sources/yu-habituation-at-the-gate-2026]] — Yu et al., arXiv 2606.22721 (accepted at a KDD 2026 workshop), approval rising and comments falling in agent pull-request reviews.

@@ -56,6 +56,7 @@ Replacing an AI coding subscription does not require replacing every proprietary
 - [[posts/hype-check-on-loop-engineering]]. Both treat the environment around the agent as the control system. The hype check is about loop design; this post is about platform ownership.
 - [[posts/how-early-bubble-warnings-ai-2026]]. Both treat utilization of owned or reserved GPU capacity as a return question. This post applies it to a company's platform; the bubble post applies it to investors and the industry.
 - The post also links to /posts/run-copilot-style-assistant-locally-llm-vs-code/, which is not in the wiki and was not ingested.
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]. Applies a per-task break-even test to one developer's plan upgrade; the platform post covers shared capacity at team scale.
 
 > Maintainer note: The post uses its own evidence labels: confirmed, company-reported, vendor-reported, and reported substitution. This wiki keeps those labels inside each "What the blog says" bullet.
 
@@ -70,3 +71,4 @@ Replacing an AI coding subscription does not require replacing every proprietary
 > Maintainer note: Several claims rest on informal or inline-only sources, such as LinkedIn posts for Walmart's user counts, a Qoder engineering post, and JetBrains blog posts from 2025. They have no source pages, following the rule for References-list entries. The post's own uncertainty labels are kept.
 
 > Maintainer note: No web fetch was done. Dates and figures are as the post states them. The Reuters date (July 3, 2026) is taken from the post body, not from the article.
+

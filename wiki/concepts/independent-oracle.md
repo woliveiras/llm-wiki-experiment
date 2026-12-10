@@ -28,6 +28,8 @@ The post's oracle requirement: a test suite needs information that did not origi
 
 > Maintainer note: The 3D printing post does not use the term "oracle." Reading a physical print as an independent check on a setting is this wiki's synthesis, not the post's claim.
 
+> Maintainer note: The cost post's pilot ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]) keeps hidden tests in a separate checkout or runner, outside the implementation environment. That is the same independence rule, applied to comparing tools. The post does not cite the oracle studies on this page.
+
 ## Related
 
 - [[concepts/mutation-testing]]
@@ -42,3 +44,5 @@ The post's oracle requirement: a test suite needs information that did not origi
 - [[posts/turning-unknown-duplication-into-solid-architecture]]
 - [[posts/intention-is-all-you-need]]
 - [[concepts/intention-as-necessary-condition]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]. Applies the same independence rule to a buyer's pilot of coding tools.
+

@@ -12,8 +12,12 @@ A coding-agent product named in the post for two modes: local agents, which can 
 
 - Cursor's local Agent uses the local terminal with run modes, approvals, and optional OS sandboxing. "Run Everything" auto-runs tool calls without the run-mode sandbox or classifier, though separate browser, deletion, and external-file protections may still intervene. ([[posts/coding-agent-execution-boundaries]], [[sources/cursor-run-modes-docs]])
 - Cursor Cloud Agent runs in a dedicated managed Firecracker microVM. Runtime, snapshot, network, and secret-retention policies still define the effective boundary. ([[posts/coding-agent-execution-boundaries]], [[sources/cursor-cloud-agent-security]])
+- The cost post gives Cursor's individual plans from free to US$ 200 per month: Plus US$ 8, Premium US$ 30, Super US$ 100, and Ultra US$ 200. Models use a shared weekly pool, and third-party eligible usage is charged separately. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]], [[sources/cursor-pricing]], [[sources/cursor-models-and-pricing]])
+- For teams, the cost post credits Cursor with editor context, a project agent, cloud execution, browser artifacts, and integrations. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]], [[sources/cursor-cloud-agent-capabilities]])
 
 ## Version-specific claims
+
+- Plan prices are as the cost post documented them on November 25, 2026. Not verified. The post warns that a screenshot of an old "US$ 20 Pro" plan can mislead; the wiki has no record of that plan.
 
 - The run-mode and Cloud Agent bullets above are the post's reading of Cursor documentation as checked on August 15, 2026.
 - The multi-agent interface comes from the Cursor 3 changelog. The post does not give the release date. The worktree and background-agent descriptions are as the post documented them on August 16, 2026. Not verified; the web was not fetched.
@@ -29,3 +33,5 @@ A coding-agent product named in the post for two modes: local agents, which can 
 - [[tools/git]]
 - [[concepts/isolation-boundaries]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+

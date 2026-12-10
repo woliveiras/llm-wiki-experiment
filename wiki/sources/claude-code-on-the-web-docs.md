@@ -11,6 +11,7 @@ Anthropic documentation on Claude Code on the web, cited by the post for its Ant
 ## Cited by
 
 - [[posts/coding-agent-execution-boundaries]] (inline, in the table of current coding-agent execution models)
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] (References list only)
 
 ## Used to support
 

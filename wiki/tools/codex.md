@@ -19,8 +19,11 @@ OpenAI's coding agent, named by the post in two interfaces: Codex in the ChatGPT
 - On macOS, Codex turns the profile into a Seatbelt policy and runs the command through `sandbox-exec`. On Linux, it uses Bubblewrap, and on Windows it describes a move to Microsoft eXecution Container (MXC) on compatible devices. ([[posts/how-codex-sandboxes-local-commands]], [[tools/bubblewrap]])
 - The sandbox applies to the launched process and its descendants. Editors, terminals, long-running services, and local `stdio` MCP servers run outside the shell sandbox unless they are launched inside it. ([[posts/how-codex-sandboxes-local-commands]], [[concepts/process-scoped-sandbox]])
 - `default_permissions` selects a profile, and `[permissions]` defines custom profiles. `CODEX_HOME` defines the configuration directory. ([[posts/how-codex-sandboxes-local-commands]])
+- The cost post gives Codex plans as Plus at US$ 20, and Pro at US$ 100, US$ 200, or US$ 500 by usage route. Business starts at US$ 25 per seat (Standard) or US$ 125 (Premium), with annual equivalents. API usage is billed separately. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]], [[sources/openai-chatgpt-pricing]])
 
 ## Version-specific claims
+
+- Plan prices are as the cost post documented them on November 25, 2026. Not verified.
 
 - The execution-model bullets above are the post's reading of OpenAI's documentation as checked on August 15, 2026. The post gives no product version.
 - The worktree and cloud-container behavior above is as the post documented it on August 16, 2026. The post gives no product version. Product behavior may have changed since.
@@ -47,3 +50,5 @@ OpenAI's coding agent, named by the post in two interfaces: Codex in the ChatGPT
 - [[posts/why-git-worktrees-matter-coding-agents]]
 - [[posts/ai-agent-3d-printing-creality-k2]]
 - [[tools/k2-3d-printing-skill]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+
