@@ -1,0 +1,24 @@
+Loop metrics measure whether an agent loop is worth running.
+
+## Definition
+
+The post proposes six metrics: completion rate, halt quality, cost per completed task, review burden, comprehension debt, and failure concentration. ([[posts/hype-check-on-loop-engineering]])
+
+## What the blog says
+
+- Measure completion rate per loop type, because different loops have different baselines. ([[posts/hype-check-on-loop-engineering]])
+- Halt quality asks whether the loop stopped for the right reason. Stopping early and claiming success is dangerous. Stopping on budget with a useful report is healthy. ([[posts/hype-check-on-loop-engineering]])
+- Cost per completed task includes tokens, CI minutes, external API calls, and human review time. A loop that saves coding time but doubles review time has moved the bottleneck. ([[posts/hype-check-on-loop-engineering]])
+- Review burden counts comments, correction rounds, and human commits after the loop finishes. ([[posts/hype-check-on-loop-engineering]])
+- See [[concepts/comprehension-debt]]. Repeated identical failures point to the harness, task boundary, verifier, or stop condition. ([[posts/hype-check-on-loop-engineering]])
+
+## Tensions and open questions
+
+> Maintainer note: the post links "moved the bottleneck" to a post on code review in the AI era (slug code-review-in-the-ai-era-we-need-to-change), which is not yet ingested.
+
+## Related
+
+- [[concepts/loop-engineering]]
+- [[concepts/comprehension-debt]]
+- [[concepts/loop-stop-conditions]]
+- [[concepts/loop-failure-modes]]

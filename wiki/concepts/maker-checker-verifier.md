@@ -1,0 +1,23 @@
+Maker, checker, and verifier are three roles in an agent loop that keep the agent from grading its own work.
+
+## Definition
+
+The maker changes the system. The checker reviews the output against the spec and conventions. The verifier runs objective checks (tests, type checks, linters, scanners, benchmarks, screenshot or contract tests). These are roles, not agents: they can be subagents, steps of one agent, deterministic commands, or humans. ([[posts/hype-check-on-loop-engineering]])
+
+## What the blog says
+
+- The maker should be optimized for productive implementation, not final judgment. ([[posts/hype-check-on-loop-engineering]])
+- The checker looks for missed acceptance criteria, scope expansion, risky patterns, and solutions more complex than the problem. ([[posts/hype-check-on-loop-engineering]])
+- Strong loops run deterministic checks first and judgment checks second. ([[posts/hype-check-on-loop-engineering]])
+- Independent checking matters because agents produce plausible explanations for incomplete work. Overconfidence stops loops too early, while misplaced optimism keeps them spending tokens. ([[posts/hype-check-on-loop-engineering]])
+- Without separate roles, a loop risks self-confirming review (see [[concepts/loop-failure-modes]]). ([[posts/hype-check-on-loop-engineering]])
+
+## Tensions and open questions
+
+> Maintainer note: the post calls an AI reviewer that checks a diff against a spec a "judgment-based" verifier, but it also names that job as the checker role. The line between a judgment verifier and a checker is blurry in the post.
+
+## Related
+
+- [[concepts/subagent]]
+- [[concepts/loop-engineering]]
+- [[concepts/loop-failure-modes]]

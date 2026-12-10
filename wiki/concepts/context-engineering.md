@@ -1,0 +1,20 @@
+Context engineering is choosing what information an agent receives on each step.
+
+## Definition
+
+The post does not define the term separately. It describes context as AGENTS.md, repository instructions, design docs, issue bodies, code references, logs, release notes, and prior attempts. ([[posts/hype-check-on-loop-engineering]])
+
+## What the blog says
+
+- Without context, the agent improvises. With too much, it drowns. ([[posts/hype-check-on-loop-engineering]])
+- Context engineering becomes part of loop engineering because every iteration has a cost. ([[posts/hype-check-on-loop-engineering]])
+- An attempt log in the loop's state helps later iterations avoid repeating failed paths and helps reviewers follow the reasoning. ([[posts/hype-check-on-loop-engineering]])
+
+## Tensions and open questions
+
+> Maintainer note: overlaps with [[concepts/agent-harness]]. See the note there.
+
+## Related
+
+- [[concepts/agent-harness]]
+- [[concepts/loop-engineering]]
