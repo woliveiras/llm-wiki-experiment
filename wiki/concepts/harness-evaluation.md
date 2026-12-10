@@ -18,12 +18,17 @@ A harness should not accumulate prompts, agents, tools, and gates without measur
 - The platform post asks for representative evaluations built from internal repositories (real languages, frameworks, build tools, incidents, with secrets and personal data removed), measuring correct tests, unauthorized files, tool trajectory, latency, and review effort, not only compilation. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - Public benchmarks can screen models, but internal tasks test the company's build systems and failure modes. Separate evaluation from serving so cost alone cannot promote a model. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - Model upgrades, quantization, and prompt-template changes can shift tool behavior, quality, or evaluation baselines, so the evaluation and update burden becomes internal. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- The buying guide proposes a pilot to compare tools: two or three task families, acceptance defined outside the implementation environment, a fixed snapshot, packages, network policy, seed, and prompt, logged model, provider, harness, tokens, cache state, retries, and human times, and a re-run with a new requirement. Compare cost per accepted task, not per attempt or PR. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- Benchmarks such as CursorBench are a starting point; a good score on a benchmark's own tests does not show lower cost per accepted task in your repository. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- Context files and generic retrieval can raise inference cost; a short verified specification is cheaper to reason about than a large set of maps that may not help. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 
 ## Tensions and open questions
 
 - The post's reference architecture has not been validated as a complete system; its tools and gates can add regressions, latency, and false positives. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 
 > Maintainer note: [[concepts/loop-metrics]] from [[posts/hype-check-on-loop-engineering]] measures whether a loop is worth running (completion rate, halt quality, cost per task, review burden). This post's metrics target the harness and add navigation, oracle strength, and variance. Both include cost per outcome; neither post references the other.
+
+> Maintainer note: the buying guide's claim that large context maps may not help sits in tension with the harness and navigable-code posts' emphasis on navigation maps; it gives no source, and the harness post itself says maps must be measured. I read them as compatible but differently weighted.
 
 ## Related
 
@@ -37,3 +42,5 @@ A harness should not accumulate prompts, agents, tools, and gates without measur
 - [[posts/writing-code-coding-agents-can-navigate]]
 - [[concepts/model-routing]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[concepts/cost-per-accepted-task]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]

@@ -20,3 +20,4 @@ Simon Willison's September 2025 post on designing agentic loops.
 Related wiki pages:
 
 - [[concepts/loop-engineering]]
+- [[sources/willison-parallel-coding-agents]]

@@ -55,5 +55,6 @@ Counting how often a system asks a person for approval says nothing about whethe
 - [[posts/your-code-looks-professional-can-you-explain-it]] — automation bias and lower scrutiny of polished output, close to this post's habituation finding. (maintainer link; neither post links the other)
 - [[posts/intention-is-all-you-need]] — a later evidence-careful essay that also separates what studies measure from what they are cited for. (maintainer link; neither post links the other)
 - [[posts/how-codex-sandboxes-local-commands]] — separates Codex's approval policy from the permission profile that limits what a process can do. (maintainer link; neither post links the other)
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — a later buying guide that links this post for the supervision problem and counts review time in the cost of an accepted task. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 
 > Maintainer note: the post refers to "the previous article" describing architecture documentation and specifications. That is probably the code-review post, not an ingested one; the link to [[concepts/spec-driven-development]] would be my inference, so I did not add it.

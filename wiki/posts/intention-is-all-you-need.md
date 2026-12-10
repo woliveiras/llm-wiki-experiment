@@ -67,3 +67,4 @@ The presence of generative AI is not enough information to dismiss a piece of wo
 - [[posts/your-code-looks-professional-can-you-explain-it]] — linked as the place the author explored the gap between generated code and understanding it. ([[posts/intention-is-all-you-need]])
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — its independent-oracle requirement is the coding version of this post's "acceptance criterion outside the model's confidence." (maintainer link; neither post links the other)
 - [[posts/human-approval-agent-workflows-evidence]] — also an evidence-careful post that separates what studies measure from what they are used to argue. (maintainer link; neither post links the other)
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — cites the same two METR documents (the 2025 study via its arXiv preprint). (maintainer link; neither post links the other)

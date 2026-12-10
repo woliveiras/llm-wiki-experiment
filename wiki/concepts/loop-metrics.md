@@ -16,6 +16,8 @@ The post proposes six metrics: completion rate, halt quality, cost per completed
 - "The number of agent pull requests is not a success metric"; draft PR creation rate is observed, not optimized in isolation. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - To compare oversight approaches, look at active work time, unnoticed errors, rework, and recovery ability; approved PRs or time to integration alone do not answer quality and effort questions. ([[posts/human-approval-agent-workflows-evidence]])
 - Fewer approval requests do not necessarily mean less work; effort may move to after release, when a failure is harder to contain. ([[posts/human-approval-agent-workflows-evidence]])
+- The buying guide formalizes a related metric, cost per accepted task, with subscription, extra usage, infrastructure, and human time over accepted tasks; failed attempts stay in the cost. See [[concepts/cost-per-accepted-task]]. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- More pull requests are not more value: Cui et al.'s 26% more PRs per week does not show acceptance, review time, or maintenance cost. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 
 ## Tensions and open questions
 
@@ -34,3 +36,5 @@ The post proposes six metrics: completion rate, halt quality, cost per completed
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
 - [[concepts/human-oversight-strategies]]
 - [[posts/human-approval-agent-workflows-evidence]]
+- [[concepts/cost-per-accepted-task]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]

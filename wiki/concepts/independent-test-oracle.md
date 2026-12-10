@@ -20,6 +20,7 @@ The post's oracle requirement: "the test suite must contain information that did
 - In a deduplication setting, the clone-review post wrote the expected behavior as a test before choosing which copy became canonical; it failed against the package that looked like the owner, which had fallen behind the web version. Its process calls this a discriminating test. ([[posts/turning-unknown-duplication-into-solid-architecture]])
 
 - Outside coding, the intention essay generalizes the point: the acceptance criterion must exist outside the model's confidence, such as reproduction and triage for Firefox bugs, an automated evaluator for FunSearch, a control group for a clinical trial, and human selection in creative work. ([[posts/intention-is-all-you-need]])
+- The buying guide's pilot defines acceptance outside the implementation environment, with hidden tests in a separate checkout or runner. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 
 ## Tensions and open questions
 
@@ -46,3 +47,5 @@ The post's oracle requirement: "the test suite must contain information that did
 - [[concepts/intention-in-ai-work]]
 - [[tools/funsearch]]
 - [[posts/intention-is-all-you-need]]
+- [[concepts/cost-per-accepted-task]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]

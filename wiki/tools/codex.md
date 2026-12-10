@@ -18,6 +18,8 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - Local commands are bounded by a [[concepts/permission-profile]] (built-in `:workspace` or custom under `CODEX_HOME`), an approval policy, and a platform backend: Seatbelt via `sandbox-exec` on macOS, Bubblewrap on Linux, and a transition to MXC on Windows. ([[posts/how-codex-sandboxes-local-commands]])
 - Configuration keys: `default_permissions`, `[permissions]`, and legacy `sandbox_mode` / `sandbox_workspace_write`; a loaded `sandbox_mode` can take precedence, and managed requirements can limit profiles. ([[posts/how-codex-sandboxes-local-commands]])
 - Codex normally starts local `stdio` MCP servers from `config.toml` outside the shell sandbox; `codex sandbox` can launch a process with an explicit profile. See [[tools/model-context-protocol]]. ([[posts/how-codex-sandboxes-local-commands]])
+- The buying guide lists Codex Plus at US$ 20, Pro at US$ 100, US$ 200, or US$ 500 by usage route, and Business from US$ 25 per seat (Standard) or US$ 125 (Premium), with annual equivalents; API usage is a separate billing route. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- Codex offers CLI, IDE, app, cloud worktrees, sandboxing, skills, MCP, and subagents, useful for a measurable handoff: implement in one environment, verify independently in another, and leave a clear artifact for review. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 
 ## Version-specific claims
 
@@ -26,6 +28,7 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - Local sandbox and cloud container behavior as documented on August 15, 2026. The post links Codex docs on learn.chatgpt.com, while earlier posts linked developers.openai.com. ([[posts/coding-agent-execution-boundaries]])
 - The post names a Codex "project" feature with memory but gives no version or documentation link. ([[posts/ai-agent-3d-printing-creality-k2]])
 - Sandbox, profile, and backend behavior per sources dated November 18-23, 2026, including Codex CLI release 0.171.0 (November 20, 2026). The Windows move to MXC is described as a transition on compatible devices. Legacy `sandbox_mode` settings are on a compatibility path. ([[posts/how-codex-sandboxes-local-commands]])
+- Prices, plans, and features as of the post's commercial cutoff, November 25, 2026; the post says to check them at checkout. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 
 ## Related
 
@@ -60,3 +63,7 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - [[sources/codex-cli-release-0-171-0]]
 - [[posts/how-codex-sandboxes-local-commands]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[concepts/cost-per-accepted-task]]
+- [[sources/openai-codex-pricing]]
+- [[sources/openai-chatgpt-plus-help]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]

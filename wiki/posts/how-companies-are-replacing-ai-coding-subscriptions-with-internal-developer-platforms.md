@@ -102,3 +102,4 @@ Replacing an AI coding subscription does not require replacing every proprietary
 - [[posts/why-git-worktrees-matter-coding-agents]] — also recommends containers or VMs beyond worktrees and names Cursor's local and cloud agents. (maintainer link; neither post links the other)
 - [[posts/coding-agent-execution-boundaries]] — details which container and microVM configurations keep the sandbox layer meaningful. (maintainer link; neither post links the other)
 - [[posts/how-early-bubble-warnings-ai-2026]] — looks at GPU utilization and short economic life from the investor side, where this post looks from the enterprise side. (maintainer link; neither post links the other)
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — the individual and team buyer's view of the same subscriptions, comparing plans by cost per accepted task. (maintainer link; neither post links the other)

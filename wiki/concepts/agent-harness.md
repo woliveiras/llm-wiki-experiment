@@ -24,6 +24,8 @@ The environment around an agent in a real project: repo instructions, coding con
 - "Run the agent in Docker" is the wrong level of recommendation, because a container does not decide task specification, approvals, evidence, migration compatibility, or merging. ([[posts/coding-agent-execution-boundaries]])
 - A harness can preserve control-plane separation by provisioning the container before the agent starts and withholding daemon access. ([[posts/coding-agent-execution-boundaries]])
 - A skill can also package domain knowledge outside coding: the K2 skill is a portable method for 3D printing questions, separate from project memory. See [[concepts/agent-skill]]. ([[posts/ai-agent-3d-printing-creality-k2]])
+- The buying guide separates four choices: the model generates and interprets text; the harness adds context, tools, permissions, retries, checkpoints, and recording; the execution environment supplies the runtime; the subscription is only the entitlement to a route. The same model name can therefore behave and cost differently across tools. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- It cites an Artificial Analysis estimate of US$ 0.11 to 0.62 per attempt for one model depending on harness, and RUNTA/Baseten's 27,280 runs showing model–harness–task interactions (neither in its References). ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 
 ## Tensions and open questions
 
@@ -36,6 +38,8 @@ The environment around an agent in a real project: repo instructions, coding con
 > Maintainer note: the worktree post's harness list combines the hype check's operating context with the harness post's verification and stopping responsibilities, and links the harness post for detail. It is closest to [[posts/how-to-build-a-reliable-coding-agent-harness]].
 
 > Maintainer note: the execution-boundaries post gives a fifth harness list. It links the harness post and is closest to it and to the worktree post, adding services, evidence, and cleanup policy as named components.
+
+> Maintainer note: the buying guide gives a sixth, shorter harness list (context, tools, permissions, retries, checkpoints, recording) and is the first post to treat the harness as a purchasing variable separate from the model and the plan.
 
 ## Related
 
@@ -65,3 +69,5 @@ The environment around an agent in a real project: repo instructions, coding con
 - [[concepts/agent-skill]]
 - [[posts/ai-agent-3d-printing-creality-k2]]
 - [[tools/model-context-protocol]]
+- [[concepts/cost-per-accepted-task]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]

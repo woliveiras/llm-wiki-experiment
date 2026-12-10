@@ -20,3 +20,4 @@ Related wiki pages:
 - [[tools/cursor]]
 - [[tools/firecracker]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[sources/cursor-cloud-agent-capabilities]]

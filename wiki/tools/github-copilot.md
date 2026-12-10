@@ -20,6 +20,9 @@ The post does not describe the product. It appears as the subject of cited resea
 - Repository instructions in `.github/copilot-instructions.md` tell it to treat Sentry content as untrusted, avoid workflows, secrets, CODEOWNERS, and deployment files, and stop when evidence is insufficient; the post adds that instructions do not enforce permissions. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - A private Copilot Automation can connect an agent to Sentry MCP quickly, but its configuration is private to its creator, unversioned, and prompt-based, so it fits personal experiments rather than team policy. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - The pilot assigns the approved issue manually instead of maintaining a user-to-server token; programmatic assignment or the Copilot Agent Tasks API can be evaluated later. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- The buying guide lists Pro at US$ 10, Pro+ at US$ 39, and Max at US$ 100, plus Business and Enterprise; AI Credits and Actions may add metered usage. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- Its strongest case is organizational fit: issues, pull requests, branch protection, IDE, Actions, and team review in one ecosystem. Cost includes the extra review and runner work from more pull requests; "Copilot is not free" when a team adds 98% more PRs and 91% more review time (no source given for those figures). ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- Cui et al.'s three field experiments (4,867 developers, Copilot autocomplete) estimated about 26% more pull requests per week, which does not show acceptance, review time, or maintenance cost. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 
 ## Version-specific claims
 
@@ -31,6 +34,9 @@ The post does not describe the product. It appears as the subject of cited resea
 - Coding agent, MCP extension, and repository settings UI as checked in August 2026, with MCP described as beta and Agentic Workflows as preview. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 
 > Maintainer note: [[posts/automating-weekly-sentry-triage-github-actions-copilot]] says "Copilot coding agent" and cites a `coding-agent` docs URL, while the worktree and execution-boundaries posts say "cloud agent" with a different URL. Both describe a GitHub-hosted agent that works on a branch; whether they are the same product under two names is not stated.
+- Prices, plans, and features as of the post's commercial cutoff, November 25, 2026; the post says to check them at checkout. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+
+> Maintainer note: the buying guide's feature matrix marks Copilot ❌ for CLI/terminal, cloud/remote agents, and hooks/skills/MCP. Earlier posts describe Copilot CLI and the Copilot cloud agent ([[posts/coding-agent-execution-boundaries]], [[posts/why-git-worktrees-matter-coding-agents]]) and the coding agent's MCP use ([[posts/automating-weekly-sentry-triage-github-actions-copilot]]). The matrix is headed "Features mentioned for each tool," so ❌ likely means not mentioned in this post; as a feature claim it would contradict three posts. Worth a human look.
 
 ## Related
 
@@ -56,3 +62,8 @@ The post does not describe the product. It appears as the subject of cited resea
 - [[tools/sentry]]
 - [[tools/github-actions]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[concepts/cost-per-accepted-task]]
+- [[sources/github-copilot-plans]]
+- [[sources/github-copilot-models-and-pricing]]
+- [[sources/cui-generative-ai-high-skilled-work]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]

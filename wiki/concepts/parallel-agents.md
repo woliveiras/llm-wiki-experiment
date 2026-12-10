@@ -18,6 +18,7 @@ A topology shift from "one developer, one mutable checkout, several tasks over t
 - "A collection of individually green environments is evidence about the tasks, not proof about the combined system." ([[posts/coding-agent-execution-boundaries]])
 - For several trusted agents in a large monorepo, the post suggests worktrees, warm images, unique ports, and carefully shared immutable caches. ([[posts/coding-agent-execution-boundaries]])
 - Concurrent agents turn local runtime state from an informal convention into an architectural coordination concern; the post labels this an engineering interpretation. ([[posts/coding-agent-execution-boundaries]])
+- For buyers who delegate many tasks in parallel, the buying guide suggests premium or multiple surfaces with independent execution and measuring queue time, review capacity, transfer, retries, and coordination. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 
 ## Tensions and open questions
 
@@ -36,3 +37,6 @@ A topology shift from "one developer, one mutable checkout, several tasks over t
 - [[concepts/task-specific-service-resources]]
 - [[concepts/coordination-vs-containment]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[concepts/cost-per-accepted-task]]
+- [[sources/willison-parallel-coding-agents]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]

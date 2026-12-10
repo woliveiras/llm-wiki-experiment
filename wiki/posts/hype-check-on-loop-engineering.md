@@ -78,3 +78,4 @@ Loop engineering is a new name for a practice that matured through agentic loops
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]] — a worked pilot with closed scope, budgets, stop conditions, metrics, and scoped credentials, without using loop vocabulary. (maintainer link; neither post links the other)
 - [[posts/how-codex-sandboxes-local-commands]] — shows how one product implements filesystem and network sandboxing as separate profile decisions. (maintainer link; neither post links the other)
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] — shows that filesystem and network exposure is decided per resource at each isolation layer. (maintainer link; neither post links the other)
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — turns this post's cost-per-completed-task idea into an explicit formula with human time and failed attempts. (maintainer link; neither post links the other)
