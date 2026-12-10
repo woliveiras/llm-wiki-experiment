@@ -1,0 +1,24 @@
+A rule set that allows, blocks, or asks for confirmation on agent actions.
+
+## Definition
+
+A policy can allow an action, block it, or ask for confirmation; on its own it does not explain how the system decides which actions need approval ([[posts/human-approval-agent-workflows-evidence]]).
+
+## What the blog says
+
+- The post says not to confuse a permission policy with risk-based escalation ([[posts/human-approval-agent-workflows-evidence]]).
+- In Yan's study, user-authored rules cut average approval requests from 18 to 10.9 without a reliable reduction in total intervention time once rule-configuration time was counted ([[posts/human-approval-agent-workflows-evidence]]).
+- Participants chose "ask" in 81.4% of their rules ([[posts/human-approval-agent-workflows-evidence]]).
+- Fewer requests alone do not show that a policy reduces work or protects better ([[posts/human-approval-agent-workflows-evidence]]).
+
+## Tensions and open questions
+
+- Results describe specific models, broad rules, simulated tasks, and non-professional participants; the post says they do not prove exception-based oversight is generally worse ([[posts/human-approval-agent-workflows-evidence]]).
+
+## Related
+
+- [[concepts/risk-based-escalation]]
+- [[concepts/per-action-approval]]
+- [[concepts/human-oversight-of-agents]]
+- [[sources/yan-2026-user-authored-permission-policies]]
+- [[posts/human-approval-agent-workflows-evidence]]
