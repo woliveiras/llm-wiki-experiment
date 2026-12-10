@@ -20,3 +20,5 @@ OWASP's Top 10 for Large Language Model Applications.
 Related wiki pages:
 
 - [[concepts/prompt-injection]]
+- [[sources/owasp-llm06-excessive-agency]]
+- [[sources/owasp-llm01-prompt-injection]]

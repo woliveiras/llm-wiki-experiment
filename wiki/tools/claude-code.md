@@ -21,6 +21,7 @@ The post does not describe Claude Code directly. It cites Anthropic documentatio
 - The buying guide lists a US$ 20 Pro plan and US$ 100 and US$ 200 plans; Claude Code combines terminal, IDE, app, hooks, skills, subagents, MCP, and isolated cloud environments. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - Strongest "as a whole workflow"; Claude usage and API credits may have separate rules, windows, and limits, which belong in price per task only if they are part of the actual workflow. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - Spotify reported a 90% reduction in bulk-context token reads with a Claude Code worker, which also consumed inference and could miss concurrency problems (no source given in the post). ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- Named as an agent that can read files, run commands, use browsers, or call APIs depending on setup, so the same question applies: what can it reach when it makes a mistake? ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Version-specific claims
 
@@ -66,3 +67,4 @@ The post does not describe Claude Code directly. It cites Anthropic documentatio
 - [[sources/anthropic-claude-pricing]]
 - [[sources/claude-code-features-overview]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

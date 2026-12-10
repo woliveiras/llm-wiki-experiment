@@ -13,12 +13,17 @@ In a VM, the guest kernel owns the virtual filesystem and devices presented to t
 - A microVM has a smaller device model and narrower boot surface; the host can sandbox the VMM process too. See [[tools/firecracker]]. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 - The execution-boundaries post calls the VM or microVM the machine and kernel boundary, "an optimized VM design, not a security level," collapsible by writable shares, forwarded SSH agents, open networking, and production credentials. ([[posts/coding-agent-execution-boundaries]])
 - A per-task VM differs from one shared VM under all containers (Docker Desktop's model). ([[posts/coding-agent-execution-boundaries]])
+- A hands-on Lima VM shows the configuration work: `--plain` turns off host mounts and port forwarding, and separate settings disable host loopback, SSH agent forwarding, copied SSH public keys, and proxy variables. See [[tools/lima]]. ([[posts/running-a-bot-without-access-to-personal-files]])
+- A separate guest kernel and disk give the bot a place to run its own tools and can be discarded; shared folders, host services, outbound connections, and signed-in accounts remain decisions you make. ([[posts/running-a-bot-without-access-to-personal-files]])
+- Deleting the guest removes its disk but not actions that already left the VM (data sent to a model provider, delivered email). ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Tensions and open questions
 
 > Maintainer note: the two posts agree. The later post explains the mechanism (guest kernel, VMM device I/O) behind the earlier post's warning that a VM is not a security level by itself. Earlier VM claims also stay on [[concepts/container-boundary]].
 
 > Maintainer note: the concept name is mine.
+
+> Maintainer note: the laptop-agent post agrees with both earlier posts and turns their warning into a verification procedure (probe a host loopback marker from the guest before installing the agent).
 
 ## Related
 
@@ -30,3 +35,5 @@ In a VM, the guest kernel owns the virtual filesystem and devices presented to t
 - [[tools/docker]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[tools/lima]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

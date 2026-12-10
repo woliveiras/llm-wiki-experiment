@@ -17,10 +17,15 @@ The execution-boundaries post lists configurations that "collapse the intended b
 - A container that cannot write `/etc` but can delete a production bucket is not low-privilege for that task. ([[posts/coding-agent-execution-boundaries]])
 - The worktree post makes the same point more briefly: a container is not safe if mounted secrets and privileges are broad. ([[posts/why-git-worktrees-matter-coding-agents]])
 - In a VM, a writable host share, a forwarded port, or a mounted credential reopens paths to the host. See [[concepts/virtual-machine-boundary]]. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- A guest network can route to a host service bound to `127.0.0.1`; Lima's default user-mode network exposes host services via `host.lima.internal`, so a local API trusting loopback traffic could receive guest requests. Disable the route and verify it with a marker file. See [[tools/lima]]. ([[posts/running-a-bot-without-access-to-personal-files]])
+- In a container, mounting the home directory, forwarding an SSH agent, or exposing a container engine socket grants extra capabilities; on macOS, also check which paths the runtime shares with its Linux VM. ([[posts/running-a-bot-without-access-to-personal-files]])
+- A signed-in browser profile or account brings its permissions back into an otherwise empty guest. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Tensions and open questions
 
 > Maintainer note: "boundary collapse" is my page name, taken from the post's section heading. The post's `AGENTS.md` policy turns this list into defaults (no home directory, host root, socket, production credentials, privileged mode, host networking, or shared writable state).
+
+> Maintainer note: the isolation post says a container's `127.0.0.1` is its own loopback, needing an explicit route to reach the host; the laptop-agent post shows a VM network that provides such a route by default. Compatible: both say the route is a configuration choice.
 
 ## Related
 
@@ -39,3 +44,5 @@ The execution-boundaries post lists configurations that "collapse the intended b
 - [[posts/coding-agent-execution-boundaries]]
 - [[concepts/process-boundary-inheritance]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[tools/lima]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

@@ -21,6 +21,7 @@ An approval policy decides which agent operations need human consent; it is a de
 - "An approval button records a decision", not what the person checked or what evidence supported it. ([[posts/human-approval-agent-workflows-evidence]])
 - In Yan's study, user-authored permission rules cut approval requests but not reliably total intervention time, and blocked fewer out-of-scope actions than per-action approval; 81.4% of rules chose "ask." ([[posts/human-approval-agent-workflows-evidence]])
 - In Codex, an approval policy decides whether an action may run or retry without separate approval, and "does not weaken or strengthen the OS sandbox"; the [[concepts/permission-profile]] decides which operations are possible. An approved command can still fail on a profile denial. ([[posts/how-codex-sandboxes-local-commands]])
+- If an agent must send mail, the approval should show the recipient and attachment, not a request to approve finishing the task; sending results later is a separate permission decision. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Tensions and open questions
 
@@ -52,3 +53,4 @@ An approval policy decides which agent operations need human consent; it is a de
 - [[posts/human-approval-agent-workflows-evidence]]
 - [[concepts/permission-profile]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

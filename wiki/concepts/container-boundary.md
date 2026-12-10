@@ -20,6 +20,7 @@ The execution-boundaries post uses the OCI Linux runtime configuration as its mo
 - Because the container has its own network namespace, `127.0.0.1` is the container's loopback; a host service needs an explicit route, port, or forwarding rule. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 - On a Mac, Docker Desktop containers share a Linux VM's kernel, not the macOS kernel. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 - The isolation post treats VMs separately; see [[concepts/virtual-machine-boundary]]. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- For a one-file task, a container lets you choose the image and mount only the copy; a home mount, forwarded SSH agent, or engine socket adds capabilities, and on macOS the runtime's shared paths with its Linux VM need checking. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Tensions and open questions
 
@@ -49,3 +50,4 @@ The execution-boundaries post uses the OCI Linux runtime configuration as its mo
 - [[concepts/virtual-machine-boundary]]
 - [[sources/linux-seccomp-filter-docs]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

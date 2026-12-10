@@ -14,6 +14,7 @@ A coding agent client named among model-neutral interfaces a company can standar
 - The buying guide describes OpenCode as open source, usable with BYOK, local runtimes, or its Console gateway. Go costs US$ 10 or US$ 40 per month; Go Teams starts at US$ 20 per member with a two-member minimum. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - Its practical advantage is control: one agent can route across providers or run locally, but local hardware, energy, memory, maintenance, and idle capacity become the buyer's cost, and Console PAYG adds gateway charges and a separate prepaid top-up balance. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - Attractive when provider choice or local execution is the constraint, "not merely as the cheapest logo." ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- Appears as a provider option inside OpenBot; the tutorial picks it and a model marked Free, falling back to dedicated test credentials. See [[tools/openbot]]. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Version-specific claims
 
@@ -39,3 +40,5 @@ A coding agent client named among model-neutral interfaces a company can standar
 - [[sources/opencode-go]]
 - [[sources/opencode-providers]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[tools/openbot]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

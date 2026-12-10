@@ -15,6 +15,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/human-approval-agent-workflows-evidence]] — An evidence review (2026-10-22) of studies on per-action approval, risk-based escalation, and reviewer habituation, arguing oversight should start from the decision and its evidence.
 - [[posts/hype-check-on-loop-engineering]] — A hype check (2026-06-14) that treats loop engineering as a real but evolutionary shift toward designing control systems around coding agents.
 - [[posts/intention-is-all-you-need]] — An opinion essay (2026-10-24) arguing that good work with generative AI is possible when people intend it, and that intention shows in the checks and choices made after the model produces output.
+- [[posts/running-a-bot-without-access-to-personal-files]] — A tutorial (2026-11-28) isolating OpenBot in a Lima VM with one fake CSV, verifying host routes, and treating browser sessions, credentials, and the model provider as boundaries.
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — A buying guide (2026-11-25), titled "Which AI Coding Tool Should You Pay For?", comparing six AI coding tools by cost per accepted task and proposing a pilot.
 - [[posts/turning-unknown-duplication-into-solid-architecture]] — A case study (2026-08-31) on reviewing 636 jscpd clones in a monorepo, giving shared rules canonical owners, and justifying the 168 that remain.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — A guided tour (2026-07-23) of the layers behind `uv run fastapi dev`: uv, the FastAPI CLI, Uvicorn, ASGI, and auto-reload.
@@ -83,6 +84,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/loop-metrics]] — Loop metrics measure whether an agent loop is worth running.
 - [[concepts/loop-stop-conditions]] — Stop conditions and budget limits define when an agent loop must halt, pause, or escalate.
 - [[concepts/maker-checker-verifier]] — Maker, checker, and verifier are three roles in an agent loop that keep the agent from grading its own work.
+- [[concepts/model-provider-data-flow]] — Task inputs, tool output, and conversation excerpts can reach a remote model provider regardless of how well the execution environment is isolated.
 - [[concepts/model-routing]] — Model routing sends each coding workload to a backend chosen by task, sensitivity, latency, and cost, with controlled frontier fallback.
 - [[concepts/parallel-agents]] — Several coding agents working on one repository at once, which needs separate mutable state and still converges at integration.
 - [[concepts/permission-profile]] — A Codex permission profile is the named set of filesystem and network allowances a launched process gets; separate from approval.
@@ -138,11 +140,13 @@ Catalog of every wiki page. Read this first.
 - [[tools/gvisor]] — gVisor is a userspace application kernel whose Sentry intercepts a container's system calls, with a Gofer for host-backed files.
 - [[tools/jscpd]] — jscpd is a copy/paste detector; the clone-review post froze one jscpd command to measure a monorepo's production duplication.
 - [[tools/k2-3d-printing-skill]] — The author's Agent Skill for the Creality K2 family, Creality Print, filaments, slicing, troubleshooting, and maintenance.
+- [[tools/lima]] — Lima runs Linux VMs on a Mac; the blog uses it with `vz`, plain mode, and disabled host loopback and SSH forwarding to isolate an agent.
 - [[tools/mellum]] — Mellum is JetBrains' small code-completion model trained from scratch for low-latency completion.
 - [[tools/microsoft-execution-container]] — Microsoft eXecution Container (MXC) is native Windows process isolation that Codex is transitioning to.
 - [[tools/mistral-code]] — Mistral Code is Mistral AI's enterprise coding product with a Continue-derived agent, four model classes, and private or cloud inference.
 - [[tools/model-context-protocol]] — MCP connects agents to tool servers; local stdio MCP servers run outside Codex's shell sandbox.
 - [[tools/ollama]] — Ollama is a local model runner used in the blog's shared-server and laptop examples.
+- [[tools/openbot]] — OpenBot is a desktop workspace for AI agents that can run as a self-hosted server; the blog's main example of an agent with broad local access.
 - [[tools/opencode]] — OpenCode is a model-neutral coding agent that Cloudflare and Infralovers used in front of controlled model endpoints.
 - [[tools/pnpm]] — pnpm is the package manager in the execution-boundaries post's examples and supply-chain example, and runs jscpd via `pnpm dlx` in the clone-review post.
 - [[tools/pydantic]] — Pydantic is the data validation and serialization library FastAPI uses.
@@ -301,6 +305,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/kumar-linkedin-code-puppy]] — Walmart CTO Suresh Kumar's 2026 LinkedIn post on Code Puppy.
 - [[sources/le-when-names-disappear]] — Le et al.'s 2025 arXiv preprint on identifier obfuscation and LLM code understanding.
 - [[sources/li-sting-mutation-regression-suites]] — Li et al.'s 2026 arXiv preprint (STING) on mutation-guided augmentation of regression suites.
+- [[sources/lima-v2-3-docs]] — Lima v2.3.0 release notes (November 6, 2026), configuration reference, and plain-mode and user-mode network docs.
 - [[sources/linux-capabilities-manual]] — The Linux `capabilities(7)` manual page.
 - [[sources/linux-cgroup-v2-docs]] — The Linux kernel documentation on control groups v2.
 - [[sources/linux-namespaces-manual]] — The Linux `namespaces(7)` manual page.
@@ -339,11 +344,16 @@ Catalog of every wiki page. Read this first.
 - [[sources/openai-codex-prompting-and-goal-mode]] — OpenAI Codex documentation page on prompting and Goal mode.
 - [[sources/openai-codex-sandbox]] — OpenAI Codex documentation page on sandboxing.
 - [[sources/openai-introducing-chatgpt]] — OpenAI's "Introducing ChatGPT" page, cited for the November 30, 2022 release.
+- [[sources/openbot-advisory-ghsa-x95w-7q8q-gwx5]] — OpenBot advisory GHSA-x95w-7q8q-gwx5 (November 26, 2026) on authenticated browser tabs visible to denied members; fixed in v0.74.0.
+- [[sources/openbot-deployment-docs]] — OpenBot self-hosted, hosted-server, and web-client docs plus install-server.sh at v0.81.0.
+- [[sources/openbot-project-policies-readme]] — OpenBot Security Policy, Privacy document, and README at v0.81.0 (November 27, 2026).
 - [[sources/opencode-go]] — OpenCode's documentation on the Go console plan.
 - [[sources/opencode-intro]] — OpenCode's introductory documentation.
 - [[sources/opencode-providers]] — OpenCode's documentation on providers.
 - [[sources/orlanski-slopcodebench]] — Orlanski et al.'s 2026 arXiv preprint (v2) introducing SlopCodeBench.
 - [[sources/osmani-loop-engineering]] — Addy Osmani's June 2026 post on loop engineering, cited by the blog's loop engineering hype check.
+- [[sources/owasp-llm01-prompt-injection]] — OWASP risk page LLM01:2025 Prompt Injection (Top 10 for LLM Applications, 2025 edition).
+- [[sources/owasp-llm06-excessive-agency]] — OWASP risk page LLM06:2025 Excessive Agency (Top 10 for LLM Applications, 2025 edition).
 - [[sources/owasp-top-10-agentic-2026]] — OWASP's Top 10 for Agentic Applications for 2026, listed as December 2025.
 - [[sources/owasp-top-10-llm]] — OWASP's Top 10 for Large Language Model Applications.
 - [[sources/paipuru-codecompass]] — Paipuru's 2026 arXiv preprint CodeCompass on semantic vs structural navigation.

@@ -28,12 +28,16 @@ The worktree post replaces the shorthand "branch = history isolation, worktree =
 - Decision matrix: short supervised edit, current checkout; asynchronous source change, worktree; conflicting dependencies or processes, worktree plus task container; stateful tests or migrations, add task-specific services; unfamiliar or hostile code, task VM, microVM, or remote sandbox; sensitive external systems, add scoped credentials and approval gates. ([[posts/coding-agent-execution-boundaries]])
 - When several risks apply, use the strongest boundary; if the required boundary is unavailable, stop and report instead of silently continuing. ([[posts/coding-agent-execution-boundaries]])
 - The isolation post compares the execution and machine layers by which kernel receives a call and which host resources stay exposed; every resource should be allowed, mounted, copied, or denied on purpose. See [[concepts/system-call-mediation]]. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- For a personal-laptop task, the laptop-agent post compares separate OS user, process sandbox, container, and dedicated VM or microVM, and adds browser sessions, credentials, and the model provider as boundaries that must also match the task. See [[concepts/model-provider-data-flow]]. ([[posts/running-a-bot-without-access-to-personal-files]])
+- Isolation is "a continuing access decision": smallest permission set, shortest run time, review what can cross before it does. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Tensions and open questions
 
 > Maintainer note: the worktree post's layered model is a finer version of the hype check's three boundaries. It adds dedicated service resources (databases, ports, queues) as a layer the hype check does not name, and splits the branch from the worktree.
 
 > Maintainer note: the execution-boundaries post refines the worktree post's five-row table (branch, worktree, container, VM or remote sandbox, dedicated service resources). It merges branch and worktree into one source boundary, recasts the container as a configured execution boundary, renames the service layer [[concepts/task-specific-service-resources]], and promotes authority (credentials and approvals) and verification to boundaries of their own; the worktree post mentioned permissions and review only in prose. The three posts form a progression: three boundaries (hype check), five layers (worktree post), six boundaries (execution-boundaries post).
+
+> Maintainer note: the execution-boundaries post's six boundaries do not include the model provider; the laptop-agent post treats it as one.
 
 ## Related
 
@@ -55,3 +59,5 @@ The worktree post replaces the shorthand "branch = history isolation, worktree =
 - [[posts/how-codex-sandboxes-local-commands]]
 - [[concepts/virtual-machine-boundary]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[concepts/model-provider-data-flow]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

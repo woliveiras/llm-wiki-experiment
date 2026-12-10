@@ -51,3 +51,4 @@ A Codex sandbox is "an execution boundary applied to a process" and, where the b
 - [[posts/human-approval-agent-workflows-evidence]] — questions what approval proves; this post separates approval from what a process can do. (maintainer link; neither post links the other)
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] — linked five times in the body for host sandboxes, Linux containers, gVisor, and microVMs; that post links back to this one as the practical example. ([[posts/how-codex-sandboxes-local-commands]])
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — a later buying guide that links this post from its Codex section's mention of sandboxing. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- [[posts/running-a-bot-without-access-to-personal-files]] — names Codex as one of several agents facing the same reach question; uses a VM rather than a process sandbox. (maintainer link; neither post links the other)

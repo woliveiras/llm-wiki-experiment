@@ -21,10 +21,15 @@ Scoping tokens and accounts to the minimum repositories, actions, and budgets a 
 - Separate credentials by consumer: one Sentry Organization Token with `event:read` for the Actions selector and another for Copilot's MCP server, so either can be rotated or revoked without disrupting the other. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - Do not use a personal token for a scheduled job, which should "survive personnel and access changes"; do not add write scopes to get past setup; do not reuse package-publication, release, or deployment tokens. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - Prefer one human click (manual assignment to Copilot) over maintaining a broad personal access token to automate the handoff. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- Authenticated browser sessions carry permissions beyond a password: a profile signed into email can read messages, change settings, or send requests as the user, and a password manager does not remove that session. Use a dedicated test account instead. ([[posts/running-a-bot-without-access-to-personal-files]])
+- A token scoped to read one repository supports a review; a write token gives a mistaken command remote side effects. Account permissions still apply inside a VM. ([[posts/running-a-bot-without-access-to-personal-files]])
+- For a personal-laptop agent: dedicated test accounts for the agent platform and model provider, no personal connectors, and revoke grants and API keys at cleanup because deleting the VM cannot. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Tensions and open questions
 
 > Maintainer note: the hype check scopes credentials per loop; the platform post scopes them per employee identity and per tool call through central policy. The two are compatible but operate at different layers.
+
+> Maintainer note: the laptop-agent post extends authority from tokens and SSH credentials (earlier posts) to signed-in browser sessions.
 
 ## Related
 
@@ -45,3 +50,6 @@ Scoping tokens and accounts to the minimum repositories, actions, and budgets a 
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
 - [[tools/model-context-protocol]]
 - [[concepts/permission-profile]]
+- [[tools/openbot]]
+- [[sources/owasp-llm06-excessive-agency]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

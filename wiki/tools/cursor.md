@@ -14,6 +14,7 @@ The post describes Cursor only through its agent isolation behavior. ([[posts/wh
 - Individual plans range from free to US$ 200 per month: Plus US$ 8, Premium US$ 30, Super US$ 100, Ultra US$ 200. Cursor models share a weekly pool; eligible third-party usage is charged separately. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - For teams it combines editor context, a project agent, cloud execution, browser artifacts, and integrations; worth testing where those surfaces remove handoff and review time. A screenshot of an old "US$ 20 Pro" plan is especially misleading. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - Cursor's own CursorBench publishes scores and cost ranges for model and effort combinations but excludes review time and maintenance (no source given in the post). ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- Named as an agent that can read files, run commands, use browsers, or call APIs depending on setup, so the same question applies: what can it reach when it makes a mistake? ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Version-specific claims
 
@@ -43,3 +44,4 @@ The post describes Cursor only through its agent isolation behavior. ([[posts/wh
 - [[sources/cursor-models-and-pricing]]
 - [[sources/cursor-cloud-agent-capabilities]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

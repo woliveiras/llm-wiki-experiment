@@ -24,6 +24,7 @@ OS-level restriction of a coding agent's shell, so a misled or compromised proce
 - The sandbox is attached to the launched process, not the repository: editors, terminals, long-running services, and local MCP servers sit outside it, and repository state can carry effects to them. See [[concepts/process-boundary-inheritance]]. ([[posts/how-codex-sandboxes-local-commands]])
 - A host sandbox is "a set of rules attached to a process": it does not move the process to another machine or replace its OS, keeps the host shell, compilers, and SDKs available, can allow reads outside the project while limiting writes, and creates no second kernel or fresh copy of the host. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 - Denied operations fail while the process keeps running on the host; the policy can also apply to subprocesses. A container or microVM reverses the model: the environment brings its own tools, and the host exposes only what the setup needs. See [[concepts/system-call-mediation]]. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- A process sandbox can restrict file access to the input copy and output directory; check that the policy covers child commands and network, since the agent's working directory alone enforces neither. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Tensions and open questions
 
@@ -62,3 +63,4 @@ OS-level restriction of a coding agent's shell, so a misled or compromised proce
 - [[posts/how-codex-sandboxes-local-commands]]
 - [[concepts/system-call-mediation]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[posts/running-a-bot-without-access-to-personal-files]]
