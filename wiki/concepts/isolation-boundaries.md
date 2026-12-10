@@ -20,6 +20,9 @@ The layers that separate concurrent agent work, each controlling a different res
 - A worktree isolates source, but a container with the Docker socket, a host home mount, or forwarded SSH agent still reaches the host. The post treats these as separate boundaries that each need their own control. ([[posts/coding-agent-execution-boundaries]], [[concepts/control-plane-access]], [[concepts/ambient-authority]])
 - For a Codex local command, the OS sandbox applies to the launched process and its descendants. Editors, terminals, long-running services, and local MCP servers sit outside that boundary. ([[posts/how-codex-sandboxes-local-commands]], [[concepts/process-scoped-sandbox]])
 - A process sandbox, a Linux container, gVisor, and a microVM place the boundary at different kernels: the host kernel, a namespaced view of it, a userspace kernel, or a guest kernel. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]], [[concepts/kernel-boundary]])
+- A separate OS user keeps private documents out through file permissions, but shared directories and reachable services remain. Signing into the same accounts brings their permissions back. ([[posts/running-a-bot-without-access-to-personal-files]])
+- A Lima guest in plain mode, with no shared mounts, no forwarded SSH agent, and host loopback disabled, is checked with a marker file served from the Mac's loopback interface. The guest should fail to fetch it. ([[posts/running-a-bot-without-access-to-personal-files]], [[tools/lima]])
+- In the default user-mode network, host services can be reached through a host name the hypervisor provides. The post says a local API that trusts loopback traffic could receive guest requests. ([[posts/running-a-bot-without-access-to-personal-files]], [[sources/lima-user-mode-network-docs]])
 
 ## Tensions and open questions
 
@@ -28,6 +31,8 @@ The layers that separate concurrent agent work, each controlling a different res
 > Maintainer note: The post gives examples of when to add a container or VM (untrusted commands, dependency conflicts, OS requirements, process or network boundaries). It does not give a rule for choosing among layers, and the rule it gives for when to reduce parallelism is its own judgment.
 
 > Maintainer note: The post does not measure the cost of extra layers, such as disk, setup time, or maintenance. The only cost figures it gives are qualitative.
+
+> Maintainer note: The post's marker test covers loopback and the `host.lima.internal` name only. It says a service on the Mac's LAN address may still be reachable, and that Lima's loopback setting leaves LAN and VPN routes open where the network allows them. The post does not test those routes.
 
 ## Related
 
@@ -46,3 +51,5 @@ The layers that separate concurrent agent work, each controlling a different res
 - [[concepts/microvm]]
 - [[concepts/userspace-kernel]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[posts/running-a-bot-without-access-to-personal-files]]
+- [[tools/lima]]

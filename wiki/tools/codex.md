@@ -20,6 +20,7 @@ OpenAI's coding agent, named by the post in two interfaces: Codex in the ChatGPT
 - The sandbox applies to the launched process and its descendants. Editors, terminals, long-running services, and local `stdio` MCP servers run outside the shell sandbox unless they are launched inside it. ([[posts/how-codex-sandboxes-local-commands]], [[concepts/process-scoped-sandbox]])
 - `default_permissions` selects a profile, and `[permissions]` defines custom profiles. `CODEX_HOME` defines the configuration directory. ([[posts/how-codex-sandboxes-local-commands]])
 - The cost post gives Codex plans as Plus at US$ 20, and Pro at US$ 100, US$ 200, or US$ 500 by usage route. Business starts at US$ 25 per seat (Standard) or US$ 125 (Premium), with annual equivalents. API usage is billed separately. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]], [[sources/openai-chatgpt-pricing]])
+- The post names Codex among agents that can read files, run commands, use browsers, or call APIs, depending on setup. It does not check Codex's current defaults. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Version-specific claims
 
@@ -51,4 +52,5 @@ OpenAI's coding agent, named by the post in two interfaces: Codex in the ChatGPT
 - [[posts/ai-agent-3d-printing-creality-k2]]
 - [[tools/k2-3d-printing-skill]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[posts/running-a-bot-without-access-to-personal-files]]
 

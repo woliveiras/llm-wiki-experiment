@@ -51,6 +51,7 @@ All ten entries are in the post's References list. The body links none of them i
 
 - [[posts/coding-agent-execution-boundaries]]. The post the introduction builds on. It gives the layer model for coding-agent execution, and this post follows one file read through each runtime.
 - [[posts/how-codex-sandboxes-local-commands]]. The post this one links for Codex. It covers the permission profile, approval policy, and backend for one local command.
+- [[posts/running-a-bot-without-access-to-personal-files]]. Uses a Lima VM with no host mounts and a loopback check, to show how a guest boundary is tested in practice. It does not cover gVisor or Firecracker.
 
 > Maintainer note: The introduction says the comparison will explain how Codex sandboxes local commands. The body does not map Codex's backend onto the four runtimes. The only connection is the closing link to the Codex post, so how Codex fits this model is not determined here.
 

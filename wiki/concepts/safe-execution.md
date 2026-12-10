@@ -22,6 +22,8 @@ Boundaries around an agent loop: isolated worktrees or branches, filesystem and 
 - The weekly Sentry pipeline splits credentials by consumer. The workflow reads with an organization token limited to `event:read`, and Copilot's MCP server has its own token. Neither is a personal token. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]], [[concepts/ambient-authority]])
 - Copilot's Sentry connection is read-only and allowlisted. The post says not to add write-capable tools or Seer. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - The pipeline fails closed. If selection, authentication, or deduplication fails, it creates no triage issue and starts no agent. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]], [[concepts/idempotent-task-creation]])
+- For one CSV task, the post's smallest useful boundary is a copy of the file in a disposable guest, with no shared Mac directories, no personal account, and no unnecessary network route. ([[posts/running-a-bot-without-access-to-personal-files]])
+- The post treats a read-and-send combination as the main route for injected instructions. Removing one connector does not close the route through an unrestricted shell or outbound network. ([[posts/running-a-bot-without-access-to-personal-files]], [[concepts/indirect-prompt-injection]])
 
 ## Tensions and open questions
 
@@ -44,3 +46,5 @@ Boundaries around an agent loop: isolated worktrees or branches, filesystem and 
 - [[concepts/untrusted-observability-data]]
 - [[concepts/human-authorization-gate]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[concepts/indirect-prompt-injection]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

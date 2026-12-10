@@ -13,6 +13,7 @@ The post separates a notification from a decision. Slack tells the team that a c
 - Approval covers the investigation and a draft pull request. A person still reviews and merges the pull request. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - The post's approval comment says the resulting pull request "must remain draft until human review." ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - An approval records a decision, not what the approver checked or which evidence supported it. The later human-approval post makes this point about approval buttons in general. ([[posts/human-approval-agent-workflows-evidence]])
+- For an outbound action such as sending a file by email, the post wants the approval to show the recipient and the attachment. A prompt that only asks to finish the task shows neither. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Tensions and open questions
 
@@ -35,3 +36,4 @@ The post separates a notification from a decision. Slack tells the team that a c
 - [[tools/github-actions]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
 - [[posts/human-approval-agent-workflows-evidence]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

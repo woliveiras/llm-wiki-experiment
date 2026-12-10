@@ -15,6 +15,7 @@ Anthropic's coding agent. The harness post does not describe its internals and u
 - If the sandbox cannot start, Claude Code warns and runs unsandboxed by default, unless `sandbox.failIfUnavailable` is enabled. The post says an unsandboxed retry is a separate policy. ([[posts/coding-agent-execution-boundaries]], [[sources/claude-code-sandboxing-docs]])
 - Claude Code on the web runs in an Anthropic-managed isolated VM per session, described as a research preview, or on organization-managed infrastructure. Connected account scope still matters. ([[posts/coding-agent-execution-boundaries]], [[sources/claude-code-on-the-web-docs]])
 - The cost post describes Claude Code as combining terminal, IDE, app, hooks, skills, subagents, MCP, and isolated cloud environments. It lists Pro at US$ 20, and US$ 100 and US$ 200 plans for more usage, and says usage and API credits may follow separate rules. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]], [[sources/anthropic-claude-plans-pricing]], [[sources/anthropic-claude-code-features-overview]])
+- The post names Claude Code among agents that can read files, run commands, use browsers, or call APIs, depending on setup. It does not check Claude Code's current defaults. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Version-specific claims
 
@@ -44,4 +45,5 @@ Anthropic's coding agent. The harness post does not describe its internals and u
 - [[concepts/isolation-boundaries]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
 - [[tools/antigravity]]
+- [[posts/running-a-bot-without-access-to-personal-files]]
 

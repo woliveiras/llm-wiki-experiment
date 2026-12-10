@@ -11,6 +11,7 @@ A coding-agent client. The post does not describe its internals. It appears as t
 - Infralovers warns that not every local model supports the tool-calling behavior OpenCode requires. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - The cost post gives OpenCode Go prices of US$ 10 or US$ 40 per month, and Go Teams from US$ 20 per member with a two-member minimum, at the commercial cutoff. It says Console PAYG adds gateway charges and a separate prepaid top-up. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]], [[sources/opencode-go-plan]], [[sources/opencode-docs]])
 - The cost post says local execution moves hardware, energy, memory, maintenance, and idle capacity onto the user. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- In the post's OpenBot setup, the user picks OpenCode as the provider. If the server offers a download, the server installs it, and the user connects a model marked Free. The post says to use dedicated test credentials, not a personal provider account. ([[posts/running-a-bot-without-access-to-personal-files]], [[tools/openbot]])
 
 ## Version-specific claims
 
@@ -27,4 +28,6 @@ A coding-agent client. The post does not describe its internals. It appears as t
 - [[sources/infralovers-mac-mini-opencode-2026]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
 - [[sources/opencode-providers]]
+- [[tools/openbot]]
+- [[posts/running-a-bot-without-access-to-personal-files]]
 

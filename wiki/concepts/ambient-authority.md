@@ -12,6 +12,9 @@ Authority available in the execution environment. The post's point is that a sec
 - A read-only mount does not stop reading or exfiltration. A container that cannot write `/etc` but can delete a production bucket is not low-privilege for that task. ([[posts/coding-agent-execution-boundaries]])
 - The post recommends short-lived, task-scoped development credentials, no production authority by default, and explicit approval for destructive or externally visible actions. ([[posts/coding-agent-execution-boundaries]])
 - Stronger local isolation does not authorize broader external access. Credentials and approvals are independent boundaries. ([[posts/coding-agent-execution-boundaries]])
+- A read-only mount protects files from changes, not from being read or chosen by mistake. The post gives the bot one copy of the CSV in a fresh directory, not the folder that holds the originals. ([[posts/running-a-bot-without-access-to-personal-files]])
+- A browser profile signed into email or another service carries that session. A password manager protects the credential, but the existing session stays usable. ([[posts/running-a-bot-without-access-to-personal-files]])
+- A token scoped to one repository can support a review without reaching unrelated repositories. A write-scoped token gives a mistaken command a remote side effect, and running inside a VM does not narrow the account's permissions. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Tensions and open questions
 
@@ -27,3 +30,4 @@ Authority available in the execution environment. The post's point is that a sec
 - [[concepts/safe-execution]]
 - [[tools/git]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

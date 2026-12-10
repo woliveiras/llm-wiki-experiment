@@ -12,6 +12,7 @@ The post's second level of replacement: the model endpoint and its data boundary
 - Mistral reported that ABANCA runs core banking code on-premises in a hybrid setup. Mistral described Capgemini's on-premises deployment for more than 1,500 developers as planned, not completed. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]], [[tools/mistral-code]])
 - GitLab lets customers host the gateway and models, but its configuration requires a Duo add-on and an enterprise, usage-based, or seat-based billing arrangement. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]], [[sources/gitlab-duo-self-hosted-docs]])
 - Shared serving pools bursty demand, batches work, centralizes upgrades, and enforces one policy boundary. Laptop inference suits low-latency completion and offline work, but fragments capacity and governance. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- A cloud model may receive rows, tool output, or conversation excerpts, and a desktop app, local database, or VM can each take part in that data flow. For sensitive data, the post suggests controlling outbound destinations or running entirely offline with a local model. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Tensions and open questions
 
@@ -28,3 +29,4 @@ The post's second level of replacement: the model endpoint and its data boundary
 - [[tools/ollama]]
 - [[tools/mistral-code]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

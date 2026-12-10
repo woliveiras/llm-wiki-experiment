@@ -123,6 +123,7 @@ Coding-agent execution models:
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]. Follows one file read through a host sandbox, a container, gVisor, and a microVM. It explains the kernel differences behind the layer model in this post.
 
 > Maintainer note: The post's frontmatter pubDate is 2026-08-15, and its product checks are dated August 15, 2026. The two dates agree. The wiki records both as the post states them.
+- [[posts/running-a-bot-without-access-to-personal-files]]. Applies the same loopback, mount, and credential checks to one CSV task in a Lima VM running OpenBot. It is a worked example of the layers this post describes.
 
 > Maintainer note: The post links to `/posts/how-experienced-developers-actually-use-ai-agents-in-their-daily-work/` and `/posts/code-review-in-the-ai-era-we-need-to-change/`. Neither is in the wiki or ingested. It also links a chapter of the author's book on security and governance, which is not an external source and has no page here.
 

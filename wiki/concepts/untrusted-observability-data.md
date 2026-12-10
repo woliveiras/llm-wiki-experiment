@@ -27,3 +27,4 @@ The post's rule: content that arrives through a monitoring tool is still user-co
 - [[concepts/loop-failure-modes]]
 - [[tools/sentry]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[concepts/indirect-prompt-injection]]

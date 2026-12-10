@@ -14,6 +14,7 @@ A coding-agent product named in the post for two modes: local agents, which can 
 - Cursor Cloud Agent runs in a dedicated managed Firecracker microVM. Runtime, snapshot, network, and secret-retention policies still define the effective boundary. ([[posts/coding-agent-execution-boundaries]], [[sources/cursor-cloud-agent-security]])
 - The cost post gives Cursor's individual plans from free to US$ 200 per month: Plus US$ 8, Premium US$ 30, Super US$ 100, and Ultra US$ 200. Models use a shared weekly pool, and third-party eligible usage is charged separately. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]], [[sources/cursor-pricing]], [[sources/cursor-models-and-pricing]])
 - For teams, the cost post credits Cursor with editor context, a project agent, cloud execution, browser artifacts, and integrations. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]], [[sources/cursor-cloud-agent-capabilities]])
+- The post names Cursor among agents that can read files, run commands, use browsers, or call APIs, depending on setup. It does not check Cursor's current defaults. ([[posts/running-a-bot-without-access-to-personal-files]])
 
 ## Version-specific claims
 
@@ -34,4 +35,5 @@ A coding-agent product named in the post for two modes: local agents, which can 
 - [[concepts/isolation-boundaries]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[posts/running-a-bot-without-access-to-personal-files]]
 

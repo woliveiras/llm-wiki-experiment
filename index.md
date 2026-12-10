@@ -14,6 +14,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/human-approval-agent-workflows-evidence]] — Reviews studies on human approval for agent actions and pull requests, finds no direct evidence for a general oversight recipe, and proposes judging each decision by its evidence.
 - [[posts/hype-check-on-loop-engineering]] — Hype check arguing loop engineering is a real but narrower practice than its coverage suggests.
 - [[posts/intention-is-all-you-need]] — Argues generative AI work can be good when its author intends good work, and that intention is judged through choices made after disappointing output.
+- [[posts/running-a-bot-without-access-to-personal-files]] — Tests a tool-using agent's file, browser, credential, and network routes in a Lima VM with OpenBot, using one CSV task.
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — Proposes cost per accepted task, including failed attempts and human review, as the comparison unit for six AI coding tools, with a pilot to measure it.
 - [[posts/turning-unknown-duplication-into-solid-architecture]] — Reviews a 636-clone monorepo duplication report group by group, giving each clone one canonical owner or a recorded reason to stay duplicated.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — Walkthrough of what `uv run fastapi dev` starts, from environment setup through ASGI, auto-reload, and the limits of the dev server.
@@ -55,6 +56,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/idempotent-task-creation]] — Property that a rerun or retry produces the same task rather than a duplicate, built from stable keys, markers, and a search before creation.
 - [[concepts/illusion-of-explanatory-depth]] — Belief that one understands a mechanism better than one does, until asked to explain it.
 - [[concepts/independent-oracle]] — Tests or evaluators that can contradict an implementation because they carry information not drawn from it.
+- [[concepts/indirect-prompt-injection]] — Instruction-like text inside content an agent reads, which the model may act on without the user's request.
 - [[concepts/infrastructure-overbuild]] — Long-run demand that is directionally right while the amount, timing, price, or financing of construction is wrong.
 - [[concepts/intention-as-necessary-condition]] — Intention as a necessary, not sufficient, condition for good generative AI work, visible in choices made after disappointing output.
 - [[concepts/intentional-duplication]] — A clone group kept on purpose, with a recorded reason, because its copies serve different domains, roles, or control points.
@@ -113,9 +115,11 @@ Catalog of every wiki page. Read this first.
 - [[tools/jetbrains-mellum]] — JetBrains' code-completion model under four billion parameters, with cloud, local, and enterprise options.
 - [[tools/jscpd]] — Copy-paste detector the post used to produce its clone report for a monorepo.
 - [[tools/k2-3d-printing-skill]] — GitHub repository for the author's Agent Skill for the Creality K2 family, with optional read-only file tools.
+- [[tools/lima]] — Virtual machine manager for macOS, with the `vz` backend and plain mode, used for a guest with no host mounts.
 - [[tools/mini-swe-agent]] — Lightweight agent setup named for a SWE-bench agent-generated-tests study.
 - [[tools/mistral-code]] — Mistral's enterprise coding product with four model classes and private deployment options.
 - [[tools/ollama]] — Local model runtime used in Infralovers' shared Mac Mini test and for local Mellum.
+- [[tools/openbot]] — Desktop workspace and self-hosted server for AI agents, used as the post's example of broad local access.
 - [[tools/opencode]] — Coding-agent client that Cloudflare distributed internally and Infralovers used on a shared endpoint.
 - [[tools/openhands]] — Agent framework named for a SWE-bench token-consumption study.
 - [[tools/pnpm]] — pnpm is a JavaScript package manager.
@@ -263,6 +267,10 @@ Catalog of every wiki page. Read this first.
 - [[sources/kruchten-technical-debt-2012]] — Kruchten et al., _Technical Debt: From Metaphor to Theory and Practice_ (IEEE Software 2012).
 - [[sources/le-when-names-disappear-2025]] — Le et al., _When Names Disappear_ (arXiv 2510.03178, 2025, as listed).
 - [[sources/li-regression-suite-mutation-2026]] — Li et al., _Are Benchmark Tests Strong Enough?_ (arXiv 2604.01518, 2026, as listed; the post calls it STING).
+- [[sources/lima-default-template-v2-3-0]] — Lima project, default template at v2.3.0, cited for the post's create-time settings.
+- [[sources/lima-plain-mode-docs]] — Lima project, plain mode documentation.
+- [[sources/lima-user-mode-network-docs]] — Lima project, default user-mode network documentation.
+- [[sources/lima-v2-3-0-release-notes]] — Lima project, v2.3.0 release notes, dated November 6, 2026 as listed.
 - [[sources/linux-capabilities-manual]] — Linux manual page for capabilities, listed by the post for splitting root privileges into narrower permissions.
 - [[sources/linux-cgroups-v2]] — Linux kernel documentation for control groups v2, listed by the post for CPU, memory, PID, and I/O accounting and limits.
 - [[sources/linux-namespaces-manual]] — Linux manual page for namespaces, listed by the post for the process, mount, network, and user isolation mechanisms behind containers.
@@ -304,10 +312,20 @@ Catalog of every wiki page. Read this first.
 - [[sources/openai-inside-the-codex-sandbox]] — OpenAI engineering article "Inside the Codex sandbox" (November 18, 2026), listed by the sandbox post and not linked inline.
 - [[sources/openai-introducing-chatgpt]] — OpenAI, _Introducing ChatGPT_, cited for the November 30, 2022 public release.
 - [[sources/openai-what-is-chatgpt-plus]] — OpenAI, _What is ChatGPT Plus?_ help article (accessed November 25, 2026, as listed).
+- [[sources/openbot-hosted-servers-docs]] — Nightly Labs, OpenBot hosted servers documentation at v0.81.0.
+- [[sources/openbot-install-server-script-v0-81-0]] — Nightly Labs, OpenBot install-server.sh at v0.81.0.
+- [[sources/openbot-privacy-policy-v0-81-0]] — Nightly Labs, OpenBot privacy policy at v0.81.0.
+- [[sources/openbot-readme-v0-81-0]] — Nightly Labs, OpenBot README at v0.81.0.
+- [[sources/openbot-security-advisory-ghsa-x95w-7q8q-gwx5]] — OpenBot advisory GHSA-x95w-7q8q-gwx5, a browser-tab access issue fixed in v0.74.0.
+- [[sources/openbot-security-policy-v0-81-0]] — Nightly Labs, OpenBot security policy at v0.81.0.
+- [[sources/openbot-self-hosted-server-docs]] — Nightly Labs, OpenBot self-hosted servers documentation at v0.81.0.
+- [[sources/openbot-web-client-docs]] — Nightly Labs, OpenBot web client delivery documentation at v0.81.0.
 - [[sources/opencode-docs]] — OpenCode, documentation introduction (accessed November 25, 2026, as listed).
 - [[sources/opencode-go-plan]] — OpenCode, Go plan documentation (accessed November 25, 2026, as listed).
 - [[sources/opencode-providers]] — OpenCode, providers documentation (accessed November 25, 2026, as listed).
 - [[sources/orlanski-slopcodebench-2026]] — Orlanski et al., _SlopCodeBench_ (arXiv 2603.24755, version 2, 2026, as listed).
+- [[sources/owasp-llm01-prompt-injection]] — OWASP, _LLM01:2025 Prompt Injection_.
+- [[sources/owasp-llm06-excessive-agency]] — OWASP, _LLM06:2025 Excessive Agency_.
 - [[sources/owasp-top-10-agentic-applications-2026]] — OWASP Top 10 for Agentic Applications for 2026 (December 2025, as listed).
 - [[sources/owasp-top-10-llm-applications]] — OWASP Top 10 for Large Language Model Applications.
 - [[sources/paipuru-codecompass-2026]] — Paipuru, _CodeCompass_ (arXiv 2602.20048, 2026, as listed).

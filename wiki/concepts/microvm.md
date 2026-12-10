@@ -18,6 +18,8 @@ A virtual machine built to provide only the devices a workload needs. The guest 
 
 > Maintainer note: Neither post measures what a VM boundary costs in startup time, memory, or disk. The coding-agent post lists those costs qualitatively.
 
+> Maintainer note: The post's guest is a general-purpose Ubuntu VM run through Lima with Apple's `vz` backend. The post does not call it a microVM and does not describe the `vz` device model. This page's definition should not be applied to that guest without a check.
+
 ## Related
 
 - [[tools/firecracker]]
@@ -26,3 +28,5 @@ A virtual machine built to provide only the devices a workload needs. The guest 
 - [[concepts/isolation-boundaries]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[posts/running-a-bot-without-access-to-personal-files]]
+- [[tools/lima]]
