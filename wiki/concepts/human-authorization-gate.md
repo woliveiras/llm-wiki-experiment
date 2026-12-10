@@ -13,6 +13,7 @@ The post separates a notification from a decision. Slack tells the team that a c
 - Approval covers the investigation and a draft pull request. A person still reviews and merges the pull request. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - The post's approval comment says the resulting pull request "must remain draft until human review." ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - An approval records a decision, not what the approver checked or which evidence supported it. The later human-approval post makes this point about approval buttons in general. ([[posts/human-approval-agent-workflows-evidence]])
+- For a money movement, the post wants the approval bound to the exact action, such as a refund of a stated amount to one order. The approval is checked again against current permissions and payment state when the run resumes. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 - For an outbound action such as sending a file by email, the post wants the approval to show the recipient and the attachment. A prompt that only asks to finish the task shows neither. ([[posts/running-a-bot-without-access-to-personal-files]])
 - In the software-factory tutorial, a maintainer with write access applies `agent-ready` to an issue to start Issue to Code. The workflow checks write access before it runs. ([[posts/software-factory-with-github-actions]])
 - A second label, `agent-repair`, is applied by a maintainer to an open factory PR. It authorizes one repair attempt on that PR, and the post treats the merge as a separate decision by the maintainer. ([[posts/software-factory-with-github-actions]], [[concepts/evidence-bound-repair]])
@@ -26,6 +27,8 @@ The post separates a notification from a decision. Slack tells the team that a c
 > Maintainer note: The post sets the human gate before the agent. Compare [[concepts/maker-checker-verifier]], where the checker reviews work after it is made. Both patterns put a human in the loop, at different points.
 
 > Maintainer note: The factory post uses a start gate (`agent-ready`), a per-PR repair opt-in (`agent-repair`), and a merge. Compared with the Sentry post, it does not mention required-reviewer environments for these labels. Who may apply labels depends on repository permissions in both designs. See [[posts/software-factory-with-github-actions]].
+
+> Maintainer note: The agent-autonomy post approves money movements one proposal at a time, which is closer to the per-action gate than to the start gate above. It does not test either design. See [[concepts/delegation-contract]].
 
 - The post does not say how long a candidate can stay in `awaiting-approval` before it expires. The 14-day recurrence check happens after merge, not during approval.
 
@@ -43,3 +46,5 @@ The post separates a notification from a decision. Slack tells the team that a c
 - [[posts/running-a-bot-without-access-to-personal-files]]
 - [[posts/software-factory-with-github-actions]]
 - [[concepts/evidence-bound-repair]]
+- [[concepts/delegation-contract]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

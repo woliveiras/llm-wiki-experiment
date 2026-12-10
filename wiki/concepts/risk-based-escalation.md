@@ -14,6 +14,7 @@ The contrast the post draws: with approval for every action, the agent stops and
 - In Chen et al., risk-based escalation and approval for every action had the same observed uncorrected-failure rate, 64.6%. ([[sources/chen-human-oversight-computer-use-agents-2026]], [[posts/human-approval-agent-workflows-evidence]])
 - Candidate interrupt triggers are a change in scope, access to data outside the task, a request for more permission, or an important condition the agent cannot verify. The post offers them for a team to evaluate, not as a validated checklist. ([[posts/human-approval-agent-workflows-evidence]])
 - OpenAI's auto-review evaluation studies a model that decides when to escalate actions. It evaluates that control in company-selected tests, not the quality of the delivered software. ([[sources/openai-auto-review-2026]], [[posts/human-approval-agent-workflows-evidence]])
+- The approval point should follow who holds information that could change the decision. A standard eligible refund can run on a clear rule, while a disputed delivery may need a person to reconcile evidence. Approving reads whose result is easy to verify wastes reviewer time. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -22,6 +23,8 @@ The contrast the post draws: with approval for every action, the agent stops and
 > Maintainer note: The post does not say how to build the flagging mechanism or how to measure its miss rate. None of the reviewed studies tests a real-time detector against labelled out-of-scope actions, as far as the post reports.
 
 > Maintainer note: The Chen planning conditions had fewer problematic actions, but the approved plan also became agent instructions. Plan approval and per-action escalation therefore cannot be separated from the post's data. See [[concepts/human-authorization-gate]] for the start-of-work gate pattern.
+
+> Maintainer note: The agent-autonomy post's per-decision split (approve money movements, let the agent read and plan) is a synthesis-level proposal and cites no study. Its advice not to approve easy reads sits close to [[concepts/habituation-in-review]], which the post does not cite. See [[concepts/agent-autonomy]].
 
 ## Related
 
@@ -32,3 +35,6 @@ The contrast the post draws: with approval for every action, the agent stops and
 - [[concepts/stop-conditions]]
 - [[posts/human-approval-agent-workflows-evidence]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[concepts/agent-autonomy]]
+- [[concepts/delegation-contract]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

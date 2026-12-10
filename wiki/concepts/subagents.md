@@ -10,6 +10,7 @@ A specialized agent for a role such as planning, implementation, review, testing
 - A loop can decide to call one agent, several subagents, a deterministic command, a hook, or a human reviewer. ([[posts/hype-check-on-loop-engineering]])
 - Subagents help when you want stronger separation of responsibilities, for example one agent making a change and another reviewing it. ([[posts/hype-check-on-loop-engineering]])
 - The maker, checker, and verifier roles can each be implemented by a subagent, by one agent following separate steps, by deterministic commands, or by humans. ([[posts/hype-check-on-loop-engineering]])
+- A second agent does not widen the scope of the first. The post says its assignment is scoped, the service checks its identity and authorization, and the task stays bound to the original customer and order. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -21,3 +22,5 @@ A specialized agent for a role such as planning, implementation, review, testing
 - [[concepts/agentic-loop]]
 - [[concepts/maker-checker-verifier]]
 - [[posts/hype-check-on-loop-engineering]]
+- [[concepts/delegation-contract]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

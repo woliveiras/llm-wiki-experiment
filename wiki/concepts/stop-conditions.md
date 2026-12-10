@@ -14,6 +14,7 @@ Rules a loop can evaluate to decide that it should halt. The post treats a loop 
 - The weekly Sentry pipeline returns to report-only mode when a secret or personal data appears in an issue, log, artifact, or pull request. Among its other stop conditions are more than one pull request per repository per cycle, and selection precision below 50% after tuning. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - The same post caps each repository at one selected candidate and one Copilot session per week, and says a no-candidate run is a successful run. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - The software-factory tutorial's repair stage stops after one completed automatic attempt per PR. A failed repair, or evidence that does not match the current commit, goes to the maintainer. ([[posts/software-factory-with-github-actions]], [[concepts/evidence-bound-repair]])
+- The delegation example separates business limits from execution budgets. A call cap bounds API use and a time cap bounds active processing, while the approval deadline is tracked on its own. A run either finishes with verified evidence, waits for a specific fact or approval, or closes with a reason when the budget expires or an action falls outside scope. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -31,3 +32,6 @@ Rules a loop can evaluate to decide that it should halt. The post treats a loop 
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
 - [[posts/software-factory-with-github-actions]]
 - [[concepts/evidence-bound-repair]]
+- [[concepts/delegation-contract]]
+- [[concepts/unknown-outcome-reconciliation]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

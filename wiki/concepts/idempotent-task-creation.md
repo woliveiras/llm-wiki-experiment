@@ -13,6 +13,7 @@ The post treats idempotency as part of correctness for an automated selector. A 
 - Only calls that are safe to repeat should be retried. The deduplication check should run again before any issue, task, or pull request is created on a retry. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - If selection, authentication, or deduplication fails, the workflow creates no task and starts no agent. The post calls this failing closed. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - The software-factory tutorial's Incident Response role creates or reuses one issue for each failed smoke run. After a rerun, the same issue should be the only one for that run. ([[posts/software-factory-with-github-actions]])
+- For a payment retry, the post says the retry should reuse the original operation's identity through the provider's idempotency mechanism, so a supported retry cannot create a second effect. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -29,3 +30,5 @@ The post treats idempotency as part of correctness for an automated selector. A 
 - [[concepts/human-authorization-gate]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
 - [[posts/software-factory-with-github-actions]]
+- [[concepts/unknown-outcome-reconciliation]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

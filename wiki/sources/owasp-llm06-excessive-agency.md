@@ -11,6 +11,7 @@ OWASP risk page for excessive agency (LLM06), cited by the post in its Reference
 ## Cited by
 
 - [[posts/running-a-bot-without-access-to-personal-files]] (References section)
+- [[posts/how-much-autonomy-should-an-ai-agent-have]] (References section)
 
 ## Used to support
 

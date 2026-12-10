@@ -13,6 +13,7 @@ Execution, authority, and accountability are three separate things that the post
 - Two workflows can both include human approval and still give the person different information and different power to affect the outcome. ([[posts/human-approval-agent-workflows-evidence]])
 - Assigning responsibility without considering what the person knows, how much time they have, or which decisions they can change leaves out part of the problem. ([[posts/human-approval-agent-workflows-evidence]])
 - Keeping or removing a human step should depend on the expected outcome, how the team will check that the step helps, and what happens when it fails. ([[posts/human-approval-agent-workflows-evidence]])
+- The agent-autonomy post places authority in the service that owns the resource. It checks the authenticated identity and the actual record there, and binds an approval to the exact proposal. ([[posts/how-much-autonomy-should-an-ai-agent-have]], [[concepts/delegation-contract]])
 - In the software-factory tutorial, the agent performs the work, the maintainer who applies the labels and merges holds the decisions, and the maintainer answers for the merge. The post says GitHub records the issue, branch, commits, checks, and pull request as one chain. ([[posts/software-factory-with-github-actions]])
 
 ## Tensions and open questions
@@ -30,3 +31,4 @@ Execution, authority, and accountability are three separate things that the post
 - [[concepts/risk-based-escalation]]
 - [[posts/human-approval-agent-workflows-evidence]]
 - [[posts/software-factory-with-github-actions]]
+- [[concepts/agent-autonomy]]

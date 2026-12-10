@@ -17,6 +17,7 @@ The environment around an agent inside a real project: repository instructions, 
 - A worktree is one environment step in a task's lifecycle: choose the base revision, create a branch or worktree, provision dependencies, run the agent with scoped permissions, verify, review the diff, integrate or discard, and remove. ([[posts/why-git-worktrees-matter-coding-agents]])
 - Internal platforms described by the post share one set of layers around the model: client, identity, gateway, routing, inference, tools, sandbox, observability, and configuration. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - The execution-boundary post treats the container, VM, or sandbox as one part of the harness. It says "run the agent in Docker" is the wrong level of recommendation, because the harness still defines task, authority, service, verification, and cleanup policy. ([[posts/coding-agent-execution-boundaries]])
+- The agent-autonomy post calls the runtime, or harness, the application code around the model. It assembles state, invokes the model, enforces budgets, executes permitted actions, and records the result. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -42,3 +43,4 @@ The environment around an agent inside a real project: repository instructions, 
 - [[posts/coding-agent-execution-boundaries]]
 - [[concepts/agent-skills]]
 - [[posts/ai-agent-3d-printing-creality-k2]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

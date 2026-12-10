@@ -14,6 +14,7 @@ The post's formula: C_a = (S + U + I + rH) / A. S is the subscription cost alloc
 - Upgrading from US$ 20 to US$ 100 per month adds US$ 80. At US$ 50 per hour, the upgrade must save at least 96 minutes of human work per month to break even on labor alone. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - In the post's hypothetical scenario, the cost per accepted task is US$ 25.39 for a basic plan, US$ 22.50 for a premium plan, and US$ 28.67 for an API route. The post labels the inputs illustrative. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - The post says the lowest monthly price is rarely the lowest cost per accepted task. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- The delegation post uses the same rule for autonomy: cost is divided by verified resolutions across all in-scope requests, failed cases stay in the numerator, and human-assisted resolutions are counted apart from unaided ones. Its hypothetical example is USD 240 over 80 verified resolutions, or USD 3 each. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -32,3 +33,4 @@ The post's formula: C_a = (S + U + I + rH) / A. S is the subscription cost alloc
 - [[concepts/independent-oracle]]. Acceptance checks that the implementation agent does not control.
 - [[concepts/model-harness-plan-separation]]. Which layer a cost comparison is measuring.
 - [[posts/human-approval-agent-workflows-evidence]]. Measures oversight and review cost in agent workflows.
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]. Uses the same denominator rule and adds a verified-completion measure for delegated work.

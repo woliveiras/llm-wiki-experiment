@@ -15,6 +15,7 @@ Authority available in the execution environment. The post's point is that a sec
 - A read-only mount protects files from changes, not from being read or chosen by mistake. The post gives the bot one copy of the CSV in a fresh directory, not the folder that holds the originals. ([[posts/running-a-bot-without-access-to-personal-files]])
 - A browser profile signed into email or another service carries that session. A password manager protects the credential, but the existing session stays usable. ([[posts/running-a-bot-without-access-to-personal-files]])
 - A token scoped to one repository can support a review without reaching unrelated repositories. A write-scoped token gives a mistaken command a remote side effect, and running inside a VM does not narrow the account's permissions. ([[posts/running-a-bot-without-access-to-personal-files]])
+- An order ID supplied in conversation carries no authority by itself. The post says the owning service should check the authenticated identity and the actual resource. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -31,3 +32,5 @@ Authority available in the execution environment. The post's point is that a sec
 - [[tools/git]]
 - [[posts/coding-agent-execution-boundaries]]
 - [[posts/running-a-bot-without-access-to-personal-files]]
+- [[concepts/delegation-contract]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

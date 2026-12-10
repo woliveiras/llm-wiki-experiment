@@ -56,6 +56,7 @@ Industry:
 - [[posts/hype-check-on-loop-engineering]]. Describes maker, checker, and verifier roles. Comparing them with the execution, authority, and accountability split is this wiki's synthesis, not the post's claim.
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]. Also counts review and oversight time as costs, using cost per accepted task rather than approval counts.
 - [[posts/software-factory-with-github-actions]]. Uses a start label, a per-PR repair opt-in, and a maintainer merge. The post links this article for deciding what to inspect before approving.
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]. Gives a per-decision delegation framework and measures for the same approval question. It does not cite the studies in this post.
 
 > Maintainer note: The post refers to an earlier article, code-review-in-the-ai-era-we-need-to-change, which is not in the wiki. The interrupt criteria and the cost measures are the post's own proposals; the post says they are for a team to evaluate, and no cited study tests them.
 

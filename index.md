@@ -9,6 +9,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/how-codex-sandboxes-local-commands]] — Explains how Codex's permission profile, approval policy, and platform backend bound a local command, and which processes stay outside the sandbox.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — Argues companies unbundle AI coding subscriptions, moving control in-house first and adding private inference only where internal evaluations justify it.
 - [[posts/how-early-bubble-warnings-ai-2026]] — Argues the age of an AI bubble warning is weak evidence, and that its mechanism and explicit endpoint decide its value.
+- [[posts/how-much-autonomy-should-an-ai-agent-have]] — Defines agent autonomy decision by decision and argues for a delegation contract, bound approvals, a fixed-workflow baseline, and verified-outcome metrics before broader delegation.
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] — Follows one file read through a host sandbox, a Linux container, gVisor, and a microVM to show which component receives the system call and which kernel interprets it.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — Argues a reliable coding-agent harness must make the repository navigable for agents and move verification into executable, independent, measurable checks.
 - [[posts/human-approval-agent-workflows-evidence]] — Reviews studies on human approval for agent actions and pull requests, finds no direct evidence for a general oversight recipe, and proposes judging each decision by its evidence.
@@ -26,6 +27,7 @@ Catalog of every wiki page. Read this first.
 
 ## Concepts
 - [[concepts/acceleration-and-exploration]] — Two modes of using a code model: speeding up a known solution, or helping define one.
+- [[concepts/agent-autonomy]] — How much of a task an agent can decide and carry out without another human decision, kept apart from capability and authority.
 - [[concepts/agent-navigation]] — How a coding agent finds the full set of files and dependencies a change touches, shaped by repository structure and names.
 - [[concepts/agent-skills]] — A packaged set of instructions, references, and optional tools that an agent loads when a task matches its purpose.
 - [[concepts/agentic-loop]] — A repeated act, observe, and decide cycle that drives an agent toward a goal.
@@ -45,11 +47,13 @@ Catalog of every wiki page. Read this first.
 - [[concepts/control-plane-replacement]] — Replacing a per-seat client with a centrally governed agent or gateway, while model inference may stay external.
 - [[concepts/coordination-versus-containment]] — Coordination keeps one task's source, processes, and mutable services from colliding with another's.
 - [[concepts/cost-per-accepted-task]] — Total cost, including failed attempts and human review, divided by tasks that are accepted and remain maintainable.
+- [[concepts/delegation-contract]] — Written scope, allowed actions, approval, evidence, limits, and stop conditions that the application enforces before an agent receives tools.
 - [[concepts/dev-server-vs-production]] — Why a dev server optimized for fast feedback is not a production setup.
 - [[concepts/economic-life-of-hardware]] — The period in which an AI accelerator still earns enough to justify its cost, which can end before its physical life.
 - [[concepts/evidence-bound-repair]] — One scoped repair attempt, allowed only when its evidence matches the current commit and its write scope excludes the tests that produced the failure.
 - [[concepts/executable-controls]] — Workflow requirements enforced by gates or state transitions, as opposed to instructions the model is asked to follow.
 - [[concepts/execution-authority-accountability]] — Separates who performs agent work, who can approve or interrupt it, and who answers for its consequences.
+- [[concepts/fixed-workflow-baseline]] — A path chosen in code that an agent must beat on the same cases before it receives more discretion.
 - [[concepts/habituation-in-review]] — Repeated exposure to an approval process may lower reviewer attention; the post's reading of a study of rising approvals.
 - [[concepts/hard-gates-before-scoring]] — Selection rule where binary eligibility gates run before any score, so a score only ranks candidates that are already allowed.
 - [[concepts/harness-engineering]] — The operating environment that makes a coding agent useful, at project level or as the execution and verification system around the model.
@@ -88,6 +92,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/subagents]] — A specialized agent for a narrow role, treated as an optional loop component.
 - [[concepts/task-service-resources]] — Task-specific service resources are databases, schemas, queues, buckets, tenants, storage prefixes, or ports allocated to one task, so that mutable application state from different tasks does not collide.
 - [[concepts/trajectory-telemetry]] — Recorded actions of an agent run (reads, tools, gates, permissions) kept as evidence beyond the final diff.
+- [[concepts/unknown-outcome-reconciliation]] — Handling an external effect of unknown outcome by recording it as unknown and reconciling it, not retrying or assuming success.
 - [[concepts/untrusted-observability-data]] — Telemetry text such as exception messages, URLs, and tags that can carry user-controlled content and must be treated as data, not instructions.
 - [[concepts/userspace-kernel]] — A kernel implementation running as an ordinary process that satisfies or forwards an application's system calls, as gVisor's Sentry does.
 - [[concepts/warning-indicators]] — Observable signals an AI investment cycle may be turning, such as capex outrunning revenue and persistent negative free cash flow.
@@ -149,11 +154,13 @@ Catalog of every wiki page. Read this first.
 - [[sources/alphabet-q2-2026-results]] — Alphabet second-quarter 2026 results, SEC Exhibit 99.1.
 - [[sources/amazon-q2-2026-results]] — Amazon second-quarter 2026 results release, with AWS and free cash flow figures.
 - [[sources/ant-codefuse-13b-2023]] — Ant Group, _CodeFuse-13B_ (arXiv 2310.06266v2, date not listed).
+- [[sources/anthropic-building-effective-agents]] — Anthropic Engineering article, _Building effective agents_ (December 19, 2024, as listed), cited in References only.
 - [[sources/anthropic-claude-code-features-overview]] — Anthropic, _Extend Claude Code_ (accessed November 25, 2026, as listed).
 - [[sources/anthropic-claude-code-goal]] — Anthropic docs on keeping Claude Code working toward a goal.
 - [[sources/anthropic-claude-code-hooks]] — Anthropic docs on automating actions with hooks.
 - [[sources/anthropic-claude-code-sandboxing]] — Anthropic article on secure, autonomous Claude Code (October 2025, as listed).
 - [[sources/anthropic-claude-plans-pricing]] — Anthropic, _Plans & pricing_ (accessed November 25, 2026, as listed).
+- [[sources/anthropic-demystifying-evals-for-agents]] — Anthropic Engineering article, _Demystifying evals for AI agents_ (January 9, 2026, as listed), cited in References only.
 - [[sources/anthropic-measuring-agent-autonomy]] — Anthropic research (February 2026) linking agent experience with more automatic approvals and interruptions.
 - [[sources/antigravity-browser-use]] — Google, Antigravity _Browser use_ documentation (accessed November 25, 2026, as listed).
 - [[sources/antigravity-plans]] — Google, Antigravity _Plans_ documentation (accessed November 25, 2026, as listed).
@@ -225,6 +232,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/fastapi-deployment-docs]] — FastAPI docs on deployment.
 - [[sources/fastapi-lifespan-events]] — FastAPI docs on lifespan startup and shutdown events.
 - [[sources/fastapi-source-applications]] — FastAPI source file `applications.py` on GitHub (master branch, as listed).
+- [[sources/featonby-making-retries-safe-idempotent-apis]] — Featonby, _Making retries safe with idempotent APIs_, Amazon Builders' Library (January 15, 2021, as listed), cited in References only.
 - [[sources/federal-reserve-history-paul-warburg]] — Federal Reserve History page on Paul M. Warburg and his 1929 warning.
 - [[sources/ferdowsi-live-programming-2024]] — Ferdowsi et al., validating AI-generated code with live programming (CHI 2024).
 - [[sources/firecracker-design]] — Firecracker design document, cited by the post for its Linux/KVM design and Linux-guest scope.
@@ -342,6 +350,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/owasp-top-10-agentic-applications-2026]] — OWASP Top 10 for Agentic Applications for 2026 (December 2025, as listed).
 - [[sources/owasp-top-10-llm-applications]] — OWASP Top 10 for Large Language Model Applications.
 - [[sources/paipuru-codecompass-2026]] — Paipuru, _CodeCompass_ (arXiv 2602.20048, 2026, as listed).
+- [[sources/parasuraman-sheridan-wickens-2000]] — Parasuraman, Sheridan, and Wickens, types and levels of human interaction with automation, IEEE SMC-A (May 2000, DOI as listed).
 - [[sources/park-work-behind-delegation-2026]] — Park et al., arXiv 2609.24234 (under review), a framework for the activities around delegating work to coding agents.
 - [[sources/pcgamer-arc-raiders-re-recording]] — PC Gamer report on ARC Raiders dialogue re-recorded with actors in March 2026.
 - [[sources/perry-insecure-code-ai-assistants-2023]] — Perry et al., _Do Users Write More Insecure Code with AI Assistants?_ (CCS 2023).
@@ -402,6 +411,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/willison-embracing-parallel-coding-agents-2025]] — Simon Willison, _Embracing the parallel coding agent lifestyle_ (practitioner account, October 5, 2025).
 - [[sources/yan-user-authored-permission-policies-2026]] — Yan, arXiv 2608.27443, comparing approval for every action, automated routing, and user-authored permission rules.
 - [[sources/yao-react-2022]] — Yao et al., ReAct (arXiv 2210.03629, 2022).
+- [[sources/yao-tau-bench-2025]] — Yao et al., _τ-bench_, ICLR 2025 proceedings, cited for grading outcomes and the authorization path.
 - [[sources/yu-habituation-at-the-gate-2026]] — Yu et al., arXiv 2606.22721 (accepted at a KDD 2026 workshop), approval rising and comments falling in agent pull-request reviews.
 - [[sources/zhou-lats-2023]] — Zhou et al., Language Agent Tree Search (arXiv 2310.04406, 2023).
 - [[sources/zup-internal-coding-agent-2026]] — Zup Innovation, _Building an Internal Coding Agent_ (arXiv 2604.09805, April 2026, preprint as listed by the post).
