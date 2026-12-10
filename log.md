@@ -31,3 +31,18 @@ Append-only record of ingest, query, and lint operations.
 - created: wiki/posts/how-much-autonomy-should-an-ai-agent-have.md, wiki/concepts/agent-autonomy.md, wiki/concepts/delegation-contract.md, wiki/concepts/verified-outcome-measurement.md, wiki/concepts/idempotent-retry.md, wiki/sources/parasuraman-2000-types-and-levels-automation.md, wiki/sources/anthropic-building-effective-agents.md, wiki/sources/featonby-2021-idempotent-apis.md, wiki/sources/anthropic-demystifying-evals-2026.md, wiki/sources/yao-2025-tau-bench.md
 - updated: wiki/concepts/human-oversight-strategies.md, wiki/concepts/risk-based-escalation.md, wiki/concepts/approval-evidence.md, wiki/concepts/least-privilege-boundary.md, wiki/concepts/ambient-account-access.md, wiki/concepts/cost-per-accepted-task.md, wiki/concepts/review-habituation.md, wiki/concepts/agent-harness.md, wiki/concepts/execution-authority-accountability.md, wiki/sources/owasp-llm06-excessive-agency.md, wiki/posts/human-approval-agent-workflows-evidence.md, wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md, wiki/posts/running-a-bot-without-access-to-personal-files.md, wiki/posts/how-codex-sandboxes-local-commands.md (related posts), index.md (catalog)
 - notes: The post's own framework (six decisions, delegation contract, five measures) is not an external finding; no empirical results are reported, and the order-support and cost figures are hypothetical. "Authority" means permission here but who may decide in execution-authority-accountability; labeled in both pages. Approval-placement advice is not tested against Chen et al. No tool pages because the post names no product. Six references are not linked in the body; mappings are inferred and marked. Post's reference details (authors, dates, DOI, ICLR venue) and tau-bench description were not verified (no web access). Schema change proposed in report.
+
+## [2026-12-10] query | Approvals and sandboxes across the blog
+- created: none
+- updated: none
+- notes: Codex post approval "does not weaken or strengthen" vs "can broaden" (confirmed by grep). Approval-placement rule untested. No post links sandbox and approval evidence. Proposed concepts/approval-vs-sandbox, not filed.
+
+## [2026-12-10] query | Setting up an unattended agent run for a project's test suite
+- created: none
+- updated: none
+- notes: No post on test suites; eight-step order is synthesis. 64.6% figure taken from wiki pages. Proposed concepts/unattended-run-setup, not filed.
+
+## [2026-12-10] lint | Whole wiki
+- created: none
+- updated: none
+- notes: Confirmed in post: cat/probe misdescription (tools/codex repeats it); API route 28.28 vs 28.67; Copilot 98%/91% unsourced; Codex "broaden"; bot login mailbox; Yan 20.1 direction. Single-source sprawl; 41 source pages; maintainer-note format drift. Human check: claim that the bot post links the Codex and human-approval posts is wrong (it links only the sandboxes post).
