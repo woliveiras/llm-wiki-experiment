@@ -22,3 +22,4 @@ Docker's desktop product; the post discusses it as the way Linux containers run 
 - [[sources/docker-desktop-networking]]
 - [[sources/docker-engine-security]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[tools/lima]]

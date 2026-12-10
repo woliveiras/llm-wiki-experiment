@@ -9,6 +9,7 @@ A coding agent that combines terminal, IDE, app, hooks, skills, subagents, MCP, 
 - Described as strongest as a whole workflow rather than only an answer generator ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - Claude usage and API credits may have separate rules, windows, and limits; count a route only if your workflow uses it ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - Spotify reported a 90% reduction in bulk-context token reads with a Claude Code worker, which still consumed inference and could miss concurrency problems ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
+- Named among agents that can read files, run commands, use browsers, or call APIs depending on setup; the isolation advice applies to it too ([[posts/running-a-bot-without-access-to-personal-files]]).
 
 > Maintainer note: The Spotify report has no entry under the post's References.
 

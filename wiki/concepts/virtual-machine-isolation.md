@@ -13,6 +13,9 @@ A VM gives the workload a guest kernel that owns its virtual filesystem and devi
 - Isolation is stronger than a conventional container only when the configuration removes those paths from the guest ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - The virtualization layer is itself software with an attack surface ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - The virtual boundary is more useful with a small image, minimal devices and data, and explicit allowance of networking and credentials ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
+- A dedicated VM gives the bot its own kernel and disk and can be discarded after the experiment; shared folders, host services, outbound connections, and signed-in accounts remain the user's decisions ([[posts/running-a-bot-without-access-to-personal-files]]).
+- An empty guest disk can still have a route back: Lima's default user-mode network exposes host loopback services through `host.lima.internal` unless disabled ([[posts/running-a-bot-without-access-to-personal-files]]).
+- What protects the tax return is keeping it off the guest disk, out of shared mounts, and out of reachable accounts, not the VM size ([[posts/running-a-bot-without-access-to-personal-files]]).
 
 ## Tensions and open questions
 
@@ -26,3 +29,5 @@ A VM gives the workload a guest kernel that owns its virtual filesystem and devi
 - [[tools/firecracker]]
 - [[tools/docker-desktop]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[tools/lima]]
+- [[concepts/task-scoped-access]]

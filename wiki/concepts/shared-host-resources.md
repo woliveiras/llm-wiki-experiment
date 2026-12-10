@@ -15,6 +15,9 @@ For each resource a workload needs, the question is whether it is allowed direct
 - A test suite that writes reports, reads a shared SDK cache, and connects to a local database has three separate requirements; broad host access would grant all three to every command using that profile ([[posts/how-codex-sandboxes-local-commands]]).
 - The writable workspace itself is shared across time: a sandboxed process can modify \`node_modules\` that an unsandboxed formatter later loads ([[posts/how-codex-sandboxes-local-commands]]).
 - A development server started outside the sandbox can expose a service the sandbox policy never controlled ([[posts/how-codex-sandboxes-local-commands]]).
+- Binding a host service to `127.0.0.1` keeps other Wi-Fi machines out but not a VM or container guest whose network routes to host loopback ([[posts/running-a-bot-without-access-to-personal-files]]).
+- A separate OS user shares directories and reachable services with the main user; signing into the same accounts brings their permissions back ([[posts/running-a-bot-without-access-to-personal-files]]).
+- Lima's loopback setting leaves outbound access on, including routes to LAN or VPN services; a service on the host's LAN address may still be reachable ([[posts/running-a-bot-without-access-to-personal-files]]).
 
 > Maintainer note: This page names the post's central practical lesson; the post itself does not use the phrase "shared host resources".
 
@@ -31,3 +34,6 @@ For each resource a workload needs, the question is whether it is allowed direct
 - [[concepts/virtual-machine-isolation]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[concepts/authenticated-session]]
+- [[concepts/task-scoped-access]]
+- [[tools/lima]]

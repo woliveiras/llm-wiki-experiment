@@ -14,6 +14,7 @@ A sandbox does not move the process to another machine or replace its operating 
 - Codex runs sandboxed commands by default in a host process sandbox, with Seatbelt on macOS, Bubblewrap on Linux, and MXC on compatible Windows devices ([[posts/how-codex-sandboxes-local-commands]]).
 - A sandbox is attached to a launched process and its inheriting descendants, not to the repository; sibling processes such as the editor stay outside ([[posts/how-codex-sandboxes-local-commands]]).
 - A host can also restrict the Firecracker process itself, combining host sandbox controls with a guest kernel boundary ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
+- For a one-file agent task, a process sandbox policy can restrict file access to the input copy and output directory; check that it covers child commands and network access, since the working directory alone enforces neither ([[posts/running-a-bot-without-access-to-personal-files]]).
 
 ## Tensions and open questions
 
@@ -39,3 +40,4 @@ A sandbox does not move the process to another machine or replace its operating 
 - [[tools/microsoft-execution-container]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[concepts/task-scoped-access]]

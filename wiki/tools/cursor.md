@@ -8,6 +8,7 @@ An editor product combining editor context, a project agent, cloud execution, br
 
 - Worth testing where those surfaces remove handoff and review time, especially for teams ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - Publishes CursorBench with scores and cost ranges for model and effort combinations, which exclude review time and maintenance ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
+- Named among agents that can read files, run commands, use browsers, or call APIs depending on setup; the isolation advice applies to it too ([[posts/running-a-bot-without-access-to-personal-files]]).
 
 ## Version-specific claims
 

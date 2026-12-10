@@ -16,6 +16,7 @@ A coding agent that sandboxes the local commands it runs ([[posts/how-process-sa
 - To debug, inspect the configuration Codex actually loaded ([[posts/how-codex-sandboxes-local-commands]]).
 - Offers CLI, IDE, app, cloud worktrees, sandboxing, skills, MCP, and subagents; useful for a measurable handoff with implementation in one environment and independent verification in another ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - API usage is a separate billing route from Codex plans ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
+- Named among agents that can read files, run commands, use browsers, or call APIs depending on setup; the isolation advice applies to it too ([[posts/running-a-bot-without-access-to-personal-files]]).
 
 ## Version-specific claims
 

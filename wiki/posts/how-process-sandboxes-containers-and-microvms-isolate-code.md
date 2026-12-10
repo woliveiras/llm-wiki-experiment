@@ -55,5 +55,6 @@ Isolation is not determined only by the technology wrapping a process. It depend
 
 - [[posts/coding-agent-execution-boundaries]] — earlier post this one continues; it covered what stays shared when an agent runs from its own Git worktree ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - [[posts/how-codex-sandboxes-local-commands]] — follow-up that runs `cat` and a network probe under different Codex profiles ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
+- [[posts/running-a-bot-without-access-to-personal-files]] — later post that reuses the file read and network connection to choose an isolation option for an agent CSV task ([[posts/running-a-bot-without-access-to-personal-files]]).
 
 > Maintainer note: [[posts/how-codex-sandboxes-local-commands]] is now ingested; [[posts/coding-agent-execution-boundaries]] is still dangling. The description above (running `cat` and a network probe under different profiles) does not match the ingested post, which has no such experiment. Kept as this post states it.

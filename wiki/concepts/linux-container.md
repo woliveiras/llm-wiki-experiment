@@ -13,6 +13,7 @@ In a conventional Linux container, the process makes system calls to the same ke
 - On macOS, Docker Desktop runs Linux containers inside a Linux VM, so they share that VM's kernel, not the macOS kernel ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - Bubblewrap, Codex's Linux backend, uses mount and network namespaces like a conventional container; both rely on the host kernel for system calls ([[posts/how-codex-sandboxes-local-commands]]).
 - A container runtime can swap in gVisor as another execution layer while keeping the same image and OCI-style setup ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
+- For an agent task, mounting just the input copy is enough; a home mount, forwarded SSH agent, or container engine socket grants more. On macOS, check which paths the runtime shares with its Linux VM ([[posts/running-a-bot-without-access-to-personal-files]]).
 
 ## Tensions and open questions
 
@@ -32,3 +33,4 @@ In a conventional Linux container, the process makes system calls to the same ke
 - [[sources/docker-engine-security]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[concepts/task-scoped-access]]

@@ -9,6 +9,7 @@ An open-source agent usable with BYOK (Bring Your Own Key), local runtimes, or t
 - Its practical advantage is control: route work across providers or run locally ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - Cost is more visibly the user's responsibility: local hardware, energy, memory, maintenance, idle capacity ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - Attractive when provider choice or local execution is the constraint, not just as the cheapest option ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
+- In the OpenBot tutorial, OpenCode is the provider chosen on the self-hosted server, connected to a model marked Free; the post warns against using a personal provider account ([[posts/running-a-bot-without-access-to-personal-files]]).
 
 ## Version-specific claims
 
@@ -21,3 +22,4 @@ An open-source agent usable with BYOK (Bring Your Own Key), local runtimes, or t
 - [[concepts/cost-per-accepted-task]]
 - [[sources/opencode-docs]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[tools/openbot]]
