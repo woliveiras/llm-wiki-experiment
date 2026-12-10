@@ -16,8 +16,10 @@ The practice of granting a sandboxed process only the specific resources it need
 
 - The post does not give a test for when a narrower rule is safe. It gives a procedure for finding the resource, not for judging the risk of granting it ([[posts/how-codex-sandboxes-local-commands]]).
 - Network access needs its own decision. A process can be isolated from one directory and still reach a network service, or be blocked from the network while keeping its file access ([[posts/how-codex-sandboxes-local-commands]]).
+- For a CSV reconciliation, the post narrows the input to one copy of the file in a fresh directory, with write access only if needed, instead of the folder that holds the originals ([[posts/running-a-bot-without-access-to-personal-files]]).
+- The post's working rules are the smallest permission set and the shortest necessary run time, with a review of what can cross the boundary before it happens ([[posts/running-a-bot-without-access-to-personal-files]]).
 
-> Maintainer note: "Least privilege" is not a term the post uses. I use it as the label for the post's principle that the sandbox should allow only what the command needs. This is my synthesis.
+> Maintainer note: "Least privilege" is not a term the post uses. I use it as the label for the post's principle that the sandbox should allow only what the command needs. This is my synthesis. The bot-access post applies the same principle to accounts and tokens, which is why [[concepts/ambient-account-access]] covers the parts the sandbox does not.
 
 ## Related
 
@@ -25,4 +27,7 @@ The practice of granting a sandboxed process only the specific resources it need
 - [[concepts/resource-exposure]]
 - [[concepts/execution-boundary-scope]]
 - [[concepts/process-sandbox]]
+- [[concepts/ambient-account-access]]
+- [[concepts/indirect-prompt-injection]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[posts/running-a-bot-without-access-to-personal-files]]

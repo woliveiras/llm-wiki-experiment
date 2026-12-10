@@ -46,6 +46,7 @@ Isolation depends on which component receives a system call, which kernel interp
 
 - [[posts/human-approval-agent-workflows-evidence]]. Both posts are about controls on what an agent can do. This post covers technical containment, and the other covers human review of actions.
 - [[posts/how-codex-sandboxes-local-commands]]. The companion post on Codex that this post's closing link points to. (Maintainer note: my synthesis. The link is the only connection the post makes to Codex.)
+- [[posts/running-a-bot-without-access-to-personal-files]]. A later post that applies the same resource-by-resource check to one bot, one file, and a Lima VM, and adds accounts, tokens, and model providers. (Maintainer note: my synthesis. The bot-access post links to this one.)
 - The post also links to a blog post that is not in the wiki: `/posts/coding-agent-execution-boundaries/`.
 
 > Maintainer note: The post says it will use Codex "as one concrete example of this model," but the body gives no Codex mechanism. The companion post it links to is now ingested as [[posts/how-codex-sandboxes-local-commands]], so the Codex claims in the wiki no longer rest on the link alone.
