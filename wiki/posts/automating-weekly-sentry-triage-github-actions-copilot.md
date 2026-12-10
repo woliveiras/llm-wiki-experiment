@@ -66,5 +66,6 @@ Manual Sentry triage mixes selection, diagnosis, implementation, and governance;
 - [[posts/hype-check-on-loop-engineering]] — its closed loops, stop conditions, metrics, and scoped credentials closely match this pilot's design, which reads as a worked example. (maintainer link; neither post links the other)
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — argues that a prompt cannot prove a workflow occurred, the same principle as this post's "instructions do not enforce permissions." (maintainer link; neither post links the other)
 - [[posts/human-approval-agent-workflows-evidence]] — questions what human approvals verify, using evidence on per-action approval, escalation, and reviewer habituation. (maintainer link; neither post links the other)
+- [[posts/software-factory-with-github-actions]] — a later GitHub Actions factory where the `agent-ready` label starts the agent directly and a GitHub App opens PRs, versus this post's manual Copilot handoff. (maintainer link; neither post links the other)
 
 > Maintainer note: this post links no earlier post. It never uses the words "loop" or "harness," so the connections above are my synthesis.

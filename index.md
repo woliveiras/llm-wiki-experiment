@@ -16,6 +16,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/hype-check-on-loop-engineering]] — A hype check (2026-06-14) that treats loop engineering as a real but evolutionary shift toward designing control systems around coding agents.
 - [[posts/intention-is-all-you-need]] — An opinion essay (2026-10-24) arguing that good work with generative AI is possible when people intend it, and that intention shows in the checks and choices made after the model produces output.
 - [[posts/running-a-bot-without-access-to-personal-files]] — A tutorial (2026-11-28) isolating OpenBot in a Lima VM with one fake CSV, verifying host routes, and treating browser sessions, credentials, and the model provider as boundaries.
+- [[posts/software-factory-with-github-actions]] — A tutorial (2026-11-30) building a small agentic software factory from GitHub Issues, Actions, a GitHub App, and Codex, running one Go API change from labeled issue to maintainer merge.
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — A buying guide (2026-11-25), titled "Which AI Coding Tool Should You Pay For?", comparing six AI coding tools by cost per accepted task and proposing a pilot.
 - [[posts/turning-unknown-duplication-into-solid-architecture]] — A case study (2026-08-31) on reviewing 636 jscpd clones in a monorepo, giving shared rules canonical owners, and justifying the 168 that remain.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — A guided tour (2026-07-23) of the layers behind `uv run fastapi dev`: uv, the FastAPI CLI, Uvicorn, ASGI, and auto-reload.
@@ -96,6 +97,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/replacement-levels]] — Three distinct ways to replace an AI coding subscription: client and control plane, private inference, or agent, model, and serving.
 - [[concepts/repository-navigation]] — Repository navigation is how an agent discovers the change surface through names, search, retrieval, and structural tools.
 - [[concepts/smallest-coherent-change]] — The smallest coherent change puts required behavior behind the right existing boundary without adjacent cleanup or speculative abstraction.
+- [[concepts/software-factory]] — A software factory is a repeatable, controlled path from a work request to a verified change, with agents doing judgment steps inside workflow-enforced boundaries.
 - [[concepts/spec-driven-development]] — Spec Driven Development is the spec-first workflow from the author's book Hands-on Coding Assistants.
 - [[concepts/structural-erosion]] — Structural erosion is complexity accumulating in already-complex code across successive agent patches.
 - [[concepts/subagent]] — A subagent is a specialized agent used for a narrow role inside a larger task.
@@ -164,6 +166,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/uvicorn]] — Uvicorn is the ASGI server that opens the port, speaks HTTP, and runs the FastAPI app.
 - [[tools/vllm]] — vLLM is an inference server for shared serving with batching, KV and prefix caching, and quantization.
 - [[tools/watchfiles]] — watchfiles provides OS-level filesystem change notifications that Uvicorn can use for reload.
+- [[tools/weft]] — Weft is the author's planned open-source, vendor-neutral agentic software factory, not yet available as of 2026-11-30.
 - [[tools/workers-ai]] — Workers AI is Cloudflare's company-operated inference platform handling its repetitive internal workloads.
 - [[tools/zod]] — Zod is the schema library whose duplicated validation contracts moved to a canonical package in the clone-review post.
 - [[tools/zup-codegen]] — Zup CodeGen is Zup Innovation's internal coding agent with a CLI, FastAPI backend, and durable agent loop.
@@ -283,6 +286,8 @@ Catalog of every wiki page. Read this first.
 - [[sources/github-copilot-coding-agent-mcp]] — GitHub documentation on extending the Copilot coding agent with MCP.
 - [[sources/github-copilot-models-and-pricing]] — GitHub's documentation on Copilot models and pricing.
 - [[sources/github-copilot-plans]] — GitHub's documentation on Copilot plans.
+- [[sources/github-software-factory-recorded-runs]] — Five recorded PRs and issues (November 29, 2026) from the GitHub Software Factory repository: feature, docs, incident, and two repairs.
+- [[sources/github-software-factory-repository]] — William Oliveira's GitHub Software Factory template repository with workflows and role prompts.
 - [[sources/github-ssh-agent-forwarding]] — GitHub documentation on using SSH-agent forwarding.
 - [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on GitLab Duo Self-Hosted models.
 - [[sources/gitlab-vllm-gpt-oss-120b-reference]] — GitLab's vLLM reference page for serving gpt-oss-120b.
@@ -299,6 +304,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/jetbrains-why-how-mellum]] — JetBrains' February 2025 post on why and how it built Mellum.
 - [[sources/jscpd-docs]] — The jscpd README in the kucherenko/jscpd repository.
 - [[sources/k2-3d-printing-skill-repository]] — The author's GitHub repository for the K2 3D Printing Agent Skill.
+- [[sources/kapur-agentic-software-factory]] — Manish Kapur's SonarSource article (November 2, 2026) "What Is an Agentic Software Factory?".
 - [[sources/kilo-what-is-loop-engineering]] — Kilo's June 2026 article on loop engineering and AI feedback loops.
 - [[sources/konstantinou-coding-before-testing]] — Konstantinou et al.'s 2026 arXiv preprint on the risk of coding before testing.
 - [[sources/kruchten-technical-debt]] — Kruchten et al.'s 2012 IEEE Software article on technical debt.
@@ -310,6 +316,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/linux-cgroup-v2-docs]] — The Linux kernel documentation on control groups v2.
 - [[sources/linux-namespaces-manual]] — The Linux `namespaces(7)` manual page.
 - [[sources/linux-seccomp-filter-docs]] — Linux kernel documentation on seccomp BPF system call filtering.
+- [[sources/lloyd-cloud-software-factory-code-review]] — Zach Lloyd's Warp Engineering post (July 15, 2026) on a cloud software factory with self-improving code review.
 - [[sources/lossin-eflux-unsupervised]] — R. H. Lossin's criticism of Refik Anadol's Unsupervised in e-flux.
 - [[sources/lyalin-gemini-cli-to-antigravity-cli]] — Google Developers Blog announcement (May 19, 2026) on transitioning Gemini CLI to Antigravity CLI.
 - [[sources/makerworld]] — MakerWorld, a 3D model repository cited as a model source.
@@ -338,6 +345,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/openai-codex-cloud-environments]] — OpenAI Codex documentation on cloud environments.
 - [[sources/openai-codex-follow-a-goal]] — OpenAI Codex documentation page on following a goal.
 - [[sources/openai-codex-git-worktrees]] — OpenAI Codex documentation on Git worktrees.
+- [[sources/openai-codex-github-action]] — OpenAI product documentation for the Codex GitHub Action.
 - [[sources/openai-codex-hooks]] — OpenAI Codex documentation page on hooks.
 - [[sources/openai-codex-permissions]] — OpenAI ChatGPT Learn documentation on Codex permissions (accessed November 23, 2026).
 - [[sources/openai-codex-pricing]] — OpenAI's Codex pricing documentation.
@@ -351,7 +359,9 @@ Catalog of every wiki page. Read this first.
 - [[sources/opencode-intro]] — OpenCode's introductory documentation.
 - [[sources/opencode-providers]] — OpenCode's documentation on providers.
 - [[sources/orlanski-slopcodebench]] — Orlanski et al.'s 2026 arXiv preprint (v2) introducing SlopCodeBench.
+- [[sources/osmani-factory-model]] — Addy Osmani's February 25, 2026 post "The Factory Model: How Coding Agents Changed Software Engineering".
 - [[sources/osmani-loop-engineering]] — Addy Osmani's June 2026 post on loop engineering, cited by the blog's loop engineering hype check.
+- [[sources/osmani-software-factories-light-and-dark]] — Addy Osmani's July 20, 2026 post "Software Factories, Light and Dark".
 - [[sources/owasp-llm01-prompt-injection]] — OWASP risk page LLM01:2025 Prompt Injection (Top 10 for LLM Applications, 2025 edition).
 - [[sources/owasp-llm06-excessive-agency]] — OWASP risk page LLM06:2025 Excessive Agency (Top 10 for LLM Applications, 2025 edition).
 - [[sources/owasp-top-10-agentic-2026]] — OWASP's Top 10 for Agentic Applications for 2026, listed as December 2025.
@@ -410,6 +420,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/vscode-devcontainer-git-credentials]] — Visual Studio Code documentation on sharing Git credentials with a container.
 - [[sources/vscode-devcontainer-nonroot-user]] — Visual Studio Code documentation on non-root users in Dev Containers.
 - [[sources/vscode-devcontainers]] — Visual Studio Code documentation on developing inside a container.
+- [[sources/warp-coding-agents-to-software-factory]] — Warp article (August 25, 2026) on moving from coding agents to a software factory.
 - [[sources/watchfiles-docs]] — The watchfiles documentation site.
 - [[sources/williams-linkedin-code-puppy]] — Johnathan Williams' March 2026 LinkedIn post on a Walmart Code Puppy session.
 - [[sources/willison-designing-agentic-loops]] — Simon Willison's September 2025 post on designing agentic loops.

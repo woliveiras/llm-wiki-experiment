@@ -11,12 +11,15 @@ The control plane is "intentionally plain": a versioned workflow queries structu
 - People still authorize the work and merge the result; passing CI "does not replace product judgment." ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - The selection contract stays separate from newer agent APIs, so the control plane can run in report-only mode while agent features are unavailable or in preview. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - The post's conclusion calls the cron expression and the Copilot prompt implementation details around the selection, authorization, and execution boundary. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- The software factory tutorial calls GitHub the control plane: Issues, labels, Actions, branches, pull requests, and a GitHub App; Codex proposes changes inside it, and "the workflow decides" what the agent may see, read, write, and publish. See [[concepts/software-factory]]. ([[posts/software-factory-with-github-actions]])
 
 ## Tensions and open questions
 
 > Maintainer note: "control plane" here means the deterministic selection workflow inside one repository. [[concepts/control-plane-ownership]] uses the same term for a company-wide layer (client, identity, policy, routing, telemetry). The two usages are different scopes; do not merge them.
 
 > Maintainer note: this resembles the distinction in [[concepts/agentic-workflow]] and [[concepts/closed-and-open-loops]]: the control plane is a fixed path with objective checks, and the agent works inside a bounded task. The post does not use that vocabulary.
+
+> Maintainer note: in the factory post the label starts the agent directly, with no deterministic selection step; the control plane is event routing, file-path validation, and credential separation rather than candidate selection as in the Sentry post.
 
 ## Related
 
@@ -28,3 +31,5 @@ The control plane is "intentionally plain": a versioned workflow queries structu
 - [[tools/github-actions]]
 - [[tools/sentry]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[concepts/software-factory]]
+- [[posts/software-factory-with-github-actions]]

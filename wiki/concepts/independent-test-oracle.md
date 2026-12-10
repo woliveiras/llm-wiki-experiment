@@ -21,6 +21,7 @@ The post's oracle requirement: "the test suite must contain information that did
 
 - Outside coding, the intention essay generalizes the point: the acceptance criterion must exist outside the model's confidence, such as reproduction and triage for Firefox bugs, an automated evaluator for FunSearch, a control group for a clinical trial, and human selection in creative work. ([[posts/intention-is-all-you-need]])
 - The buying guide's pilot defines acceptance outside the implementation environment, with hidden tests in a separate checkout or runner. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- In the software factory, Repair PR can edit Go implementation files but not the existing tests or workflows, so a repair cannot rewrite the evidence that triggered it. ([[posts/software-factory-with-github-actions]])
 
 ## Tensions and open questions
 
@@ -49,3 +50,5 @@ The post's oracle requirement: "the test suite must contain information that did
 - [[posts/intention-is-all-you-need]]
 - [[concepts/cost-per-accepted-task]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[concepts/software-factory]]
+- [[posts/software-factory-with-github-actions]]

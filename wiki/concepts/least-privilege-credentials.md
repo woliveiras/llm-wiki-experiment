@@ -24,6 +24,7 @@ Scoping tokens and accounts to the minimum repositories, actions, and budgets a 
 - Authenticated browser sessions carry permissions beyond a password: a profile signed into email can read messages, change settings, or send requests as the user, and a password manager does not remove that session. Use a dedicated test account instead. ([[posts/running-a-bot-without-access-to-personal-files]])
 - A token scoped to read one repository supports a review; a write token gives a mistaken command remote side effects. Account permissions still apply inside a VM. ([[posts/running-a-bot-without-access-to-personal-files]])
 - For a personal-laptop agent: dedicated test accounts for the agent platform and model provider, no personal connectors, and revoke grants and API keys at cleanup because deleting the VM cannot. ([[posts/running-a-bot-without-access-to-personal-files]])
+- The software factory gives write authority to a GitHub App (an identity distinct from the maintainer's account) and only the publish job obtains its token; the Codex step runs with a read-only sandbox and tests run in a network-disabled container. ([[posts/software-factory-with-github-actions]])
 
 ## Tensions and open questions
 
@@ -53,3 +54,5 @@ Scoping tokens and accounts to the minimum repositories, actions, and budgets a 
 - [[tools/openbot]]
 - [[sources/owasp-llm06-excessive-agency]]
 - [[posts/running-a-bot-without-access-to-personal-files]]
+- [[concepts/software-factory]]
+- [[posts/software-factory-with-github-actions]]

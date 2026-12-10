@@ -66,3 +66,4 @@ Reliability depends on the system around the model, not the model alone. A relia
 - [[posts/human-approval-agent-workflows-evidence]] — looks for evidence behind risk-based human review and finds no direct comparison on software tasks. (maintainer link; neither post links the other)
 - [[posts/intention-is-all-you-need]] — generalizes the independent-oracle idea as an acceptance criterion outside the model's confidence. (maintainer link; neither post links the other)
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — treats the harness as a purchasing variable and proposes a tool pilot with hidden tests outside the implementation environment. (maintainer link; neither post links the other)
+- [[posts/software-factory-with-github-actions]] — links this post as the deeper treatment of the execution and verification layer; this post does not link back. ([[posts/software-factory-with-github-actions]])

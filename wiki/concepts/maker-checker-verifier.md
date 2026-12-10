@@ -17,6 +17,7 @@ The maker changes the system. The checker reviews the output against the spec an
 - Deterministic gates each produce an explicit, reproducible result, and human review follows risk. See [[concepts/proportional-verification]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - A focused navigability review pass (vocabulary, hidden dependencies, extraction value, scattering, wiring comments) runs separately from correctness review and must report exact files and symbols or say no issue exists. ([[posts/writing-code-coding-agents-can-navigate]])
 - In the hypothetical double-charge example, an agent fix that passes CI and gets another agent's approval still does not show the fix is safe; the evidence (does the test reproduce concurrent requests?) is the question. ([[posts/human-approval-agent-workflows-evidence]])
+- The software factory splits roles across separate jobs: Issue to Code proposes, a separate `verify` job and CI test the proposal, and Code Review and QA comment independently on the same commit; each role has its own prompt. ([[posts/software-factory-with-github-actions]])
 
 ## Tensions and open questions
 
@@ -25,6 +26,8 @@ The maker changes the system. The checker reviews the output against the spec an
 > Maintainer note: [[posts/your-code-looks-professional-can-you-explain-it]] makes a related point about tests sharing the implementation's blind spots, but it addresses a human reviewer's understanding, not loop roles.
 
 > Maintainer note: [[posts/how-to-build-a-reliable-coding-agent-harness]] supplies the strongest evidence in the wiki for separating roles (tests written after seeing faulty code catch fewer faults), but it does not use the maker/checker/verifier vocabulary. Its "independent evaluator" roughly matches the checker role, and its deterministic gates match the verifier.
+
+> Maintainer note: the factory post does not use maker/checker/verifier vocabulary. Its Issue to Code, Code Review/QA, and CI roles map onto them by my reading; Code Review and QA both run Codex, so the [[posts/how-to-build-a-reliable-coding-agent-harness]] caveat that "independence is relative" applies.
 
 ## Related
 
@@ -38,3 +41,5 @@ The maker changes the system. The checker reviews the output against the spec an
 - [[concepts/smallest-coherent-change]]
 - [[posts/writing-code-coding-agents-can-navigate]]
 - [[posts/human-approval-agent-workflows-evidence]]
+- [[concepts/software-factory]]
+- [[posts/software-factory-with-github-actions]]

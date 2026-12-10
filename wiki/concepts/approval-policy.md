@@ -22,6 +22,7 @@ An approval policy decides which agent operations need human consent; it is a de
 - In Yan's study, user-authored permission rules cut approval requests but not reliably total intervention time, and blocked fewer out-of-scope actions than per-action approval; 81.4% of rules chose "ask." ([[posts/human-approval-agent-workflows-evidence]])
 - In Codex, an approval policy decides whether an action may run or retry without separate approval, and "does not weaken or strengthen the OS sandbox"; the [[concepts/permission-profile]] decides which operations are possible. An approved command can still fail on a profile denial. ([[posts/how-codex-sandboxes-local-commands]])
 - If an agent must send mail, the approval should show the recipient and attachment, not a request to approve finishing the task; sending results later is a separate permission decision. ([[posts/running-a-bot-without-access-to-personal-files]])
+- In the software factory, labels are authorization: `agent-ready` delegates an issue and `agent-repair` opts a PR into one repair, and the workflow checks that the labeler has write access. The maintainer still marks the draft ready and merges. ([[posts/software-factory-with-github-actions]])
 
 ## Tensions and open questions
 
@@ -54,3 +55,4 @@ An approval policy decides which agent operations need human consent; it is a de
 - [[concepts/permission-profile]]
 - [[posts/how-codex-sandboxes-local-commands]]
 - [[posts/running-a-bot-without-access-to-personal-files]]
+- [[posts/software-factory-with-github-actions]]

@@ -9,6 +9,7 @@ Execution is who performs the task. Authority is who can decide, approve, interr
 - An agent can implement a fix while the team defines release conditions. ([[posts/human-approval-agent-workflows-evidence]])
 - A person can approve a change yet lack authority to reduce its scope or delay delivery; two workflows can both "include human approval" while giving the person different information and power. ([[posts/human-approval-agent-workflows-evidence]])
 - Assigning responsibility without considering what the person knows, how much time they have, or which decisions they can change leaves out part of the problem. ([[posts/human-approval-agent-workflows-evidence]])
+- The software factory post separates the agent that proposes, the workflow that decides what it may touch, and the maintainer who "remains accountable for the merge." ([[posts/software-factory-with-github-actions]])
 
 ## Tensions and open questions
 
@@ -22,3 +23,5 @@ Execution is who performs the task. Authority is who can decide, approve, interr
 - [[concepts/approval-policy]]
 - [[concepts/least-privilege-credentials]]
 - [[posts/human-approval-agent-workflows-evidence]]
+- [[concepts/software-factory]]
+- [[posts/software-factory-with-github-actions]]

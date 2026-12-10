@@ -18,6 +18,7 @@ The post proposes six metrics: completion rate, halt quality, cost per completed
 - Fewer approval requests do not necessarily mean less work; effort may move to after release, when a failure is harder to contain. ([[posts/human-approval-agent-workflows-evidence]])
 - The buying guide formalizes a related metric, cost per accepted task, with subscription, extra usage, infrastructure, and human time over accepted tasks; failed attempts stay in the cost. See [[concepts/cost-per-accepted-task]]. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - More pull requests are not more value: Cui et al.'s 26% more PRs per week does not show acceptance, review time, or maintenance cost. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- The software factory post says to measure whether the proposed change needs less human rework, not simply whether the model produces code quickly. ([[posts/software-factory-with-github-actions]])
 
 ## Tensions and open questions
 
@@ -38,3 +39,4 @@ The post proposes six metrics: completion rate, halt quality, cost per completed
 - [[posts/human-approval-agent-workflows-evidence]]
 - [[concepts/cost-per-accepted-task]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[posts/software-factory-with-github-actions]]

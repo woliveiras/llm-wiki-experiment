@@ -16,6 +16,7 @@ The post's principle: "a prompt can describe a workflow; it cannot prove that th
 - The execution-boundaries post's `AGENTS.md` isolation policy "can require the decision and make the agent stop," while the harness or runtime still has to provision and enforce the selected boundaries. ([[posts/coding-agent-execution-boundaries]])
 - "Instructions do not enforce permissions": Copilot repository instructions describe the remediation rules, but read-only credentials, protected branches, limited tools, and human review do the enforcing. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - Selection policy is code with tests that the workflow runs before selecting, so eligibility and budgets are reviewable like any other change. See [[concepts/deterministic-selection]]. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- The software factory enforces its boundaries in workflow jobs rather than prompts: path validation before publish, a network-disabled test container, a separate App-token job, author-login checks, and a repair scope that excludes tests and workflows. ([[posts/software-factory-with-github-actions]])
 
 ## Tensions and open questions
 
@@ -39,3 +40,5 @@ The post's principle: "a prompt can describe a workflow; it cannot prove that th
 - [[posts/coding-agent-execution-boundaries]]
 - [[concepts/deterministic-selection]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[concepts/software-factory]]
+- [[posts/software-factory-with-github-actions]]

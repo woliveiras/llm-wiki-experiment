@@ -20,3 +20,5 @@ Addy Osmani's June 2026 post on loop engineering, cited by the blog's loop engin
 Related wiki pages:
 
 - [[concepts/loop-engineering]]
+- [[sources/osmani-factory-model]] (same author)
+- [[sources/osmani-software-factories-light-and-dark]] (same author)

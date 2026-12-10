@@ -21,6 +21,7 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - The buying guide lists Codex Plus at US$ 20, Pro at US$ 100, US$ 200, or US$ 500 by usage route, and Business from US$ 25 per seat (Standard) or US$ 125 (Premium), with annual equivalents; API usage is a separate billing route. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - Codex offers CLI, IDE, app, cloud worktrees, sandboxing, skills, MCP, and subagents, useful for a measurable handoff: implement in one environment, verify independently in another, and leave a clear artifact for review. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - Named as an agent that can read files, run commands, use browsers, or call APIs depending on setup, so the same question applies: what can it reach when it makes a mistake? ([[posts/running-a-bot-without-access-to-personal-files]])
+- In the software factory tutorial, the Codex GitHub Action runs `codex exec` on a checkout with `sandbox: read-only`, a role prompt file, and an output schema, returning structured file contents as an artifact; a separate job applies and tests them. Codex runs every factory role prompt. ([[posts/software-factory-with-github-actions]])
 
 ## Version-specific claims
 
@@ -30,6 +31,7 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - The post names a Codex "project" feature with memory but gives no version or documentation link. ([[posts/ai-agent-3d-printing-creality-k2]])
 - Sandbox, profile, and backend behavior per sources dated November 18-23, 2026, including Codex CLI release 0.171.0 (November 20, 2026). The Windows move to MXC is described as a transition on compatible devices. Legacy `sandbox_mode` settings are on a compatibility path. ([[posts/how-codex-sandboxes-local-commands]])
 - Prices, plans, and features as of the post's commercial cutoff, November 25, 2026; the post says to check them at checkout. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- The factory tutorial cites the Codex GitHub Action docs on learn.chatgpt.com without a date; its inputs are as of 2026-11-30. The author notes another provider can replace the OpenAI API key. ([[posts/software-factory-with-github-actions]])
 
 ## Related
 
@@ -69,3 +71,6 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - [[sources/openai-chatgpt-plus-help]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
 - [[posts/running-a-bot-without-access-to-personal-files]]
+- [[sources/openai-codex-github-action]]
+- [[concepts/software-factory]]
+- [[posts/software-factory-with-github-actions]]

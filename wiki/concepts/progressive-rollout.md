@@ -13,6 +13,7 @@ Progressive rollout starts an agent automation in report-only mode and grants ea
 - Keep the workflow repository-local during the pilot; extract a reusable workflow only after two repositories share a stable contract. Do not build a central agent platform before repository-local automation proves useful. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - If symbolication is broken, ownership is ambiguous, or no non-personal read-only credential exists, fix those foundations before adding an agent. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - When a fix is correct but a failure would affect many people, the human decision may be about a gradual rollout rather than the code; release conditions, rollout scope, rollback, and failure detection are a pre-release intervention point. See [[concepts/intervention-points]]. ([[posts/human-approval-agent-workflows-evidence]])
+- The software factory post advises starting with one bounded workflow on the existing CI and test suite, then expanding one adjacent stage at a time, adding cost and responsibility only after it shows what it automates and detects. ([[posts/software-factory-with-github-actions]])
 
 ## Tensions and open questions
 
@@ -29,3 +30,5 @@ Progressive rollout starts an agent automation in report-only mode and grants ea
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
 - [[concepts/intervention-points]]
 - [[posts/human-approval-agent-workflows-evidence]]
+- [[concepts/software-factory]]
+- [[posts/software-factory-with-github-actions]]
