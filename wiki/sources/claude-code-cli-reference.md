@@ -1,0 +1,20 @@
+Anthropic's Claude Code CLI reference.
+
+## Reference
+
+- Author or organization: Anthropic
+- Title: Claude Code CLI reference
+- Venue, type, or date as listed: Product documentation; not dated (checked by the author August 16, 2026)
+- URL as listed: <https://code.claude.com/docs/en/cli-usage>
+
+## Cited by
+
+- [[posts/why-git-worktrees-matter-coding-agents]] — linked in the body next to the claim it supports and listed under References. ([[posts/why-git-worktrees-matter-coding-agents]])
+
+## Used to support
+
+- Claude Code exposes a `--worktree` flag. ([[posts/why-git-worktrees-matter-coding-agents]])
+
+Related wiki pages:
+
+- [[tools/claude-code]]

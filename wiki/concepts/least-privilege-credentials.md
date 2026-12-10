@@ -12,6 +12,8 @@ Scoping tokens and accounts to the minimum repositories, actions, and budgets a 
 - "Permission mismatch" is one of the post's [[concepts/loop-failure-modes]]. ([[posts/hype-check-on-loop-engineering]])
 - In an internal platform, each tool call needs an attributable identity and least-privilege scope; MCP standardizes tools but does not authorize them. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - Cloudflare keeps provider API keys off developer machines: a proxy injects a server-side credential after validating a short-lived employee token. See [[concepts/internal-ai-gateway]]. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- Worktrees do not isolate credentials; scoped credentials and network policy are a separate layer, and "production access is an authority problem, not a Git-layout problem." ([[posts/why-git-worktrees-matter-coding-agents]])
+- Copying ignored `.env` files into worktrees (for example via `.worktreeinclude`) "is not a security control"; prefer generated non-production config, short-lived credentials, and explicit setup scripts. ([[posts/why-git-worktrees-matter-coding-agents]])
 
 ## Tensions and open questions
 
@@ -25,3 +27,5 @@ Scoping tokens and accounts to the minimum repositories, actions, and budgets a 
 - [[sources/owasp-top-10-agentic-2026]]
 - [[concepts/internal-ai-gateway]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[concepts/isolation-boundaries]]
+- [[posts/why-git-worktrees-matter-coding-agents]]

@@ -29,7 +29,7 @@ Replacing an AI coding subscription does not require replacing every proprietary
 
 > Maintainer note: small internal inconsistencies in the post. Infralovers exposed Qwen3-Coder 30B and Llama 3.1 8B, but the slowdown is described for "the same 14-billion-parameter model." Mellum targets "fewer than four billion parameters" and is then called a "four-billion-parameter base model." CodeCompose covers "more than nine languages" in one paragraph and "nine languages" in another.
 
-> Maintainer note: Pi is named again as a model-neutral client (Level 1) and still has no tool page. Cursor is named as a subscription but not discussed.
+> Maintainer note: Pi is named again as a model-neutral client (Level 1) and still has no tool page. Cursor is named as a subscription but not discussed. It now has a page, [[tools/cursor]], from a later post.
 
 ## Concepts and tools
 
@@ -99,3 +99,4 @@ Replacing an AI coding subscription does not require replacing every proprietary
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — linked as the article on making the harness verifiable; this post's architecture diagram focuses on who operates each layer. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - [[posts/hype-check-on-loop-engineering]] — shares the sandbox and scoped-credential boundaries. (maintainer link; neither post links the other)
 - Not ingested: run-copilot-style-assistant-locally-llm-vs-code, linked as the individual-workstation guide using Continue and a local model. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- [[posts/why-git-worktrees-matter-coding-agents]] — also recommends containers or VMs beyond worktrees and names Cursor's local and cloud agents. (maintainer link; neither post links the other)

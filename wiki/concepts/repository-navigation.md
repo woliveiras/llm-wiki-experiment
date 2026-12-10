@@ -20,6 +20,7 @@ Agents see a repository through files, names, imports, search results, tool outp
 - Names are the retrieval interface; use stable domain and behavior vocabulary across implementation, tests, configuration, and docs so one search reveals a coherent path. The post calls the link from names to lower navigation cost its own engineering inference. ([[posts/writing-code-coding-agents-can-navigate]])
 - Navigability is "a cost-and-navigation lever, not a correctness guarantee." ([[posts/writing-code-coding-agents-can-navigate]])
 - Code-side responses: [[concepts/discoverable-boundary]], [[concepts/hidden-dependency]], and [[concepts/smallest-coherent-change]]. ([[posts/writing-code-coding-agents-can-navigate]])
+- The worktree post cites SWE-agent's term agent-computer interface for the environment and tools through which a model navigates, edits, and executes software. ([[posts/why-git-worktrees-matter-coding-agents]])
 
 ## Tensions and open questions
 
@@ -44,3 +45,5 @@ Agents see a repository through files, names, imports, search results, tool outp
 - [[concepts/hidden-dependency]]
 - [[concepts/smallest-coherent-change]]
 - [[posts/writing-code-coding-agents-can-navigate]]
+- [[sources/yang-swe-agent]]
+- [[posts/why-git-worktrees-matter-coding-agents]]

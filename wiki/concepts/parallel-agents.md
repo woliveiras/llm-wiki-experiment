@@ -1,0 +1,31 @@
+Parallel agents are several coding agents working on the same repository at the same time, each needing its own mutable state.
+
+## Definition
+
+A topology shift from "one developer, one mutable checkout, several tasks over time" to "one developer plus several agents, several tasks at the same time." ([[posts/why-git-worktrees-matter-coding-agents]])
+
+## What the blog says
+
+- Coding agents differ from code completion because they act on the filesystem: they search, edit across modules, install dependencies, run tests, retry, and commit. ([[posts/why-git-worktrees-matter-coding-agents]])
+- Branch switching serializes one directory across tasks; parallel workers need all states at once. In one checkout, one agent can format a file another is reading, or replace a dependency while a third runs tests. ([[posts/why-git-worktrees-matter-coding-agents]])
+- "Parallelism only helps when the work can be decomposed." Constrain the task, inspect the output, and keep human judgment in the loop. ([[posts/why-git-worktrees-matter-coding-agents]])
+- Integration is the limit: a human or coordinator decides order, resolves conflicts, runs combined checks, and reviews final behavior. ([[posts/why-git-worktrees-matter-coding-agents]])
+- Reduce parallelism when tasks overlap heavily; three agents changing the same interfaces only postpone the collision to integration. ([[posts/why-git-worktrees-matter-coding-agents]])
+- More isolated streams produce more output to understand and combine, which moves pressure onto review. ([[posts/why-git-worktrees-matter-coding-agents]])
+- A 2026 preprint (CAID) combining dependency-aware delegation, isolated workspaces, branches, merges, and executable tests reports gains over single-agent baselines on two long-horizon benchmarks; the post says this supports one orchestration design, not that every task needs multiple agents or that worktrees caused the gains. ([[posts/why-git-worktrees-matter-coding-agents]])
+- Parallel agent work without isolated workspaces leads to merge conflicts, hidden state, and hard-to-debug behavior. ([[posts/hype-check-on-loop-engineering]])
+
+## Tensions and open questions
+
+> Maintainer note: the review pressure from parallel output connects to [[concepts/comprehension-debt]] and [[concepts/automation-bias]], but the worktree post defers that discussion to the not-yet-ingested code-review-in-the-ai-era-we-need-to-change post.
+
+> Maintainer note: [[concepts/subagent]] covers specialized agents inside one task; this page covers concurrent agents on separate tasks. The posts do not compare the two.
+
+## Related
+
+- [[concepts/worktree-isolation]]
+- [[concepts/isolation-boundaries]]
+- [[concepts/subagent]]
+- [[concepts/agent-harness]]
+- [[sources/geng-asynchronous-swe-agents]]
+- [[posts/why-git-worktrees-matter-coding-agents]]

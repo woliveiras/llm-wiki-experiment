@@ -1,4 +1,4 @@
-Codex is OpenAI's coding agent, cited for goal mode, skills, hooks, and sandboxing.
+Codex is OpenAI's coding agent, cited for goal mode, skills, hooks, sandboxing, managed worktrees, and cloud containers.
 
 ## What it is
 
@@ -9,10 +9,14 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - Goal mode, skills, and hooks appear among the practices loop engineering matured through. The post names these features generically and does not attribute them to one product in the body. ([[posts/hype-check-on-loop-engineering]])
 - Named alongside Claude, Pi, and OpenCode as systems that add internal architecture and failure modes, while the harness determines what they can see and do. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Named among subscriptions companies are said to replace; CodeCompose is contrasted with Claude Code and Codex because it cannot run tests or open patches autonomously. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- In the ChatGPT desktop app, parallel Codex chats can run in managed worktrees, start in detached `HEAD` by default under `$CODEX_HOME/worktrees`, and can later create a branch or hand work back to the local checkout. ([[posts/why-git-worktrees-matter-coding-agents]])
+- Codex cloud instead creates a container, checks out the selected revision, runs setup, and executes the agent there, so one product uses different boundaries across interfaces. ([[posts/why-git-worktrees-matter-coding-agents]])
+- Codex documentation warns that per-checkout dependencies and caches can consume substantial disk space. ([[posts/why-git-worktrees-matter-coding-agents]])
 
 ## Version-specific claims
 
 - The post gives no Codex version or documentation dates. The feature set it cites (goal mode, skills, hooks, sandbox) reflects the docs as of the post's June 2026 date. ([[posts/hype-check-on-loop-engineering]])
+- Worktree and cloud behavior as documented when the post's author checked on August 16, 2026. ([[posts/why-git-worktrees-matter-coding-agents]])
 
 ## Related
 
@@ -26,3 +30,7 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - [[sources/openai-codex-sandbox]]
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[concepts/worktree-isolation]]
+- [[sources/openai-codex-git-worktrees]]
+- [[sources/openai-codex-cloud-environments]]
+- [[posts/why-git-worktrees-matter-coding-agents]]

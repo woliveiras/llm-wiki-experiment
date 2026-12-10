@@ -1,4 +1,4 @@
-Claude Code is Anthropic's coding agent, cited for goal mode, hooks, and sandboxing, and used as the agent environment in two studies the harness post cites.
+Claude Code is Anthropic's coding agent, cited for goal mode, hooks, sandboxing, and worktree-isolated parallel sessions, and used as the agent environment in two studies the harness post cites.
 
 ## What it is
 
@@ -15,12 +15,14 @@ The post does not describe Claude Code directly. It cites Anthropic documentatio
 - Named among subscriptions companies are said to replace; the platform post finds no public evidence of companies canceling every Claude Code subscription. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - Reuters reported (one unnamed source) that Alibaba prohibited Claude Code for work in favor of [[tools/qoder]], citing scrutiny of mechanisms that inspected China-linked environment signals. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - Infralovers configured Claude Sonnet 4.5 (Anthropic API) as fallback behind a shared local server. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- The CLI provides `--worktree`; desktop documentation describes parallel local sessions with automatic worktree isolation, and the parallel-agent docs treat worktrees as separate local checkouts. ([[posts/why-git-worktrees-matter-coding-agents]])
 
 ## Version-specific claims
 
 - No version given. The cited goal and hooks docs are undated in the post. The sandboxing post is listed as October 2025. ([[posts/hype-check-on-loop-engineering]])
 - Studies cited in 2026 used Claude Sonnet 4.6 (cleanliness study) and Claude Sonnet 4.5 (CodeCompass) inside Claude Code; no Claude Code version is given. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Alibaba report dated July 3, 2026. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- `--worktree` and desktop worktree isolation as documented on August 16, 2026, when the worktree post's author checked. ([[posts/why-git-worktrees-matter-coding-agents]])
 
 > Maintainer note: the post writes "Claude," not "Claude Code," in that list, so it may mean the model rather than this tool.
 
@@ -40,3 +42,8 @@ The post does not describe Claude Code directly. It cites Anthropic documentatio
 - [[tools/qoder]]
 - [[sources/reuters-alibaba-claude-code]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[concepts/worktree-isolation]]
+- [[sources/claude-code-cli-reference]]
+- [[sources/claude-code-run-agents-in-parallel]]
+- [[sources/claude-code-desktop]]
+- [[posts/why-git-worktrees-matter-coding-agents]]

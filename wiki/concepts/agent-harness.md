@@ -19,6 +19,7 @@ The environment around an agent in a real project: repo instructions, coding con
 - The harness itself should be measured with ablations; see [[concepts/harness-evaluation]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - A companion post covers the code side of the harness: rules in AGENTS.md for naming, boundaries, and wiring, plus a navigability review pass. It says harness-level impact analysis and code-level searchable wiring are both needed. ([[posts/writing-code-coding-agents-can-navigate]])
 - The platform post says its ten recurring layers (client, identity, gateway, router, inference, fallback, tools, sandbox, observability, versioned configuration) together form the coding-agent harness, with its diagram focused on who operates each layer. See [[concepts/internal-coding-agent-platform]]. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- The worktree post uses harness for the operational system around the model (instructions, task decomposition, tools, permissions, environment setup, verification, stopping conditions) and places a worktree inside it as an environment primitive. The harness must still choose the base commit, provision ignored files, scope commands, define checks, and control integration. ([[posts/why-git-worktrees-matter-coding-agents]])
 
 ## Tensions and open questions
 
@@ -27,6 +28,8 @@ The environment around an agent in a real project: repo instructions, coding con
 > Maintainer note: the two posts frame the harness differently. [[posts/hype-check-on-loop-engineering]] treats it as operating context (instructions, skills, hooks) that a loop invokes, and lists verification steps as one ingredient. [[posts/how-to-build-a-reliable-coding-agent-harness]] makes verification, workflow control, and completion decisions central, which covers ground the hype check assigns to the loop (verifiers, stop decisions). The definitions overlap but are not identical, and neither post references the other.
 
 > Maintainer note: the platform post adds a third framing: the harness as company-operated infrastructure (identity, gateways, routing, inference). It links the harness post for verification and does not engage the hype check's definition.
+
+> Maintainer note: the worktree post's harness list combines the hype check's operating context with the harness post's verification and stopping responsibilities, and links the harness post for detail. It is closest to [[posts/how-to-build-a-reliable-coding-agent-harness]].
 
 ## Related
 
@@ -49,3 +52,5 @@ The environment around an agent in a real project: repo instructions, coding con
 - [[posts/writing-code-coding-agents-can-navigate]]
 - [[concepts/internal-coding-agent-platform]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[concepts/worktree-isolation]]
+- [[posts/why-git-worktrees-matter-coding-agents]]
