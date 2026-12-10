@@ -31,3 +31,18 @@ Append-only record of ingest, query, and lint operations.
 - created: posts/how-much-autonomy-should-an-ai-agent-have, concepts/agent-autonomy, concepts/delegation-contract, concepts/fixed-workflow-baseline, concepts/idempotent-retry, concepts/delegated-work-evaluation, sources/anthropic-2024-building-effective-agents, sources/parasuraman-2000-types-levels-human-interaction-automation, sources/featonby-2021-making-retries-safe-idempotent-apis, sources/anthropic-2026-demystifying-evals-ai-agents, sources/yao-2025-tau-bench
 - updated: sources/owasp-2025-llm06-excessive-agency (now cited by two posts), concepts/agent-harness (summary broadened beyond coding agents), concepts/execution-authority-accountability, concepts/per-action-approval, concepts/risk-based-escalation, concepts/task-scoped-access, concepts/human-oversight-of-agents, concepts/cost-per-accepted-task, concepts/coding-agent-pilot, concepts/permission-policy, posts/human-approval-agent-workflows-evidence, posts/the-cost-of-a-validated-task-with-ai-coding-agents, posts/running-a-bot-without-access-to-personal-files, posts/how-codex-sandboxes-local-commands, index.md
 - notes: First non-coding example (order-support agent). Post links no other blog post; all related-post links are synthesis. "Authority" here means what credentials permit the system, while execution-authority-accountability uses it for a person's power to decide; kept separate with notes. Only Parasuraman and τ-bench are named in the body; the other four references are mapped by topic. Cost per verified resolution mirrors cost per accepted task; kept as a separate evaluation concept rather than merged. Contract section has two near-duplicate lead-in sentences and "The diagram, actually, shows" reads like a revision leftover; flagged for the author. No tool pages: no product named.
+
+## [2026-12-10] query | How do approvals and sandboxes relate across the blog?
+- created: none
+- updated: none
+- notes: Answered from 8 concept pages and 4 post pages; raw posts grep-only. Only how-codex-sandboxes-local-commands states the relationship. Tension inside that post: approval "does not weaken or strengthen" the sandbox vs. "can broaden the available action for a session". Gaps: no approval evidence on sandboxed setups; who approves widening a sandbox. Proposed (not filed): concepts/approval-vs-isolation.
+
+## [2026-12-10] query | Setting up a coding agent to run a test suite unattended on a laptop
+- created: none
+- updated: none
+- notes: Answered from 5 post pages and 5 concept pages; one raw grep check matched. No single post covers unattended test runs; ordering is synthesis. Gaps: coding-agent-execution-boundaries not ingested; no post on Claude Code or Cursor sandboxing. Proposed synthesis page, not filed.
+
+## [2026-12-10] lint | whole wiki
+- created: none
+- updated: none
+- notes: Confirmed in posts: sandbox post misdescribes Codex post (cat/network probe); Copilot 98%/91% unreferenced vs. Cui 26%; Codex approval wording tension; autonomy post editing leftovers; cost post claims without reference entries. Missing post-to-post links from how-much-autonomy and running-a-bot. Candidate concepts: credentials, outbound network control, reversibility. Structural: approval/permission pages over-split; near-duplicate concept pairs; inconsistent source naming. Human check: the "references only under References" finding is wrong for human-approval-agent-workflows-evidence (6 inline links).
