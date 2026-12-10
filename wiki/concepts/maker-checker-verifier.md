@@ -18,12 +18,14 @@ All three are defined as roles, not as specific agents. ([[posts/hype-check-on-l
 - Agents are good at producing plausible explanations for incomplete work, so independent checking matters. ([[posts/hype-check-on-loop-engineering]])
 - In the failing-test example, the verifier runs the targeted test, then the related file, then the wider package tests. The checker compares the diff to the original failure. ([[posts/hype-check-on-loop-engineering]])
 - The verifier's evidence should not come only from the implementation's own context. The implementation agent can see public criteria and tests, but should not control everything that judges it. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- The weekly Sentry pipeline has Copilot as the maker, CI as a verifier, and human review before merge. The post says CI and human review keep the same authority they had before the pipeline. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 
 ## Tensions and open questions
 
 > Maintainer note: The post says a checker may be "another agent with a different prompt" and also a human. It does not say when independent checking is required versus optional.
 
 > Maintainer note: The reliable-harness post says independence is relative. Another agent may share the implementation model's biases, which weakens the checker role when both are the same model family. Its evidence is about tests, not reviewers. See [[concepts/independent-oracle]].
+> Maintainer note: The Sentry post places a human approval before the maker runs. That approval is a selection gate, not a checker of finished work. Mapping it onto this three-role model is this wiki's synthesis, not the post's claim. See [[concepts/human-authorization-gate]].
 
 ## Related
 
@@ -34,3 +36,4 @@ All three are defined as roles, not as specific agents. ([[posts/hype-check-on-l
 - [[concepts/proportional-verification]]
 - [[posts/hype-check-on-loop-engineering]]
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
+- [[posts/automating-weekly-sentry-triage-github-actions-copilot]]

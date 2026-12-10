@@ -11,6 +11,8 @@ The post's operating principle: a prompt can describe a workflow, but it cannot 
 - Prompt structure still mattered. Moving a mandatory checklist to the end of the prompt raised adoption from 85.7% (30 of 35) to 100% (31 of 31) in an earlier hidden-dependency set. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Style, naming, and documentation tone can stay advisory. Requirements whose omission can invalidate the result need controls: impact analysis, test and build commands, protected tests, migration and compatibility checks, schema validation, static analysis, secret scanning, dependency policy, approvals, and evidence completeness. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The more important the constraint, the less enforcement should depend on model memory. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- The weekly Sentry pipeline uses GitHub labels as its state machine. `awaiting-approval` keeps any agent from starting until a maintainer applies `copilot-approved`. The post says this holds only if trusted maintainers are the only people who can apply the label. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]], [[concepts/human-authorization-gate]])
+- The same post says Copilot's repository instructions do not enforce permissions. Read-only credentials, protected branches, limited tools, and human review do that work. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 
 ## Tensions and open questions
 
@@ -29,3 +31,6 @@ The post's operating principle: a prompt can describe a workflow, but it cannot 
 - [[concepts/safe-execution]]
 - [[concepts/harness-engineering]]
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
+- [[concepts/human-authorization-gate]]
+- [[concepts/untrusted-observability-data]]
+- [[posts/automating-weekly-sentry-triage-github-actions-copilot]]

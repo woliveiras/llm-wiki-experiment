@@ -18,6 +18,9 @@ Boundaries around an agent loop: isolated worktrees or branches, filesystem and 
 - A permission prompt and a sandbox are separate controls. Approval does not make a permitted command harmless. ([[posts/coding-agent-execution-boundaries]], [[concepts/permission-versus-sandbox]])
 - Credentials that are reachable from the environment count as authority even when they are not stored in the container, such as a forwarded SSH agent. ([[posts/coding-agent-execution-boundaries]], [[concepts/ambient-authority]])
 - The stronger local boundary is the smallest one that covers the task's triggered risks, and the agent should stop when that boundary is unavailable rather than continue on a weaker one. ([[posts/coding-agent-execution-boundaries]])
+- The weekly Sentry pipeline splits credentials by consumer. The workflow reads with an organization token limited to `event:read`, and Copilot's MCP server has its own token. Neither is a personal token. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]], [[concepts/ambient-authority]])
+- Copilot's Sentry connection is read-only and allowlisted. The post says not to add write-capable tools or Seer. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- The pipeline fails closed. If selection, authentication, or deduplication fails, it creates no triage issue and starts no agent. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]], [[concepts/idempotent-task-creation]])
 
 ## Tensions and open questions
 
@@ -37,3 +40,6 @@ Boundaries around an agent loop: isolated worktrees or branches, filesystem and 
 - [[concepts/coordination-versus-containment]]
 - [[concepts/permission-versus-sandbox]]
 - [[concepts/ambient-authority]]
+- [[concepts/untrusted-observability-data]]
+- [[concepts/human-authorization-gate]]
+- [[posts/automating-weekly-sentry-triage-github-actions-copilot]]

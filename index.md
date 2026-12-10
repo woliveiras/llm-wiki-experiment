@@ -4,6 +4,7 @@ Catalog of every wiki page. Read this first.
 
 ## Posts
 - [[posts/ai-agent-3d-printing-creality-k2]] — Describes an Agent Skill the author built for his Creality K2 workflow, and why it stops short of replacing test prints.
+- [[posts/automating-weekly-sentry-triage-github-actions-copilot]] — Argues weekly Sentry selection should use fixed rules and one human approval before GitHub Copilot gets a bounded, read-only investigation task.
 - [[posts/coding-agent-execution-boundaries]] — A post arguing that a Git worktree is only one layer of a coding agent's execution boundary.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — Argues companies unbundle AI coding subscriptions, moving control in-house first and adding private inference only where internal evaluations justify it.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — Argues a reliable coding-agent harness must make the repository navigable for agents and move verification into executable, independent, measurable checks.
@@ -32,8 +33,11 @@ Catalog of every wiki page. Read this first.
 - [[concepts/coordination-versus-containment]] — Coordination keeps one task's source, processes, and mutable services from colliding with another's.
 - [[concepts/dev-server-vs-production]] — Why a dev server optimized for fast feedback is not a production setup.
 - [[concepts/executable-controls]] — Workflow requirements enforced by gates or state transitions, as opposed to instructions the model is asked to follow.
+- [[concepts/hard-gates-before-scoring]] — Selection rule where binary eligibility gates run before any score, so a score only ranks candidates that are already allowed.
 - [[concepts/harness-engineering]] — The operating environment that makes a coding agent useful, at project level or as the execution and verification system around the model.
 - [[concepts/hidden-dependencies]] — Structural dependencies, such as imports, inheritance, instantiation, and registration, that a change needs but text search for the task's words does not reveal.
+- [[concepts/human-authorization-gate]] — Checkpoint where a named person records approval in an auditable system before an agent starts, with notifications kept separate from the decision.
+- [[concepts/idempotent-task-creation]] — Property that a rerun or retry produces the same task rather than a duplicate, built from stable keys, markers, and a search before creation.
 - [[concepts/illusion-of-explanatory-depth]] — Belief that one understands a mechanism better than one does, until asked to explain it.
 - [[concepts/independent-oracle]] — Tests or evaluators that can contradict an implementation because they carry information not drawn from it.
 - [[concepts/isolation-boundaries]] — Layers (branch, worktree, container or VM, dedicated service resources) that each separate one kind of shared state, and none covers the others.
@@ -54,6 +58,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/subagents]] — A specialized agent for a narrow role, treated as an optional loop component.
 - [[concepts/task-service-resources]] — Task-specific service resources are databases, schemas, queues, buckets, tenants, storage prefixes, or ports allocated to one task, so that mutable application state from different tasks does not collide.
 - [[concepts/trajectory-telemetry]] — Recorded actions of an agent run (reads, tools, gates, permissions) kept as evidence beyond the final diff.
+- [[concepts/untrusted-observability-data]] — Telemetry text such as exception messages, URLs, and tags that can carry user-controlled content and must be treated as data, not instructions.
 
 
 ## Tools
@@ -70,6 +75,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/firecracker]] — Firecracker is a Linux/KVM microVM implementation.
 - [[tools/geremmyas]] — The author's GitHub repository named as the planned home for example loops.
 - [[tools/git]] — Version-control system behind `git worktree`, with its shared and per-worktree state and version history.
+- [[tools/github-actions]] — GitHub's workflow runner, used in the post for the weekly schedule, selector, issue creation, Slack notice, and approval-label handling.
 - [[tools/github-copilot]] — GitHub's AI coding assistant, the subject of two studies cited by the code-understanding post.
 - [[tools/jetbrains-mellum]] — JetBrains' code-completion model under four billion parameters, with cloud, local, and enterprise options.
 - [[tools/k2-3d-printing-skill]] — GitHub repository for the author's Agent Skill for the Creality K2 family, with optional read-only file tools.
@@ -81,7 +87,9 @@ Catalog of every wiki page. Read this first.
 - [[tools/pnpm]] — pnpm is a JavaScript package manager.
 - [[tools/pydantic]] — Data validation and serialization library used by FastAPI.
 - [[tools/qoder]] — Alibaba's agentic coding platform, reported as the replacement for Claude Code.
+- [[tools/sentry]] — Error and performance monitoring service whose Organization Issues REST API and read-only MCP server the post uses for selection and investigation.
 - [[tools/skills-cli]] — Command-line installer for Agent Skills, run as `npx skills add`.
+- [[tools/slack]] — Team messaging platform, used in the post through one Incoming Webhook for notifications only.
 - [[tools/sonarqube]] — Code-quality analysis platform whose violation counts served as clean-code proxies in one study.
 - [[tools/starlette]] — Lightweight ASGI web toolkit that FastAPI builds on.
 - [[tools/uv]] — Python package and project manager; `uv run` prepares the project environment and runs a command in it.
@@ -161,12 +169,16 @@ Catalog of every wiki page. Read this first.
 - [[sources/git-rev-news-2015-07]] — Git Rev News, Edition 5 (July 8, 2015).
 - [[sources/git-status-docs]] — Official Git documentation for `git status`, listed by the post for the inventory commands it runs before removing a worktree.
 - [[sources/git-worktree-docs]] — Git project, `git worktree` documentation (date not listed).
+- [[sources/github-actions-environments-required-reviewers]] — GitHub documentation on Actions environments with required reviewers, cited by the post as a stronger approval gate (date not listed).
+- [[sources/github-actions-schedule-events]] — GitHub documentation on the Actions schedule trigger, cited by the post for its weekly cron and timezone setup (date not listed).
 - [[sources/github-blog-git-2-5-worktrees]] — Haggerty, _Git 2.5, including multiple worktrees and triangular workflows_ (GitHub Blog, 2015).
 - [[sources/github-copilot-app-sessions]] — GitHub, agent sessions in the GitHub Copilot app (date not listed).
 - [[sources/github-copilot-cloud-agent]] — GitHub, _About GitHub Copilot cloud agent_ (date not listed).
 - [[sources/github-copilot-cloud-agent-firewall]] — GitHub documentation on customizing the Copilot cloud agent firewall, listed by the post.
 - [[sources/github-copilot-cloud-agent-risks]] — GitHub documentation on risks and mitigations for the Copilot cloud agent, listed by the post.
 - [[sources/github-copilot-cloud-and-local-sandboxes]] — GitHub documentation on Copilot cloud and local sandboxes, cited by the post for the CLI's host execution default and opt-in sandbox modes.
+- [[sources/github-copilot-coding-agent]] — GitHub documentation on the Copilot coding agent, cited by the post for the investigation and draft pull request flow (date not listed).
+- [[sources/github-copilot-extending-with-mcp]] — GitHub documentation on extending the Copilot coding agent with MCP servers, cited by the post for its MCP configuration (date not listed).
 - [[sources/github-ssh-agent-forwarding]] — GitHub documentation on SSH agent forwarding, listed by the post.
 - [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on self-hosted Duo models and the AI gateway.
 - [[sources/infralovers-mac-mini-opencode-2026]] — Infralovers, Mac Mini and OpenCode proof of concept (March 3, 2026).
@@ -214,11 +226,17 @@ Catalog of every wiki page. Read this first.
 - [[sources/rozenblit-keil-explanatory-depth-2002]] — Rozenblit and Keil, illusion of explanatory depth (Cognitive Science 2002).
 - [[sources/samsung-ai-forum-2023-gauss]] — Samsung, Gauss and code.i (November 2023).
 - [[sources/samsung-developer-conference-korea-2024-gauss2]] — Samsung, Gauss2 and code.i adoption (November 2024).
+- [[sources/sentry-api-authentication]] — Sentry documentation on API authentication, cited by the post for how the selector sends its token (date not listed).
+- [[sources/sentry-api-list-organization-issues]] — Sentry documentation on the Organization Issues list endpoint, cited by the post for the weekly selector query (date not listed).
+- [[sources/sentry-api-permissions-scopes]] — Sentry documentation on API permissions and scopes, cited by the post for the read-only token scope (date not listed).
+- [[sources/sentry-api-rate-limits]] — Sentry documentation on API rate limits, cited by the post for its retry and backoff rule (date not listed).
+- [[sources/sentry-mcp]] — Sentry documentation on its remote MCP server, cited by the post for read-only context after approval; the post calls it beta (date not listed).
 - [[sources/sglang-hyperparameter-tuning-docs]] — SGLang documentation on serving hyperparameters.
 - [[sources/shinn-reflexion-2023]] — Shinn et al., Reflexion (arXiv 2303.11366, 2023).
 - [[sources/simon-willison-designing-agentic-loops]] — Simon Willison, _Designing agentic loops_ (September 2025, as listed).
 - [[sources/skills-cli-docs]] — Documentation for the skills CLI, linked for installing Agent Skills.
 - [[sources/skitka-automation-bias-1999]] — Skitka et al., _Does Automation Bias Decision-Making?_ (IJHCS 1999).
+- [[sources/slack-incoming-webhooks]] — Slack documentation on Incoming Webhooks, cited by the post for its notification-only messaging setup (date not listed).
 - [[sources/starlette-source-applications]] — Starlette source file `applications.py` on GitHub (master branch, as listed).
 - [[sources/starlette-website]] — Starlette project website.
 - [[sources/swe-agent-2024]] — Yang et al., _SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering_ (arXiv 2405.15793; post lists NeurIPS 2024).
