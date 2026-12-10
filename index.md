@@ -12,6 +12,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — A research synthesis (2026-08-04) proposing a coding-agent harness architecture built on navigation maps, executable controls, independent oracles, telemetry, and longitudinal evaluation.
 - [[posts/human-approval-agent-workflows-evidence]] — An evidence review (2026-10-22) of studies on per-action approval, risk-based escalation, and reviewer habituation, arguing oversight should start from the decision and its evidence.
 - [[posts/hype-check-on-loop-engineering]] — A hype check (2026-06-14) that treats loop engineering as a real but evolutionary shift toward designing control systems around coding agents.
+- [[posts/intention-is-all-you-need]] — An opinion essay (2026-10-24) arguing that good work with generative AI is possible when people intend it, and that intention shows in the checks and choices made after the model produces output.
 - [[posts/turning-unknown-duplication-into-solid-architecture]] — A case study (2026-08-31) on reviewing 636 jscpd clones in a monorepo, giving shared rules canonical owners, and justifying the 168 that remain.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — A guided tour (2026-07-23) of the layers behind `uv run fastapi dev`: uv, the FastAPI CLI, Uvicorn, ASGI, and auto-reload.
 - [[posts/why-git-worktrees-matter-coding-agents]] — An explainer (2026-08-14) on what Git worktrees share and isolate, arguing they are source-state infrastructure for parallel agents, not a sandbox.
@@ -28,6 +29,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/ai-bubble-indicators]] — Signals the bubble post's author watches instead of predictions, plus the AI-revenue measurement problem.
 - [[concepts/ai-bust-outcomes]] — Four distinct endings collapsed into "the AI bubble bursting," from soft diffusion to systemic crisis.
 - [[concepts/ai-infrastructure-overinvestment]] — The risk that AI capacity is built or financed faster than future cash flows can repay, even if demand is real.
+- [[concepts/ai-slop]] — AI slop is generated material with substantive problems pushed onto other people without the work needed to make it useful; the blog finds no reliable way to count it.
 - [[concepts/approval-habituation]] — Repeated exposure to an approval process may lower attention per decision; read from rising approval and falling comments among agent-PR reviewers.
 - [[concepts/approval-policy]] — An approval policy decides which agent operations need consent; it is a decision boundary, separate from the sandbox.
 - [[concepts/architecture-decision-record]] — An architecture decision record is a short document that keeps the reasoning behind a design choice.
@@ -64,6 +66,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/independent-test-oracle]] — An independent test oracle carries information that did not come from the implementation it judges.
 - [[concepts/inference-capacity-economics]] — Inference capacity economics is the shift from per-seat subscriptions to a shared pool of accelerators, licenses, staff, and fallback APIs.
 - [[concepts/inference-topology]] — Inference topology describes where inference runs (laptop, shared server, on-premises, private cloud, hybrid), separate from ownership.
+- [[concepts/intention-in-ai-work]] — Intention in AI work is wanting to solve a problem with generative AI and being willing to work on the result, made visible in the process built around the model.
 - [[concepts/intentional-duplication]] — Intentional duplication is similar code left in place with a recorded reason; one of four clone-review outcomes.
 - [[concepts/internal-ai-gateway]] — An internal AI gateway is one model-neutral endpoint that centralizes credentials, policy, and cost attribution between tools and model backends.
 - [[concepts/internal-coding-agent-platform]] — An internal coding-agent platform is the ten-layer stack a company operates around coding agents, from client to versioned configuration.
@@ -98,6 +101,7 @@ Catalog of every wiki page. Read this first.
 
 - [[tools/chatgpt]] — ChatGPT is OpenAI's chat product, cited as the starting point of the AI-bubble discussion timeline.
 - [[tools/claude-code]] — Claude Code is Anthropic's coding agent, cited for goal mode, hooks, sandboxing, and worktree-isolated parallel sessions.
+- [[tools/claude-mythos-preview]] — Claude Mythos Preview is an Anthropic model that Mozilla used to identify Firefox security bugs.
 - [[tools/cloudflare-ai-gateway]] — Cloudflare AI Gateway is the routing layer of Cloudflare's internal AI engineering stack, behind a credential-injecting proxy.
 - [[tools/code-puppy]] — Code Puppy is Walmart engineers' open-source, MIT-licensed, model-neutral coding agent used across Walmart.
 - [[tools/codecompose]] — CodeCompose is Meta's internal code-completion system built on fine-tuned InCoder and an internal A100 tier.
@@ -106,6 +110,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/continue]] — Continue is an open coding-assistant client that Mistral Code forks.
 - [[tools/creality-k2]] — The Creality K2 is a family of FDM 3D printers; the author owns a K2 Combo.
 - [[tools/creality-print]] — Creality Print is Creality's slicer, used to prepare models and review the layer Preview.
+- [[tools/curl]] — curl is an open-source project whose bug bounty the blog cites as an example of AI-generated report floods and their later decline.
 - [[tools/cursor]] — Cursor is an AI coding product whose local agents can use worktrees and whose cloud agents run in remote machines.
 - [[tools/dev-containers]] — Dev Containers is a specification, supported by VS Code, whose `devcontainer.json` settings decide the effective container boundary.
 - [[tools/docker]] — Docker is the container runtime used in the execution-boundaries post's worked examples, on Linux Engine and Docker Desktop.
@@ -113,6 +118,8 @@ Catalog of every wiki page. Read this first.
 - [[tools/fastapi]] — FastAPI is a Python web framework built on Starlette and Pydantic.
 - [[tools/fastapi-cli]] — The FastAPI CLI provides `fastapi dev` and `fastapi run`, discovering the app and starting Uvicorn.
 - [[tools/firecracker]] — Firecracker is a Linux/KVM microVM implementation, cited as the runtime of Cursor's Cloud Agent.
+- [[tools/firefox]] — Firefox is Mozilla's web browser, cited for a release that fixed 271 security bugs found with a Claude model.
+- [[tools/funsearch]] — FunSearch is a research system that pairs an LLM generating programs with an automated evaluator, published in Nature.
 - [[tools/geremmyas]] — Geremmyas is the author's GitHub repository where the post says its example loops will be published.
 - [[tools/git]] — Git is the version control system whose `git worktree` command attaches several working trees to one repository.
 - [[tools/github-actions]] — GitHub Actions is GitHub's workflow service, used as the deterministic, versioned control plane for weekly Sentry triage.
@@ -134,6 +141,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/slack]] — Slack is a messaging product used in the Sentry triage design only to notify the team, never to record decisions.
 - [[tools/starlette]] — Starlette is the ASGI framework and toolkit FastAPI builds on for its web layer.
 - [[tools/swe-bench-verified]] — SWE-bench Verified is a 500-task benchmark used by three studies the harness post cites.
+- [[tools/therabot]] — Therabot is a specialized generative therapy chatbot tested in a randomized trial published in NEJM AI.
 - [[tools/uv]] — uv is a Python package and project manager that prepares the environment and runs commands in it.
 - [[tools/uvicorn]] — Uvicorn is the ASGI server that opens the port, speaks HTTP, and runs the FastAPI app.
 - [[tools/vllm]] — vLLM is an inference server for shared serving with batching, KV and prefix caching, and quantization.
@@ -152,6 +160,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/amazon-q2-2026-results]] — Amazon's Q2 2026 results, cited for AWS revenue and trailing free cash flow.
 - [[sources/anthropic-claude-code-sandboxing]] — Anthropic engineering post from October 2025 on sandboxing Claude Code beyond permission prompts.
 - [[sources/anthropic-measuring-agent-autonomy]] — Anthropic industry research (2026-02-18) linking agent experience to more auto-approvals and more interruptions.
+- [[sources/apple-app-store-transparency-reports]] — Apple's App Store Transparency Reports for 2022 through 2025.
 - [[sources/asgi-specification]] — The ASGI specification documentation, cited for the server/application interface.
 - [[sources/bai-ai-agents-spend-money]] — Bai et al.'s 2026 arXiv preprint (v2) on token consumption in agentic coding.
 - [[sources/barke-grounded-copilot]] — Barke et al.'s 2023 OOPSLA paper on how programmers interact with code-generating models.
@@ -182,6 +191,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/cursor-agent-run-modes]] — Cursor's documentation on local Agent run modes.
 - [[sources/cursor-background-agents]] — Cursor's documentation on background agents.
 - [[sources/cursor-cloud-agent-security]] — Cursor's documentation on Cloud Agent security.
+- [[sources/dartmouth-therabot-trial]] — Dartmouth news article on the first therapy chatbot trial.
 - [[sources/dev-containers-spec]] — The Development Containers specification site.
 - [[sources/dipongkor-test-coverage-agentic-prs]] — Dipongkor et al.'s 2026 paper on test coverage of agentic PRs, listed as to appear at ICSME.
 - [[sources/docker-bind-mounts]] — Docker's documentation on bind mounts.
@@ -220,6 +230,9 @@ Catalog of every wiki page. Read this first.
 - [[sources/firecracker-prod-host-setup]] — The Firecracker production host setup document.
 - [[sources/firecrawl-loop-engineering]] — Firecrawl's June 2026 post asking whether to stop prompting agents and start designing loops.
 - [[sources/fowler-beck-refactoring]] — Fowler and Beck's book Refactoring (Second Edition), cited for the extract-and-parameterize habit.
+- [[sources/funsearch-nature]] — The FunSearch paper in Nature on mathematical discoveries from program search with LLMs.
+- [[sources/gameschart-steam-ai-disclosures]] — Aashish Khakhar's GamesChart dataset of AI disclosures on Steam releases, based on SteamDB.
+- [[sources/gamesradar-arc-raiders-interview]] — GamesRadar launch interview with ARC Raiders' creative director on synthesized speech.
 - [[sources/geng-asynchronous-swe-agents]] — Geng and Neubig's 2026 arXiv preprint (v2) on asynchronous software engineering agents (CAID).
 - [[sources/git-2-23-release-notes]] — Git 2.23 release notes, cited for the arrival of `git switch` in 2019.
 - [[sources/git-2-5-release-notes]] — Git 2.5 release notes, cited for `git worktree` shipping in July 2015.
@@ -259,15 +272,21 @@ Catalog of every wiki page. Read this first.
 - [[sources/linux-capabilities-manual]] — The Linux `capabilities(7)` manual page.
 - [[sources/linux-cgroup-v2-docs]] — The Linux kernel documentation on control groups v2.
 - [[sources/linux-namespaces-manual]] — The Linux `namespaces(7)` manual page.
+- [[sources/lossin-eflux-unsupervised]] — R. H. Lossin's criticism of Refik Anadol's Unsupervised in e-flux.
 - [[sources/makerworld]] — MakerWorld, a 3D model repository cited as a model source.
 - [[sources/meta-codecompose-paper]] — Meta's 2023 arXiv paper on CodeCompose, AI-assisted code authoring at scale.
 - [[sources/meta-q2-2026-results]] — Meta's Q2 2026 results, cited for full-year capex guidance.
+- [[sources/metacritic-arc-raiders]] — Metacritic page for ARC Raiders.
+- [[sources/metr-early-2025-developer-study]] — METR's randomized study of how early-2025 AI tools affected experienced open-source developers.
+- [[sources/metr-uplift-update-2026]] — METR's February 2026 update on AI developer uplift estimates.
 - [[sources/microsoft-containers-vs-vms]] — Microsoft documentation comparing containers and virtual machines.
 - [[sources/microsoft-fy2026-q4-earnings-call]] — Microsoft's FY2026 Q4 earnings call, cited for Azure growth and short-lived capex.
 - [[sources/microsoft-windows-container-isolation-modes]] — Microsoft documentation on Windows container isolation modes.
 - [[sources/microsoft-windows-container-security]] — Microsoft documentation on Windows container security boundaries.
 - [[sources/mindstudio-what-is-loop-engineering]] — MindStudio's June 2026 explainer on loop engineering for AI coding agents.
 - [[sources/mistral-code-announcement]] — Mistral AI's June 4, 2025 announcement of Mistral Code.
+- [[sources/moma-unsupervised]] — MoMA exhibition page for Refik Anadol's Unsupervised.
+- [[sources/mozilla-hardening-firefox]] — Mozilla Hacks engineering account of hardening Firefox with a Claude model.
 - [[sources/multpl-shiller-pe]] — Multpl's monthly Shiller PE table, cited for CAPE near 40.98 on September 9, 2026.
 - [[sources/nasdaq-ai-bubble-nasdaq-100]] — A 2025 Nasdaq Global Indexes article comparing Nasdaq-100 valuations with the dot-com peak.
 - [[sources/nvidia-q2-fy2027-results]] — Nvidia's Q2 fiscal 2027 results (quarter ending July 26, 2026), cited for revenue and margin.
@@ -289,18 +308,22 @@ Catalog of every wiki page. Read this first.
 - [[sources/owasp-top-10-llm]] — OWASP's Top 10 for Large Language Model Applications.
 - [[sources/paipuru-codecompass]] — Paipuru's 2026 arXiv preprint CodeCompass on semantic vs structural navigation.
 - [[sources/park-work-behind-delegation]] — Yeon Su Park et al.'s 2026 arXiv preprint (v1, under review) on the work of supervising coding agents.
+- [[sources/pcgamer-arc-raiders-rerecording]] — PC Gamer report on Embark re-recording some ARC Raiders dialogue with actors.
 - [[sources/perry-insecure-code-ai-assistants]] — Perry et al.'s 2023 CCS paper on insecure code written with AI assistants.
+- [[sources/pew-young-adults-wary-of-ai-2026]] — Pew Research Center's August 2026 short read and topline on US attitudes toward AI.
 - [[sources/pnpm-build-settings]] — pnpm documentation on dependency build settings.
 - [[sources/pnpm-dlx-docs]] — The pnpm documentation page for `pnpm dlx`.
 - [[sources/pnpm-git-worktrees]] — pnpm documentation on Git worktrees and shared-store trust.
 - [[sources/pnpm-supply-chain-security]] — pnpm documentation on supply-chain security.
 - [[sources/postgres-docker-image-pgdata]] — The PostgreSQL Docker Official Image documentation section on `PGDATA` and volume paths.
 - [[sources/printables]] — Printables, a 3D model repository cited as a model source.
+- [[sources/pushsquare-arc-raiders-review]] — Push Square's review of ARC Raiders on PS5.
 - [[sources/pydantic-docs]] — The Pydantic documentation site.
 - [[sources/qiao-genai-code-comprehension-review]] — Qiao et al.'s 2025 systematic review of GenAI assistants for code comprehension.
 - [[sources/qoder-model-docs]] — Qoder CLI documentation on model configuration.
 - [[sources/qoder-qwen-coder-qoder-post]] — Qoder engineering post on the Qwen-Coder-Qoder model.
 - [[sources/rajan-financial-development-riskier]] — Rajan's 2005 Kansas City Fed paper on whether financial development made the world riskier.
+- [[sources/refik-anadol-unsupervised]] — Refik Anadol Studio's account of the Unsupervised work.
 - [[sources/reuters-alibaba-claude-code]] — Reuters' July 3, 2026 report, via Investing.com, on Alibaba banning Claude Code.
 - [[sources/risko-cognitive-offloading]] — Risko and Gilbert's 2016 article on cognitive offloading.
 - [[sources/rozenblit-illusion-of-explanatory-depth]] — Rozenblit and Keil's 2002 paper on the illusion of explanatory depth.
@@ -317,15 +340,21 @@ Catalog of every wiki page. Read this first.
 - [[sources/skills-cli-docs]] — Documentation for the skills CLI used to install Agent Skills.
 - [[sources/skitka-automation-bias]] — Skitka et al.'s 1999 paper on automation bias in decision-making.
 - [[sources/slack-incoming-webhooks]] — Slack developer documentation on Incoming Webhooks.
+- [[sources/stack-overflow-developer-survey-2026-ai]] — Stack Overflow's 2026 Developer Survey, AI sentiment data.
 - [[sources/starlette-docs]] — The Starlette documentation site.
 - [[sources/starlette-source-applications]] — Starlette source file `applications.py` on GitHub (master branch).
+- [[sources/stenberg-end-of-curl-bug-bounty]] — Daniel Stenberg's January 2026 post announcing the end of the curl bug bounty.
+- [[sources/stenberg-ignore-the-slop]] — Daniel Stenberg's October 2026 post saying fabricated curl reports had practically disappeared.
 - [[sources/tang-validating-llm-code-eye-tracking]] — Tang et al.'s 2024 VL/HCC eye-tracking study of validating LLM-generated code.
 - [[sources/techcrunch-generative-ai-bubble]] — TechCrunch's January 5, 2023 investor survey on a generative-AI bubble.
+- [[sources/therabot-nejm-ai]] — The Therabot randomized trial of a generative therapy chatbot, published in NEJM AI.
 - [[sources/trivedi-code-cleanliness]] — Trivedi and Schmitt's 2026 arXiv preprint on code cleanliness and coding agents.
 - [[sources/uv-running-commands-docs]] — uv documentation page on running commands in projects.
 - [[sources/uv-working-on-projects-docs]] — uv guide on working on projects.
 - [[sources/uvicorn-docs]] — The Uvicorn documentation site.
 - [[sources/vaithilingam-expectation-vs-experience]] — Vaithilingam et al.'s 2022 CHI EA paper on the usability of LLM code generation tools.
+- [[sources/valve-steam-content-survey]] — Valve's Steamworks guidance on the content survey, including AI disclosure.
+- [[sources/vaswani-attention-is-all-you-need]] — Vaswani et al.'s 2017 paper introducing the Transformer, borrowed for the post's title.
 - [[sources/vllm-prefix-caching-docs]] — vLLM documentation on automatic prefix caching.
 - [[sources/vscode-agent-approvals]] — Visual Studio Code documentation on agent approvals.
 - [[sources/vscode-devcontainer-git-credentials]] — Visual Studio Code documentation on sharing Git credentials with a container.

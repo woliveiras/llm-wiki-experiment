@@ -64,3 +64,4 @@ Reliability depends on the system around the model, not the model alone. A relia
 - [[posts/coding-agent-execution-boundaries]] — links this post as the description of the coding-agent harness and places execution isolation inside it; this post does not link back. ([[posts/coding-agent-execution-boundaries]])
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]] — says instructions do not enforce permissions and keeps selection policy in tested code. (maintainer link; neither post links the other)
 - [[posts/human-approval-agent-workflows-evidence]] — looks for evidence behind risk-based human review and finds no direct comparison on software tasks. (maintainer link; neither post links the other)
+- [[posts/intention-is-all-you-need]] — generalizes the independent-oracle idea as an acceptance criterion outside the model's confidence. (maintainer link; neither post links the other)

@@ -19,12 +19,16 @@ The post's oracle requirement: "the test suite must contain information that did
 - A navigability reviewer agent may share the implementation agent's blind spots, so it is not an independent oracle by default; it is useful because it asks a different question and demands concrete locations. ([[posts/writing-code-coding-agents-can-navigate]])
 - In a deduplication setting, the clone-review post wrote the expected behavior as a test before choosing which copy became canonical; it failed against the package that looked like the owner, which had fallen behind the web version. Its process calls this a discriminating test. ([[posts/turning-unknown-duplication-into-solid-architecture]])
 
+- Outside coding, the intention essay generalizes the point: the acceptance criterion must exist outside the model's confidence, such as reproduction and triage for Firefox bugs, an automated evaluator for FunSearch, a control group for a clinical trial, and human selection in creative work. ([[posts/intention-is-all-you-need]])
+
 ## Tensions and open questions
 
 - The code-before-test study used controlled Python benchmarks with researcher-selected faults; the post says its effect sizes should not be generalized. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Mutation score is a diagnostic signal, not proof of production correctness; a surviving variant may not be a severe defect. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 
 > Maintainer note: this extends a point in [[posts/your-code-looks-professional-can-you-explain-it]] (the same agent writing code and tests can repeat wrong assumptions) and the "verification theater" failure mode in [[concepts/loop-failure-modes]]. This post is the first in the wiki to back the point with cited measurements.
+
+> Maintainer note: [[posts/intention-is-all-you-need]] never says "oracle"; linking its "acceptance criterion outside the model's confidence" here is my synthesis. Its version is broader (creative work has "less mechanical criteria" decided by a person), so it is not an independence requirement in the harness post's strict sense.
 
 ## Related
 
@@ -39,3 +43,6 @@ The post's oracle requirement: "the test suite must contain information that did
 - [[posts/writing-code-coding-agents-can-navigate]]
 - [[concepts/canonical-owner]]
 - [[posts/turning-unknown-duplication-into-solid-architecture]]
+- [[concepts/intention-in-ai-work]]
+- [[tools/funsearch]]
+- [[posts/intention-is-all-you-need]]

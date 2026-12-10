@@ -24,3 +24,4 @@ Related wiki pages:
 
 - [[concepts/structural-erosion]]
 - [[posts/writing-code-coding-agents-can-navigate]]
+- [[concepts/ai-slop]] — different, broader sense of "slop" (maintainer link)
