@@ -21,3 +21,6 @@ Related wiki pages:
 
 - [[tools/codex]]
 - [[concepts/agent-harness]]
+- [[concepts/agent-skill]]
+
+> Maintainer note: [[posts/ai-agent-3d-printing-creality-k2]] builds an Agent Skill with Codex but does not cite this page; it cites the skills CLI docs instead ([[sources/skills-cli-docs]]).

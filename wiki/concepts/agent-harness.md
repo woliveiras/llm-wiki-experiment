@@ -23,6 +23,7 @@ The environment around an agent in a real project: repo instructions, coding con
 - The execution-boundaries post adds isolation to the harness: instructions, repository context, source boundary, execution environment, permissions, task-specific services, verification, evidence, and cleanup policy. Docker may implement part of the execution boundary; the harness defines task, authority, service, verification, and lifecycle policy. ([[posts/coding-agent-execution-boundaries]])
 - "Run the agent in Docker" is the wrong level of recommendation, because a container does not decide task specification, approvals, evidence, migration compatibility, or merging. ([[posts/coding-agent-execution-boundaries]])
 - A harness can preserve control-plane separation by provisioning the container before the agent starts and withholding daemon access. ([[posts/coding-agent-execution-boundaries]])
+- A skill can also package domain knowledge outside coding: the K2 skill is a portable method for 3D printing questions, separate from project memory. See [[concepts/agent-skill]]. ([[posts/ai-agent-3d-printing-creality-k2]])
 
 ## Tensions and open questions
 
@@ -61,3 +62,5 @@ The environment around an agent in a real project: repo instructions, coding con
 - [[posts/why-git-worktrees-matter-coding-agents]]
 - [[concepts/task-environment-lifecycle]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[concepts/agent-skill]]
+- [[posts/ai-agent-3d-printing-creality-k2]]

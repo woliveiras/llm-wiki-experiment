@@ -4,6 +4,7 @@ Catalog of every wiki page. Read this first.
 
 ## Posts
 
+- [[posts/ai-agent-3d-printing-creality-k2]] — A build story (2026-08-21) about turning Codex project memory into a portable Agent Skill for learning 3D printing with a Creality K2.
 - [[posts/coding-agent-execution-boundaries]] — A follow-up to the worktree post (2026-08-15) arguing a safe agent task environment composes source, execution, machine, service, authority, and verification boundaries.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — An evidence review (2026-08-09) arguing companies unbundle AI coding subscriptions into internal agents, gateways, routing, and governance, owning control before frontier inference.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — A research synthesis (2026-08-04) proposing a coding-agent harness architecture built on navigation maps, executable controls, independent oracles, telemetry, and longitudinal evaluation.
@@ -17,6 +18,7 @@ Catalog of every wiki page. Read this first.
 
 - [[concepts/acceleration-and-exploration-modes]] — Acceleration and exploration are two modes of using a code-generating model, which differ in how easily the output is absorbed.
 - [[concepts/agent-harness]] — An agent harness is the operating context that makes a coding agent useful inside a specific repository.
+- [[concepts/agent-skill]] — An Agent Skill packages instructions, references, and optional tools an agent loads when a task matches its purpose.
 - [[concepts/agentic-workflow]] — An agentic workflow is a structured sequence of agent steps whose path is mostly known in advance.
 - [[concepts/approval-policy]] — An approval policy decides which agent operations need consent; it is a decision boundary, separate from the sandbox.
 - [[concepts/architecture-decision-record]] — An architecture decision record is a short document that keeps the reasoning behind a design choice.
@@ -33,6 +35,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/control-plane-ownership]] — Control-plane ownership means operating the client, identity, policy, tools, routing, and telemetry while inference may stay external.
 - [[concepts/coordination-vs-containment]] — Coordination prevents cooperative task collisions; containment limits hostile or mistaken code. Four goals define *safe*.
 - [[concepts/development-vs-production-server]] — The dev server optimizes for fast feedback; production optimizes for stability and predictable operation.
+- [[concepts/diagnosis-first-experimentation]] — Diagnose likely causes before changing anything, then change one factor at a time so each experiment teaches something.
 - [[concepts/diff-coverage]] — Diff coverage measures whether tests execute the lines a patch changed; it reveals unexercised changes but cannot judge assertions.
 - [[concepts/discoverable-boundary]] — A discoverable boundary is an extracted unit that owns a searchable concept, not a split made only to shorten code.
 - [[concepts/executable-controls]] — Executable controls enforce critical workflow steps through the harness instead of relying on written instructions.
@@ -80,6 +83,8 @@ Catalog of every wiki page. Read this first.
 - [[tools/codefuse]] — CodeFuse is Ant Group's internally pretrained code model program centered on CodeFuse-13B.
 - [[tools/codex]] — Codex is OpenAI's coding agent, cited for goal mode, skills, hooks, sandboxing, managed worktrees, and cloud containers.
 - [[tools/continue]] — Continue is an open coding-assistant client that Mistral Code forks.
+- [[tools/creality-k2]] — The Creality K2 is a family of FDM 3D printers; the author owns a K2 Combo.
+- [[tools/creality-print]] — Creality Print is Creality's slicer, used to prepare models and review the layer Preview.
 - [[tools/cursor]] — Cursor is an AI coding product whose local agents can use worktrees and whose cloud agents run in remote machines.
 - [[tools/dev-containers]] — Dev Containers is a specification, supported by VS Code, whose `devcontainer.json` settings decide the effective container boundary.
 - [[tools/docker]] — Docker is the container runtime used in the execution-boundaries post's worked examples, on Linux Engine and Docker Desktop.
@@ -91,6 +96,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/git]] — Git is the version control system whose `git worktree` command attaches several working trees to one repository.
 - [[tools/github-copilot]] — GitHub Copilot is GitHub's coding assistant, studied in cited research and offering working-tree, local, and cloud agent sessions.
 - [[tools/gitlab-duo-self-hosted]] — GitLab Duo Self-Hosted lets customers run the AI Gateway and models themselves, with paid add-on billing.
+- [[tools/k2-3d-printing-skill]] — The author's Agent Skill for the Creality K2 family, Creality Print, filaments, slicing, troubleshooting, and maintenance.
 - [[tools/mellum]] — Mellum is JetBrains' small code-completion model trained from scratch for low-latency completion.
 - [[tools/mistral-code]] — Mistral Code is Mistral AI's enterprise coding product with a Continue-derived agent, four model classes, and private or cloud inference.
 - [[tools/ollama]] — Ollama is a local model runner used in the blog's shared-server and laptop examples.
@@ -100,6 +106,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/qoder]] — Qoder is Alibaba's agentic coding platform, reportedly replacing Claude Code for Alibaba employees.
 - [[tools/samsung-code-i]] — `code.i` is Samsung's internal coding assistant powered by the Gauss and Gauss2 model family.
 - [[tools/sglang]] — SGLang is an inference server cited for the batch size, KV-cache, and memory tradeoff.
+- [[tools/skills-cli]] — The skills CLI installs Agent Skills with `npx skills add <owner>/<repo>`.
 - [[tools/starlette]] — Starlette is the ASGI framework and toolkit FastAPI builds on for its web layer.
 - [[tools/swe-bench-verified]] — SWE-bench Verified is a 500-task benchmark used by three studies the harness post cites.
 - [[tools/uv]] — uv is a Python package and project manager that prepares the environment and runs commands in it.
@@ -132,6 +139,8 @@ Catalog of every wiki page. Read this first.
 - [[sources/cloudflare-internal-ai-engineering-stack]] — Cloudflare's April 20, 2026 post on its internal AI engineering stack.
 - [[sources/code-puppy-repository]] — The public GitHub repository for Code Puppy.
 - [[sources/codefuse-13b-paper]] — Ant Group's CodeFuse-13B arXiv paper (v2).
+- [[sources/creality-cloud]] — Creality Cloud, a 3D model platform cited as a model source.
+- [[sources/creality-support-wiki]] — Creality's support wiki, listed in the 3D printing post's References.
 - [[sources/cursor-3-changelog]] — Cursor's changelog entry "Cursor 3: New Cursor Interface."
 - [[sources/cursor-agent-run-modes]] — Cursor's documentation on local Agent run modes.
 - [[sources/cursor-background-agents]] — Cursor's documentation on background agents.
@@ -192,6 +201,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/jetbrains-mellum-local]] — JetBrains' July 2025 post on Mellum's language support and local use.
 - [[sources/jetbrains-mellum-training]] — JetBrains' April 2025 post on how Mellum was trained for code completion.
 - [[sources/jetbrains-why-how-mellum]] — JetBrains' February 2025 post on why and how it built Mellum.
+- [[sources/k2-3d-printing-skill-repository]] — The author's GitHub repository for the K2 3D Printing Agent Skill.
 - [[sources/kilo-what-is-loop-engineering]] — Kilo's June 2026 article on loop engineering and AI feedback loops.
 - [[sources/konstantinou-coding-before-testing]] — Konstantinou et al.'s 2026 arXiv preprint on the risk of coding before testing.
 - [[sources/kruchten-technical-debt]] — Kruchten et al.'s 2012 IEEE Software article on technical debt.
@@ -201,6 +211,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/linux-capabilities-manual]] — The Linux `capabilities(7)` manual page.
 - [[sources/linux-cgroup-v2-docs]] — The Linux kernel documentation on control groups v2.
 - [[sources/linux-namespaces-manual]] — The Linux `namespaces(7)` manual page.
+- [[sources/makerworld]] — MakerWorld, a 3D model repository cited as a model source.
 - [[sources/meta-codecompose-paper]] — Meta's 2023 arXiv paper on CodeCompose, AI-assisted code authoring at scale.
 - [[sources/microsoft-containers-vs-vms]] — Microsoft documentation comparing containers and virtual machines.
 - [[sources/microsoft-windows-container-isolation-modes]] — Microsoft documentation on Windows container isolation modes.
@@ -227,6 +238,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/pnpm-git-worktrees]] — pnpm documentation on Git worktrees and shared-store trust.
 - [[sources/pnpm-supply-chain-security]] — pnpm documentation on supply-chain security.
 - [[sources/postgres-docker-image-pgdata]] — The PostgreSQL Docker Official Image documentation section on `PGDATA` and volume paths.
+- [[sources/printables]] — Printables, a 3D model repository cited as a model source.
 - [[sources/pydantic-docs]] — The Pydantic documentation site.
 - [[sources/qiao-genai-code-comprehension-review]] — Qiao et al.'s 2025 systematic review of GenAI assistants for code comprehension.
 - [[sources/qoder-model-docs]] — Qoder CLI documentation on model configuration.
@@ -238,6 +250,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/samsung-sdc-korea-2024-gauss2]] — Samsung Newsroom article on SDC Korea 2024 and Gauss2.
 - [[sources/sglang-hyperparameter-tuning-docs]] — SGLang documentation on serving hyperparameter tuning.
 - [[sources/shinn-reflexion]] — Reflexion paper by Shinn et al., listed as 2023, on language agents with verbal reinforcement learning.
+- [[sources/skills-cli-docs]] — Documentation for the skills CLI used to install Agent Skills.
 - [[sources/skitka-automation-bias]] — Skitka et al.'s 1999 paper on automation bias in decision-making.
 - [[sources/starlette-docs]] — The Starlette documentation site.
 - [[sources/starlette-source-applications]] — Starlette source file `applications.py` on GitHub (master branch).

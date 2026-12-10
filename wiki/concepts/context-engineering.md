@@ -11,6 +11,7 @@ The post does not define the term separately. It describes context as AGENTS.md,
 - An attempt log in the loop's state helps later iterations avoid repeating failed paths and helps reviewers follow the reasoning. ([[posts/hype-check-on-loop-engineering]])
 - "More context is not the same as a better map": the harness should give the agent semantic and structural navigation, not only more material. See [[concepts/repository-navigation]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - "Put the whole repository in the context window" is incomplete: capacity and discovery are different problems. ([[posts/writing-code-coding-agents-can-navigate]])
+- An Agent Skill can act as a router that loads only the references a task needs instead of the full library in every conversation; memory and a knowledge base serve different purposes. See [[concepts/agent-skill]]. ([[posts/ai-agent-3d-printing-creality-k2]])
 
 ## Tensions and open questions
 
@@ -23,3 +24,5 @@ The post does not define the term separately. It describes context as AGENTS.md,
 - [[concepts/repository-navigation]]
 - [[concepts/trajectory-observability]]
 - [[posts/writing-code-coding-agents-can-navigate]]
+- [[concepts/agent-skill]]
+- [[posts/ai-agent-3d-printing-creality-k2]]

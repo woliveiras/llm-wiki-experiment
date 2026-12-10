@@ -74,3 +74,4 @@ Loop engineering is a new name for a practice that matured through agentic loops
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — shares the sandbox and scoped-credential boundaries. (maintainer link; neither post links the other)
 - [[posts/why-git-worktrees-matter-coding-agents]] — narrows this post's worktree boundary: a worktree isolates source state, not execution, and a branch alone is not a separate directory. (maintainer link; neither post links the other)
 - [[posts/coding-agent-execution-boundaries]] — splits this post's three safety boundaries into six and separates coordination from containment. (maintainer link; neither post links the other)
+- [[posts/ai-agent-3d-printing-creality-k2]] — builds one Agent Skill end to end, for 3D printing rather than coding. (maintainer link; neither post links the other)
