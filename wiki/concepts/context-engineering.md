@@ -9,6 +9,7 @@ The post does not define the term separately. It describes context as AGENTS.md,
 - Without context, the agent improvises. With too much, it drowns. ([[posts/hype-check-on-loop-engineering]])
 - Context engineering becomes part of loop engineering because every iteration has a cost. ([[posts/hype-check-on-loop-engineering]])
 - An attempt log in the loop's state helps later iterations avoid repeating failed paths and helps reviewers follow the reasoning. ([[posts/hype-check-on-loop-engineering]])
+- "More context is not the same as a better map": the harness should give the agent semantic and structural navigation, not only more material. See [[concepts/repository-navigation]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 
 ## Tensions and open questions
 
@@ -18,3 +19,5 @@ The post does not define the term separately. It describes context as AGENTS.md,
 
 - [[concepts/agent-harness]]
 - [[concepts/loop-engineering]]
+- [[concepts/repository-navigation]]
+- [[concepts/trajectory-observability]]

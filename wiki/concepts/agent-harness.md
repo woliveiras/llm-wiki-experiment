@@ -4,15 +4,25 @@ An agent harness is the operating context that makes a coding agent useful insid
 
 The environment around an agent in a real project: repo instructions, coding conventions, test commands, permissions, skills, MCP servers, hooks, and review rules. It cuts repeated explanation and makes good behavior more likely across sessions. ([[posts/hype-check-on-loop-engineering]])
 
+[[posts/how-to-build-a-reliable-coding-agent-harness]] defines a coding-agent harness as the execution and verification system surrounding the model: it prepares the repository, builds context, provides navigation tools, manages permissions and workflow, runs checks, collects evidence, retries failures, and decides what counts as complete. A system prompt, framework, test runner, MCP server, or instruction file may be part of it, but none is the whole harness. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+
 ## What the blog says
 
 - The author's own harness includes project instructions, AGENTS.md, skills, hooks, custom agents, commands, review checklists, and verification steps. ([[posts/hype-check-on-loop-engineering]])
 - A harness teaches an agent how to work in a repository. A loop decides when and why to invoke that harness. ([[posts/hype-check-on-loop-engineering]])
 - When a loop fails the same way repeatedly, the fix is usually a better harness, a smaller task boundary, a stronger verifier, or a clearer stop condition, not a better model. ([[posts/hype-check-on-loop-engineering]])
 
+- The model is one component; the harness determines what it can see and do and which evidence it must produce. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- A reliable harness must optimize the repository for agent navigation and move most verification from natural-language instructions into executable, independent, and measurable mechanisms. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Five responsibilities: maps, controls, oracles, evidence, and evolution. See [[concepts/repository-navigation]], [[concepts/executable-controls]], [[concepts/independent-test-oracle]], [[concepts/trajectory-observability]], [[concepts/structural-erosion]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- The proposed reference architecture runs from task normalization and risk classification through semantic localization, structural impact mapping, independent oracle construction, implementation, deterministic gates, independent evaluation, human review, an evidence manifest, and longitudinal evaluation. The post says no study evaluated it as a whole. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- The harness itself should be measured with ablations; see [[concepts/harness-evaluation]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+
 ## Tensions and open questions
 
 > Maintainer note: the post puts context (AGENTS.md, docs, logs, prior attempts) under "the harness" in its loop anatomy, which overlaps with [[concepts/context-engineering]]. It does not separate the two.
+
+> Maintainer note: the two posts frame the harness differently. [[posts/hype-check-on-loop-engineering]] treats it as operating context (instructions, skills, hooks) that a loop invokes, and lists verification steps as one ingredient. [[posts/how-to-build-a-reliable-coding-agent-harness]] makes verification, workflow control, and completion decisions central, which covers ground the hype check assigns to the loop (verifiers, stop decisions). The definitions overlap but are not identical, and neither post references the other.
 
 ## Related
 
@@ -24,3 +34,11 @@ The environment around an agent in a real project: repo instructions, coding con
 - [[sources/openai-codex-agent-skills]]
 - [[sources/openai-codex-hooks]]
 - [[sources/claude-code-hooks-guide]]
+- [[posts/how-to-build-a-reliable-coding-agent-harness]]
+- [[concepts/repository-navigation]]
+- [[concepts/executable-controls]]
+- [[concepts/independent-test-oracle]]
+- [[concepts/trajectory-observability]]
+- [[concepts/structural-erosion]]
+- [[concepts/harness-evaluation]]
+- [[concepts/proportional-verification]]

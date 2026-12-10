@@ -7,6 +7,7 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 ## What the blog says
 
 - Goal mode, skills, and hooks appear among the practices loop engineering matured through. The post names these features generically and does not attribute them to one product in the body. ([[posts/hype-check-on-loop-engineering]])
+- Named alongside Claude, Pi, and OpenCode as systems that add internal architecture and failure modes, while the harness determines what they can see and do. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 
 ## Version-specific claims
 
@@ -22,3 +23,4 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - [[sources/openai-codex-agent-skills]]
 - [[sources/openai-codex-hooks]]
 - [[sources/openai-codex-sandbox]]
+- [[posts/how-to-build-a-reliable-coding-agent-harness]]

@@ -1,0 +1,32 @@
+Harness evaluation treats the agent harness as a software system whose components must justify their cost through controlled, repeated measurement.
+
+## Definition
+
+A harness should not accumulate prompts, agents, tools, and gates without measurement. Each component should justify its cost through controlled evaluation. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+
+## What the blog says
+
+- Use ablations: start with a baseline model and standard repository tools, then add semantic localization, structural mapping, independent oracles, deterministic gates, evaluation, and review one step at a time. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Measure correctness, navigation, oracle strength, exercise, efficiency, evolution, and operational reliability, not pass rate alone. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Stratify by dependency type, change topology, risk category, and single-patch vs long-horizon work. Include calibration tasks where a mechanism should have little effect; improvement there may indicate prompt overhead, benchmark artifacts, or noise. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Agentic coding used about 1,000 times more tokens than code reasoning and chat per the cited abstract (the body reports about 3,500x and 1,200x against two baselines). Runs on the same task differed by up to 30 times. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- More tokens did not reliably improve accuracy, which peaked at intermediate cost. Models predicted their own consumption poorly (best Pearson correlation 0.39). ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- In the cleanliness study, the most expensive of ten repeated runs typically used about 2.5 times the input tokens of the cheapest. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Evaluate repeated runs, report distributions, pair comparisons by task, report cost with correctness, and define outlier handling in advance. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Tokens are a resource measure, not money; financial cost also depends on pricing, caching, model, queueing, and infrastructure. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+
+## Tensions and open questions
+
+- The post's reference architecture has not been validated as a complete system; its tools and gates can add regressions, latency, and false positives. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+
+> Maintainer note: [[concepts/loop-metrics]] from [[posts/hype-check-on-loop-engineering]] measures whether a loop is worth running (completion rate, halt quality, cost per task, review burden). This post's metrics target the harness and add navigation, oracle strength, and variance. Both include cost per outcome; neither post references the other.
+
+## Related
+
+- [[concepts/loop-metrics]]
+- [[concepts/agent-harness]]
+- [[concepts/trajectory-observability]]
+- [[concepts/structural-erosion]]
+- [[concepts/repository-navigation]]
+- [[sources/bai-ai-agents-spend-money]]
+- [[sources/trivedi-code-cleanliness]]

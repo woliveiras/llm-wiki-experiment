@@ -12,6 +12,9 @@ The maker changes the system. The checker reviews the output against the spec an
 - Independent checking matters because agents produce plausible explanations for incomplete work. Overconfidence stops loops too early, while misplaced optimism keeps them spending tokens. ([[posts/hype-check-on-loop-engineering]])
 - Without separate roles, a loop risks self-confirming review (see [[concepts/loop-failure-modes]]). ([[posts/hype-check-on-loop-engineering]])
 - When the same agent writes the implementation and its tests, it can reproduce the same wrong assumptions in both. ([[posts/your-code-looks-professional-can-you-explain-it]])
+- Implementation should be separated from its oracle: the test suite must contain information that did not originate from the implementation it judges. See [[concepts/independent-test-oracle]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- The reference architecture adds an independent evaluator after deterministic gates; because another agent may share the implementation model's biases, "independence is relative." ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Deterministic gates each produce an explicit, reproducible result, and human review follows risk. See [[concepts/proportional-verification]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 
 ## Tensions and open questions
 
@@ -19,9 +22,14 @@ The maker changes the system. The checker reviews the output against the spec an
 
 > Maintainer note: [[posts/your-code-looks-professional-can-you-explain-it]] makes a related point about tests sharing the implementation's blind spots, but it addresses a human reviewer's understanding, not loop roles.
 
+> Maintainer note: [[posts/how-to-build-a-reliable-coding-agent-harness]] supplies the strongest evidence in the wiki for separating roles (tests written after seeing faulty code catch fewer faults), but it does not use the maker/checker/verifier vocabulary. Its "independent evaluator" roughly matches the checker role, and its deterministic gates match the verifier.
+
 ## Related
 
 - [[concepts/subagent]]
 - [[concepts/loop-engineering]]
 - [[concepts/loop-failure-modes]]
 - [[concepts/illusion-of-sophistication]]
+- [[concepts/independent-test-oracle]]
+- [[concepts/proportional-verification]]
+- [[posts/how-to-build-a-reliable-coding-agent-harness]]

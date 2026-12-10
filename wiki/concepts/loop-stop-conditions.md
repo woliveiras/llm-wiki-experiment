@@ -23,3 +23,4 @@ The rules a loop evaluates each iteration to decide whether to continue. The pos
 - [[concepts/loop-engineering]]
 - [[concepts/loop-failure-modes]]
 - [[concepts/loop-metrics]]
+- [[concepts/executable-controls]]

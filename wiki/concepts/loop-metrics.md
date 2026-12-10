@@ -16,9 +16,12 @@ The post proposes six metrics: completion rate, halt quality, cost per completed
 
 > Maintainer note: the post links "moved the bottleneck" to a post on code review in the AI era (slug code-review-in-the-ai-era-we-need-to-change), which is not yet ingested.
 
+> Maintainer note: [[posts/how-to-build-a-reliable-coding-agent-harness]] proposes a broader metric set for evaluating harnesses (navigation, oracle strength, exercise, evolution, operational reliability) and stresses repeated runs and variance. See [[concepts/harness-evaluation]].
+
 ## Related
 
 - [[concepts/loop-engineering]]
 - [[concepts/comprehension-debt]]
 - [[concepts/loop-stop-conditions]]
 - [[concepts/loop-failure-modes]]
+- [[concepts/harness-evaluation]]

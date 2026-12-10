@@ -21,3 +21,4 @@ Related wiki pages:
 
 - [[tools/codex]]
 - [[concepts/agent-harness]]
+- [[concepts/executable-controls]] (maintainer link: the harness post does not cite this source)

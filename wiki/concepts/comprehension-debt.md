@@ -28,3 +28,4 @@ Comprehension debt is the gap between what a team or developer understands about
 - [[sources/ahmad-comprehension-debt]]
 - [[sources/kruchten-technical-debt]]
 - [[sources/qiao-genai-code-comprehension-review]]
+- [[concepts/structural-erosion]]

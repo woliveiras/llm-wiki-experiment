@@ -19,6 +19,8 @@ The post names six: goal drift, verification theater, scope creep by iteration, 
 
 > Maintainer note: "verification theater" resembles the claim in [[posts/your-code-looks-professional-can-you-explain-it]] that tests can cover lines without protecting behavior. See [[concepts/illusion-of-sophistication]].
 
+> Maintainer note: [[posts/how-to-build-a-reliable-coding-agent-harness]] gives measured examples close to verification theater (a green suite accepting semantic variants, PRs whose changed lines no test executes) and to self-confirming review (tests written after the code inheriting its mistake). It does not use these failure-mode names. See [[concepts/independent-test-oracle]] and [[concepts/diff-coverage]].
+
 ## Related
 
 - [[concepts/loop-engineering]]
@@ -26,3 +28,6 @@ The post names six: goal drift, verification theater, scope creep by iteration, 
 - [[concepts/maker-checker-verifier]]
 - [[concepts/loop-metrics]]
 - [[concepts/illusion-of-sophistication]]
+- [[concepts/independent-test-oracle]]
+- [[concepts/diff-coverage]]
+- [[concepts/structural-erosion]]
