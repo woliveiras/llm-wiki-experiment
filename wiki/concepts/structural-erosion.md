@@ -23,6 +23,7 @@ SlopCodeBench, as the post describes it, defines structural erosion as complexit
 
 > Maintainer note: this is a code-level counterpart to [[concepts/comprehension-debt]] (the human-understanding side) and to "scope creep by iteration" in [[concepts/loop-failure-modes]]. The posts do not connect them.
 - Both posts state that no cited study shows how the per-task footprint effect of cleaner code compounds into long-horizon erosion in the same repositories. ([[posts/writing-code-coding-agents-can-navigate]])
+> Maintainer note: [[posts/turning-unknown-duplication-into-solid-architecture]] cautions that a raw duplication count is not a target: 168 clones remained by design. A duplication trajectory as proposed by the harness post would need to separate classified from unclassified clones to avoid rewarding abstraction for its own sake. This is my synthesis; neither post says it. See [[concepts/intentional-duplication]].
 
 ## Related
 
@@ -35,3 +36,5 @@ SlopCodeBench, as the post describes it, defines structural erosion as complexit
 - [[concepts/discoverable-boundary]]
 - [[concepts/smallest-coherent-change]]
 - [[posts/writing-code-coding-agents-can-navigate]]
+- [[concepts/intentional-duplication]]
+- [[posts/turning-unknown-duplication-into-solid-architecture]]

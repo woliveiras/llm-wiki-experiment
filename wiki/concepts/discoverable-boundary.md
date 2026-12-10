@@ -13,6 +13,7 @@ The post's rule: "Extract a boundary when it creates a discoverable concept, not
 - The harness post draws the same lesson from the same case studies: meaningful boundaries help, moving complexity without improving discoverability can add surface area. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Five questions replace a line-count threshold: does the unit own a recognizable behavior, would a task use words matching its name, can its contract be understood without reopening the origin, does it centralize or scatter related behavior, will callers need fewer facts or just more jumps? ([[posts/writing-code-coding-agents-can-navigate]])
 - A searchable name on a mixed or misleading responsibility is worse than a plain one: retrieval reaches the symbol, but its boundary must match the concept it advertises. ([[posts/writing-code-coding-agents-can-navigate]])
+- The clone-review post asks, before extracting a duplicated rule, whether the extraction reduces how many facts the caller needs to know, and rejects callback-heavy components that would replace duplication with coupling. See [[concepts/canonical-owner]]. ([[posts/turning-unknown-duplication-into-solid-architecture]])
 
 ## Tensions and open questions
 
@@ -21,6 +22,7 @@ The post's rule: "Extract a boundary when it creates a discoverable concept, not
 > Maintainer note: the harness post page reports that the multi-module tasks' pass rate fell 2.6 points; this post gives the token and revisit figures for the same split but not the pass-rate change. The two posts are consistent, but neither reports the full set alone.
 
 > Maintainer note: "discoverable-boundary" is a maintainer-chosen page name built from the post's wording.
+> Maintainer note: the clone-review post applies a close variant of this page's "fewer facts or just more jumps" question to deduplication, without referencing the navigable-code post. It adds a criterion this page lacks: shared code should have the same reason to change.
 
 ## Related
 
@@ -28,3 +30,6 @@ The post's rule: "Extract a boundary when it creates a discoverable concept, not
 - [[concepts/smallest-coherent-change]]
 - [[concepts/structural-erosion]]
 - [[sources/trivedi-code-cleanliness]]
+- [[concepts/canonical-owner]]
+- [[concepts/intentional-duplication]]
+- [[posts/turning-unknown-duplication-into-solid-architecture]]

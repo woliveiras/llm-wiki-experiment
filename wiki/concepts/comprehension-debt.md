@@ -13,6 +13,7 @@ Comprehension debt is the gap between what a team or developer understands about
 - It "trades future understanding for present speed". Polish conceals the debt instead of removing it. ([[posts/your-code-looks-professional-can-you-explain-it]])
 - The post applies the concept to individuals and offers five questions and a scale of command to find it; see [[concepts/comprehension-test]]. ([[posts/your-code-looks-professional-can-you-explain-it]])
 - Ahmad's 2026 study relies on student reflective diaries, so the post uses the concept as a practical diagnostic, not a validated professional measure. ([[posts/your-code-looks-professional-can-you-explain-it]])
+- The clone-review post repeats that "we can produce code faster than we can understand it," linking the not-yet-ingested code-review post, and uses a versioned inventory and small commits to leave evidence for each decision. ([[posts/turning-unknown-duplication-into-solid-architecture]])
 
 ## Tensions and open questions
 
@@ -29,3 +30,4 @@ Comprehension debt is the gap between what a team or developer understands about
 - [[sources/kruchten-technical-debt]]
 - [[sources/qiao-genai-code-comprehension-review]]
 - [[concepts/structural-erosion]]
+- [[posts/turning-unknown-duplication-into-solid-architecture]]

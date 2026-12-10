@@ -17,6 +17,7 @@ The post's oracle requirement: "the test suite must contain information that did
 - The implementation agent can see public criteria and tests but "should not control everything that judges it." ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - An independent evaluator agent may share the implementation model's biases, so independence is relative. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - A navigability reviewer agent may share the implementation agent's blind spots, so it is not an independent oracle by default; it is useful because it asks a different question and demands concrete locations. ([[posts/writing-code-coding-agents-can-navigate]])
+- In a deduplication setting, the clone-review post wrote the expected behavior as a test before choosing which copy became canonical; it failed against the package that looked like the owner, which had fallen behind the web version. Its process calls this a discriminating test. ([[posts/turning-unknown-duplication-into-solid-architecture]])
 
 ## Tensions and open questions
 
@@ -36,3 +37,5 @@ The post's oracle requirement: "the test suite must contain information that did
 - [[sources/konstantinou-coding-before-testing]]
 - [[sources/li-sting-mutation-regression-suites]]
 - [[posts/writing-code-coding-agents-can-navigate]]
+- [[concepts/canonical-owner]]
+- [[posts/turning-unknown-duplication-into-solid-architecture]]

@@ -1,4 +1,4 @@
-pnpm is a JavaScript package manager used in the execution-boundaries post's example commands and as its supply-chain example.
+pnpm is a JavaScript package manager used in the execution-boundaries post's example commands and supply-chain example, and in the clone-review post to run jscpd via `pnpm dlx`.
 
 ## What it is
 
@@ -10,10 +10,12 @@ The post's example project runs `pnpm install`, `pnpm dev`, `pnpm db:migrate`, a
 - Installation does not universally execute every dependency lifecycle script, but project hooks and approved builds can, and later build or test commands run downloaded code anyway. ([[posts/coding-agent-execution-boundaries]])
 - Installation is both a state-management operation and a software-trust decision. ([[posts/coding-agent-execution-boundaries]])
 - Shared writable package caches trade warm-start speed for a larger trust boundary and cross-task state. ([[posts/coding-agent-execution-boundaries]])
+- The clone-review post runs jscpd through `pnpm dlx jscpd@5` and checks the resolved version with `pnpm dlx jscpd@5 --version` before analysis. See [[tools/jscpd]]. ([[posts/turning-unknown-duplication-into-solid-architecture]])
 
 ## Version-specific claims
 
 - "Current pnpm behavior" controls dependency builds according to version and configuration, as of around 2026-08-15; no pnpm version is given. ([[posts/coding-agent-execution-boundaries]])
+- The clone-review post (2026-08-31) reports that `jscpd@5` resolved to `5.1.0` through `pnpm dlx`; no pnpm version is given. ([[posts/turning-unknown-duplication-into-solid-architecture]])
 
 ## Related
 
@@ -23,3 +25,6 @@ The post's example project runs `pnpm install`, `pnpm dev`, `pnpm db:migrate`, a
 - [[sources/pnpm-build-settings]]
 - [[sources/pnpm-git-worktrees]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[tools/jscpd]]
+- [[sources/pnpm-dlx-docs]]
+- [[posts/turning-unknown-duplication-into-solid-architecture]]

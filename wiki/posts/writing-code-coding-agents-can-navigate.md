@@ -51,3 +51,6 @@ A repository is an interface a coding agent has to navigate, and clear names, me
 
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — linked three times as the companion article on the system around the model, including harness-level impact analysis. ([[posts/writing-code-coding-agents-can-navigate]])
 - [[posts/why-git-worktrees-matter-coding-agents]] — links this post as the article on how agents search for symbols; this post does not link back. ([[posts/why-git-worktrees-matter-coding-agents]])
+- [[posts/turning-unknown-duplication-into-solid-architecture]] — not linked either way; it applies a near-identical "fewer facts for the caller" question to deduplication. ([[posts/turning-unknown-duplication-into-solid-architecture]])
+
+> Maintainer note: this related-post link is maintainer-made.

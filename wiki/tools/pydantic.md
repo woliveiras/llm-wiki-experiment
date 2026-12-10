@@ -19,3 +19,4 @@ The post's mental model: Pydantic "handles validation and serialization of the d
 
 - [[tools/fastapi]]
 - [[sources/pydantic-docs]]
+- [[tools/zod]]
