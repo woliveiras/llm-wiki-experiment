@@ -51,5 +51,6 @@ AI agents can produce the visible signs of engineering maturity (layers, passing
 
 - [[posts/hype-check-on-loop-engineering]]. Lists comprehension debt as one of six proposed loop metrics, and the same AI-engineering practice question applies. The post does not cite this post.
 - The post links to `/posts/code-review-in-the-ai-era-we-need-to-change/` as its team-level counterpart. That post is not in the wiki and was not ingested.
+- [[posts/how-to-build-a-reliable-coding-agent-harness]]. Links to this post for the gap between polished code and real understanding. Its point that tests can match the implementation rather than the requirement is the verification side of the same concern.
 
 > Maintainer note: The overlap with [[concepts/loop-failure-modes]] (verification theater) is close. This post's point that tests can confirm implementation rather than requirements is the same concern, stated for a single developer.

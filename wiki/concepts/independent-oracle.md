@@ -1,0 +1,33 @@
+An independent oracle is a test, property, or evaluator that can contradict an implementation because it carries information that did not come from that implementation.
+
+## Definition
+
+The post's oracle requirement: a test suite needs information that did not originate from the implementation it judges. The implementation agent can see public criteria and tests, but should not control everything that judges it. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+
+## What the blog says
+
+- Test-writing frequency is not a correctness metric. Claude Opus 4.5 wrote test artifacts in 83.0% of SWE-bench Verified tasks and resolved 74.4%; GPT-5.2 wrote tests in 0.6% and resolved 71.8%. ([[posts/how-to-build-a-reliable-coding-agent-harness]], [[sources/chen-agent-generated-tests-2026]])
+- Paired interventions changed cost more than success. Encouraging GPT-5.2 to write tests kept its resolved rate at 71.8% while input tokens rose 9.0%. Discouraging Kimi K2 Thinking from writing tests cut input tokens 49.0% and its resolved rate fell 2.6 points. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Tests written from the task description detect more faults. Specification-only tests detected about 25% of selected faulty implementations, versus about 14% for tests written after exposure to faulty code. Providing both task and code cut fault detection by 13.2% on average. ([[posts/how-to-build-a-reliable-coding-agent-harness]], [[sources/konstantinou-coding-before-testing-2026]])
+- Generating tests in a fresh interaction before coding improved fault detection by 7.9% to 17.7%, depending on the model. Summarization, Chain-of-Thought, and Chain-of-Verification did not remove the gap. ([[posts/how-to-build-a-reliable-coding-agent-harness]], [[sources/konstantinou-coding-before-testing-2026]])
+- Line coverage did not explain the difference. Several configurations reached about 95% to 99% line coverage with very different fault-detection rates. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- The changed code may not run at all. Of 4,387 agent PRs that modified code under test, 50.4% contained no test changes. Agent-added tests increased diff coverage in 35.9% of the Java cases and 22.5% of the Python cases. ([[posts/how-to-build-a-reliable-coding-agent-harness]], [[sources/dipongkor-agentic-pr-coverage-2026]])
+- Coverage shows unexecuted changes, not wrong expectations. The post suggests changed-code and branch coverage, explicit error scenarios, and integration validation where unit tests cannot reach a boundary. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Protect independent tests from the implementation agent. Acceptance criteria should exist before implementation, and held-out scenarios should be preserved. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+
+## Tensions and open questions
+
+> Maintainer note: The fresh-context result comes from controlled Python benchmarks (HumanEval+, MBPP, BigCodeBench) with researcher-selected faulty implementations. The post says its effect sizes should not be generalized to every repository.
+
+> Maintainer note: The post says independence is relative. Another agent may share the implementation model's biases, and the post does not say when independent checking is required rather than optional. Compare [[concepts/maker-checker-verifier]].
+
+> Maintainer note: The test-writing study measured test volume in a lightweight agent environment, not in a production harness. The post says it does not show that tests are useless.
+
+## Related
+
+- [[concepts/mutation-testing]]
+- [[concepts/proportional-verification]]
+- [[concepts/maker-checker-verifier]]
+- [[concepts/executable-controls]]
+- [[concepts/loop-failure-modes]]
+- [[posts/how-to-build-a-reliable-coding-agent-harness]]

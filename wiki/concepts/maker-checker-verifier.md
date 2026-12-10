@@ -17,14 +17,20 @@ All three are defined as roles, not as specific agents. ([[posts/hype-check-on-l
 - The maker should not grade its own work. Self-review before handoff is allowed, but the loop should not rely only on the same agent's confidence. ([[posts/hype-check-on-loop-engineering]])
 - Agents are good at producing plausible explanations for incomplete work, so independent checking matters. ([[posts/hype-check-on-loop-engineering]])
 - In the failing-test example, the verifier runs the targeted test, then the related file, then the wider package tests. The checker compares the diff to the original failure. ([[posts/hype-check-on-loop-engineering]])
+- The verifier's evidence should not come only from the implementation's own context. The implementation agent can see public criteria and tests, but should not control everything that judges it. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 
 ## Tensions and open questions
 
 > Maintainer note: The post says a checker may be "another agent with a different prompt" and also a human. It does not say when independent checking is required versus optional.
+
+> Maintainer note: The reliable-harness post says independence is relative. Another agent may share the implementation model's biases, which weakens the checker role when both are the same model family. Its evidence is about tests, not reviewers. See [[concepts/independent-oracle]].
 
 ## Related
 
 - [[concepts/subagents]]
 - [[concepts/loop-failure-modes]]
 - [[concepts/loop-engineering]]
+- [[concepts/independent-oracle]]
+- [[concepts/proportional-verification]]
 - [[posts/hype-check-on-loop-engineering]]
+- [[posts/how-to-build-a-reliable-coding-agent-harness]]
