@@ -21,6 +21,7 @@ A permission profile describes what a process may access: workspace writes, extr
 
 ## Related
 
+- [[concepts/agent-harness]]
 - [[concepts/approval-policy]]
 - [[concepts/process-sandbox]]
 - [[concepts/execution-boundary]]

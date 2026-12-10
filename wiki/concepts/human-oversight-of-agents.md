@@ -13,6 +13,9 @@ The arrangements by which people check, approve, interrupt, or redirect agent wo
 - Start from the decision to be made, then ask which evidence would be convincing for that claim ([[posts/human-approval-agent-workflows-evidence]]).
 - Full cost includes configuring permissions, reviewing plans, investigating failures, and recovery; fewer requests may just move effort to after release ([[posts/human-approval-agent-workflows-evidence]]).
 - Suggested team measures: active work time, unnoticed errors, rework, recovery ability ([[posts/human-approval-agent-workflows-evidence]]).
+- When buying a tool, review, rework, and validation time belong in the cost; the time an agent saves can move to the person reviewing it ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
+- A successful interaction, a completed pull request, and a change that remains safe in production are different outcomes ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
+- For high-risk work, prioritize permission scope and recovery requirements over monthly price ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 
 ## Tensions and open questions
 
@@ -30,3 +33,6 @@ The arrangements by which people check, approve, interrupt, or redirect agent wo
 - [[concepts/execution-authority-accountability]]
 - [[sources/park-2026-work-behind-delegation]]
 - [[posts/human-approval-agent-workflows-evidence]]
+- [[concepts/cost-per-accepted-task]]
+- [[concepts/coding-agent-pilot]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]

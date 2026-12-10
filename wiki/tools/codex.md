@@ -14,6 +14,8 @@ A coding agent that sandboxes the local commands it runs ([[posts/how-process-sa
 - The sandbox covers the launched command and inheriting descendants, not the editor, its terminal, long-running services, or local `stdio` MCP servers ([[posts/how-codex-sandboxes-local-commands]]).
 - Codex normally starts a configured MCP server as a separate process outside the shell sandbox; `codex sandbox` can launch it under an explicit profile ([[posts/how-codex-sandboxes-local-commands]]).
 - To debug, inspect the configuration Codex actually loaded ([[posts/how-codex-sandboxes-local-commands]]).
+- Offers CLI, IDE, app, cloud worktrees, sandboxing, skills, MCP, and subagents; useful for a measurable handoff with implementation in one environment and independent verification in another ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
+- API usage is a separate billing route from Codex plans ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 
 ## Version-specific claims
 
@@ -23,6 +25,7 @@ A coding agent that sandboxes the local commands it runs ([[posts/how-process-sa
 - Linux backend can route traffic through the Codex proxy and sets `no_new_privs` (2026-11-23) ([[posts/how-codex-sandboxes-local-commands]]).
 - Windows is transitioning from an earlier implementation to MXC on compatible devices (2026-11-23) ([[posts/how-codex-sandboxes-local-commands]]).
 - The post cites Codex CLI release 0.171.0 (2026-11-20) but ties no specific claim to it ([[posts/how-codex-sandboxes-local-commands]]).
+- As of 2026-11-25: Plus US$ 20; Pro US$ 100, US$ 200, or US$ 500 by usage route; Business from US$ 25 per seat (Standard) or US$ 125 (Premium), with annual equivalents ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 
 ## Related
 
@@ -39,3 +42,8 @@ A coding agent that sandboxes the local commands it runs ([[posts/how-process-sa
 - [[sources/openai-codex-cli-release-0-171-0]]
 - [[posts/how-codex-sandboxes-local-commands]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[concepts/agent-harness]]
+- [[concepts/cost-per-accepted-task]]
+- [[tools/claude-code]]
+- [[sources/openai-codex-pricing-docs]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]

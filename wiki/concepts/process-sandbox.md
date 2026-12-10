@@ -32,6 +32,7 @@ A sandbox does not move the process to another machine or replace its operating 
 - [[concepts/permission-profile]]
 - [[concepts/approval-policy]]
 - [[concepts/execution-boundary]]
+- [[concepts/agent-harness]]
 - [[tools/codex]]
 - [[tools/seatbelt]]
 - [[tools/bubblewrap]]

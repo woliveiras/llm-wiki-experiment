@@ -41,6 +41,7 @@ Counting how often a system asks a person for approval does not show whether tha
 
 ## Related posts
 
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — a later post that links here for the supervision problem and turns review and rework time into a cost per accepted task ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - [[posts/code-review-in-the-ai-era-we-need-to-change]] — the earlier post this one continues; it discussed risk-based reviews, specifications, and architecture documentation ([[posts/human-approval-agent-workflows-evidence]]).
 
 > Maintainer note: `code-review-in-the-ai-era-we-need-to-change` has not been ingested yet, so this link has no page. Its description here comes only from this post.

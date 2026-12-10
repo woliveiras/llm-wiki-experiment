@@ -46,6 +46,7 @@ A Codex sandbox is an execution boundary applied to a launched process and, when
 
 ## Related posts
 
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — links here from its Codex section on sandboxing ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] — linked inline for the host sandbox, Linux container, gVisor, and microVM comparisons ([[posts/how-codex-sandboxes-local-commands]]).
 
 > Maintainer note: The earlier post describes this one as running `cat` and a network probe under different profiles ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]). This post contains no such experiment; it uses a `pnpm test` scenario and conceptual examples instead. Either the post changed after the link was written or the description was inaccurate.
