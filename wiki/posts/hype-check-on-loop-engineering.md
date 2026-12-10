@@ -68,4 +68,5 @@ Loop engineering is a new name for a practice that matured through agentic loops
 
 ## Related posts
 
-- None ingested yet. The post links to code-review-in-the-ai-era-we-need-to-change (on review becoming the bottleneck) and to the Hands-on Coding Assistants book chapter on the spec-first workflow. ([[posts/hype-check-on-loop-engineering]])
+- [[posts/your-code-looks-professional-can-you-explain-it]] — develops comprehension debt at the individual level, with five questions to test it. (maintainer link; neither post links the other)
+- Not ingested: the post links to code-review-in-the-ai-era-we-need-to-change (on review becoming the bottleneck) and to the Hands-on Coding Assistants book chapter on the spec-first workflow. ([[posts/hype-check-on-loop-engineering]])

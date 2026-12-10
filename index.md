@@ -5,14 +5,21 @@ Catalog of every wiki page. Read this first.
 ## Posts
 
 - [[posts/hype-check-on-loop-engineering]] — A hype check (2026-06-14) that treats loop engineering as a real but evolutionary shift toward designing control systems around coding agents.
+- [[posts/your-code-looks-professional-can-you-explain-it]] — A post (2026-07-21) arguing AI-generated code can look mature while its author cannot explain it, with five questions to test your command of a system.
 
 ## Concepts
 
+- [[concepts/acceleration-and-exploration-modes]] — Acceleration and exploration are two modes of using a code-generating model, which differ in how easily the output is absorbed.
 - [[concepts/agent-harness]] — An agent harness is the operating context that makes a coding agent useful inside a specific repository.
 - [[concepts/agentic-workflow]] — An agentic workflow is a structured sequence of agent steps whose path is mostly known in advance.
+- [[concepts/architecture-decision-record]] — An architecture decision record is a short document that keeps the reasoning behind a design choice.
+- [[concepts/automation-bias]] — Automation bias is the tendency for automated or polished output to lower human scrutiny.
 - [[concepts/closed-and-open-loops]] — Closed loops have a constrained path and objective checks, while open loops explore a wider space and need human interpretation.
-- [[concepts/comprehension-debt]] — Comprehension debt is the risk created when code lands that nobody on the team can explain.
+- [[concepts/comprehension-debt]] — Comprehension debt is the gap between what a team or developer understands about code and what they need to understand to maintain and change it.
+- [[concepts/comprehension-test]] — The five-question check and seven-level scale of command for judging whether you understand a system.
 - [[concepts/context-engineering]] — Context engineering is choosing what information an agent receives on each step.
+- [[concepts/illusion-of-explanatory-depth]] — Believing you understand a mechanism in more depth than you do, until you try to explain it.
+- [[concepts/illusion-of-sophistication]] — Reading the signals of engineering maturity in AI-generated code as evidence that someone understands it.
 - [[concepts/least-privilege-credentials]] — Least-privilege credentials give an agent loop only the access its task needs.
 - [[concepts/loop-engineering]] — Loop engineering is designing the control system that drives a coding agent toward a goal, instead of prompting it turn by turn.
 - [[concepts/loop-failure-modes]] — Loop failure modes are the recurring ways agent loops go wrong.
@@ -27,17 +34,23 @@ Catalog of every wiki page. Read this first.
 
 ## Tools
 
-- [[tools/claude-code]] — Claude Code is Anthropic's coding agent, cited for goal mode, hooks, and sandboxing.
+- [[tools/claude-code]] — Claude Code is Anthropic's coding agent, cited for goal mode, hooks, and sandboxing, and mentioned as an agent a developer may depend on.
 - [[tools/codex]] — Codex is OpenAI's coding agent, cited for goal mode, skills, hooks, and sandboxing.
 - [[tools/geremmyas]] — Geremmyas is the author's GitHub repository where the post says its example loops will be published.
+- [[tools/github-copilot]] — GitHub Copilot is a code-generating assistant that several studies cited by the blog examine.
 
 ## Sources
 
+- [[sources/ahmad-comprehension-debt]] — Ahmad's 2026 arXiv paper on comprehension debt in GenAI-assisted software projects.
+- [[sources/al-madi-readability-copilot]] — Al Madi's 2022 ASE paper on readability and visual inspection of Copilot code.
 - [[sources/anthropic-claude-code-sandboxing]] — Anthropic engineering post from October 2025 on sandboxing Claude Code beyond permission prompts.
+- [[sources/barke-grounded-copilot]] — Barke et al.'s 2023 OOPSLA paper on how programmers interact with code-generating models.
 - [[sources/claude-code-goal]] — Anthropic's Claude Code documentation page on keeping Claude working toward a goal.
 - [[sources/claude-code-hooks-guide]] — Anthropic's Claude Code guide to automating actions with hooks.
+- [[sources/ferdowsi-live-programming]] — Ferdowsi et al.'s 2024 CHI paper on validating AI-generated code with live programming.
 - [[sources/firecrawl-loop-engineering]] — Firecrawl's June 2026 post asking whether to stop prompting agents and start designing loops.
 - [[sources/kilo-what-is-loop-engineering]] — Kilo's June 2026 article on loop engineering and AI feedback loops.
+- [[sources/kruchten-technical-debt]] — Kruchten et al.'s 2012 IEEE Software article on technical debt.
 - [[sources/mindstudio-what-is-loop-engineering]] — MindStudio's June 2026 explainer on loop engineering for AI coding agents.
 - [[sources/openai-codex-agent-skills]] — OpenAI Codex documentation page on Agent Skills.
 - [[sources/openai-codex-follow-a-goal]] — OpenAI Codex documentation page on following a goal.
@@ -47,7 +60,14 @@ Catalog of every wiki page. Read this first.
 - [[sources/osmani-loop-engineering]] — Addy Osmani's June 2026 post on loop engineering, cited by the blog's loop engineering hype check.
 - [[sources/owasp-top-10-agentic-2026]] — OWASP's Top 10 for Agentic Applications for 2026, listed as December 2025.
 - [[sources/owasp-top-10-llm]] — OWASP's Top 10 for Large Language Model Applications.
+- [[sources/perry-insecure-code-ai-assistants]] — Perry et al.'s 2023 CCS paper on insecure code written with AI assistants.
+- [[sources/qiao-genai-code-comprehension-review]] — Qiao et al.'s 2025 systematic review of GenAI assistants for code comprehension.
+- [[sources/risko-cognitive-offloading]] — Risko and Gilbert's 2016 article on cognitive offloading.
+- [[sources/rozenblit-illusion-of-explanatory-depth]] — Rozenblit and Keil's 2002 paper on the illusion of explanatory depth.
 - [[sources/shinn-reflexion]] — Reflexion paper by Shinn et al., listed as 2023, on language agents with verbal reinforcement learning.
+- [[sources/skitka-automation-bias]] — Skitka et al.'s 1999 paper on automation bias in decision-making.
+- [[sources/tang-validating-llm-code-eye-tracking]] — Tang et al.'s 2024 VL/HCC eye-tracking study of validating LLM-generated code.
+- [[sources/vaithilingam-expectation-vs-experience]] — Vaithilingam et al.'s 2022 CHI EA paper on the usability of LLM code generation tools.
 - [[sources/willison-designing-agentic-loops]] — Simon Willison's September 2025 post on designing agentic loops.
 - [[sources/yao-react]] — ReAct paper by Yao et al., listed as 2022, on combining reasoning and acting in language models.
 - [[sources/zhou-language-agent-tree-search]] — Language Agent Tree Search paper by Zhou et al., listed as 2023.

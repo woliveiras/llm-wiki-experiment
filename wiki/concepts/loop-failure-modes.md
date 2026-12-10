@@ -17,7 +17,7 @@ The post names six: goal drift, verification theater, scope creep by iteration, 
 
 ## Tensions and open questions
 
-None recorded yet.
+> Maintainer note: "verification theater" resembles the claim in [[posts/your-code-looks-professional-can-you-explain-it]] that tests can cover lines without protecting behavior. See [[concepts/illusion-of-sophistication]].
 
 ## Related
 
@@ -25,3 +25,4 @@ None recorded yet.
 - [[concepts/loop-stop-conditions]]
 - [[concepts/maker-checker-verifier]]
 - [[concepts/loop-metrics]]
+- [[concepts/illusion-of-sophistication]]

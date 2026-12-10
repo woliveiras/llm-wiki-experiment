@@ -11,13 +11,17 @@ The maker changes the system. The checker reviews the output against the spec an
 - Strong loops run deterministic checks first and judgment checks second. ([[posts/hype-check-on-loop-engineering]])
 - Independent checking matters because agents produce plausible explanations for incomplete work. Overconfidence stops loops too early, while misplaced optimism keeps them spending tokens. ([[posts/hype-check-on-loop-engineering]])
 - Without separate roles, a loop risks self-confirming review (see [[concepts/loop-failure-modes]]). ([[posts/hype-check-on-loop-engineering]])
+- When the same agent writes the implementation and its tests, it can reproduce the same wrong assumptions in both. ([[posts/your-code-looks-professional-can-you-explain-it]])
 
 ## Tensions and open questions
 
 > Maintainer note: the post calls an AI reviewer that checks a diff against a spec a "judgment-based" verifier, but it also names that job as the checker role. The line between a judgment verifier and a checker is blurry in the post.
+
+> Maintainer note: [[posts/your-code-looks-professional-can-you-explain-it]] makes a related point about tests sharing the implementation's blind spots, but it addresses a human reviewer's understanding, not loop roles.
 
 ## Related
 
 - [[concepts/subagent]]
 - [[concepts/loop-engineering]]
 - [[concepts/loop-failure-modes]]
+- [[concepts/illusion-of-sophistication]]
