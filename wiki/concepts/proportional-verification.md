@@ -11,6 +11,8 @@ A green suite shows the patch passed existing checks; a reliable harness also as
 - A practical classification might use routine, significant, and critical levels, based on architectural reach, data and security risk, external contracts, migrations, reversibility, observability, and blast radius. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - In the reference architecture, task normalization assigns a risk class that selects the gates. Human review follows risk, especially for architecture, security, privacy, migrations, financial behavior, legal constraints, irreversible operations, and public APIs. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Every layer adds latency, cost, false positives, and maintenance, so enforcement should stay proportional to risk. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- The evidence post found no study directly comparing per-action approval with risk-based escalation on real software tasks; escalation's value depends on what identifies an exception. See [[concepts/human-oversight-strategies]]. ([[posts/human-approval-agent-workflows-evidence]])
+- "The right evidence depends on the claim we need to verify": a concurrent-request test, code inspection, or observing the system. ([[posts/human-approval-agent-workflows-evidence]])
 
 ## Tensions and open questions
 
@@ -23,3 +25,5 @@ A green suite shows the patch passed existing checks; a reliable harness also as
 - [[concepts/executable-controls]]
 - [[concepts/maker-checker-verifier]]
 - [[concepts/harness-evaluation]]
+- [[concepts/human-oversight-strategies]]
+- [[posts/human-approval-agent-workflows-evidence]]

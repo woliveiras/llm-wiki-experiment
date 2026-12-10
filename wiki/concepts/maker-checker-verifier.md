@@ -16,6 +16,7 @@ The maker changes the system. The checker reviews the output against the spec an
 - The reference architecture adds an independent evaluator after deterministic gates; because another agent may share the implementation model's biases, "independence is relative." ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Deterministic gates each produce an explicit, reproducible result, and human review follows risk. See [[concepts/proportional-verification]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - A focused navigability review pass (vocabulary, hidden dependencies, extraction value, scattering, wiring comments) runs separately from correctness review and must report exact files and symbols or say no issue exists. ([[posts/writing-code-coding-agents-can-navigate]])
+- In the hypothetical double-charge example, an agent fix that passes CI and gets another agent's approval still does not show the fix is safe; the evidence (does the test reproduce concurrent requests?) is the question. ([[posts/human-approval-agent-workflows-evidence]])
 
 ## Tensions and open questions
 
@@ -36,3 +37,4 @@ The maker changes the system. The checker reviews the output against the spec an
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
 - [[concepts/smallest-coherent-change]]
 - [[posts/writing-code-coding-agents-can-navigate]]
+- [[posts/human-approval-agent-workflows-evidence]]

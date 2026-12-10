@@ -12,6 +12,7 @@ Progressive rollout starts an agent automation in report-only mode and grants ea
 - When a stop condition appears, return to report-only mode while the team reviews it. See [[concepts/loop-stop-conditions]]. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - Keep the workflow repository-local during the pilot; extract a reusable workflow only after two repositories share a stable contract. Do not build a central agent platform before repository-local automation proves useful. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - If symbolication is broken, ownership is ambiguous, or no non-personal read-only credential exists, fix those foundations before adding an agent. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- When a fix is correct but a failure would affect many people, the human decision may be about a gradual rollout rather than the code; release conditions, rollout scope, rollback, and failure detection are a pre-release intervention point. See [[concepts/intervention-points]]. ([[posts/human-approval-agent-workflows-evidence]])
 
 ## Tensions and open questions
 
@@ -26,3 +27,5 @@ Progressive rollout starts an agent automation in report-only mode and grants ea
 - [[concepts/control-and-execution-planes]]
 - [[concepts/deterministic-selection]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[concepts/intervention-points]]
+- [[posts/human-approval-agent-workflows-evidence]]

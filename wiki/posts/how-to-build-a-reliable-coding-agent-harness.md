@@ -63,3 +63,4 @@ Reliability depends on the system around the model, not the model alone. A relia
 - [[posts/why-git-worktrees-matter-coding-agents]] — links this post as the detailed harness model and places worktrees inside the harness; this post does not link back. ([[posts/why-git-worktrees-matter-coding-agents]])
 - [[posts/coding-agent-execution-boundaries]] — links this post as the description of the coding-agent harness and places execution isolation inside it; this post does not link back. ([[posts/coding-agent-execution-boundaries]])
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]] — says instructions do not enforce permissions and keeps selection policy in tested code. (maintainer link; neither post links the other)
+- [[posts/human-approval-agent-workflows-evidence]] — looks for evidence behind risk-based human review and finds no direct comparison on software tasks. (maintainer link; neither post links the other)

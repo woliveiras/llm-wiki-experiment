@@ -53,3 +53,4 @@ AI-assisted programming weakens the old correlation between building a sophistic
 - [[posts/hype-check-on-loop-engineering]] — also treats comprehension debt, there as a loop metric. ([[posts/your-code-looks-professional-can-you-explain-it]])
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — links back to this post as its counterpart on polished code vs understanding. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Not ingested: code-review-in-the-ai-era-we-need-to-change, linked as the team-level counterpart. ([[posts/your-code-looks-professional-can-you-explain-it]])
+- [[posts/human-approval-agent-workflows-evidence]] — cites a habituation study of agent-PR reviewers, close to this post's automation-bias point. (maintainer link; neither post links the other)

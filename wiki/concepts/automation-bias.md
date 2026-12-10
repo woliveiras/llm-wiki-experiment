@@ -14,8 +14,12 @@ The post calls it an "established pattern": polished output can lower scrutiny w
 
 > Maintainer note: the post does not link Skitka et al. next to the term; I infer [[sources/skitka-automation-bias]] supports it. Which paper backs the eye-tracking claim is also ambiguous (see [[sources/al-madi-readability-copilot]] and [[sources/tang-validating-llm-code-eye-tracking]]).
 
+> Maintainer note: [[posts/human-approval-agent-workflows-evidence]] cites a study of rising approval and falling comments among repeat reviewers of agent PRs, read as habituation. It does not use the term automation bias; see [[concepts/approval-habituation]].
+
 ## Related
 
 - [[concepts/illusion-of-sophistication]]
 - [[sources/skitka-automation-bias]]
 - [[sources/perry-insecure-code-ai-assistants]]
+- [[concepts/approval-habituation]]
+- [[posts/human-approval-agent-workflows-evidence]]

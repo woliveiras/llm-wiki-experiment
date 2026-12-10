@@ -14,6 +14,7 @@ The rules a loop evaluates each iteration to decide whether to continue. The pos
 - Most loop failures are mundane, not dramatic. ([[posts/hype-check-on-loop-engineering]])
 - The Sentry triage pilot pauses or returns to report-only mode if a secret or personal data leaks, more than one PR appears per repository per cycle, precision stays below 50%, investigations lack evidence, over half the PRs need substantial rewrites, review exceeds a manual fix, branch protection must be weakened, preview APIs churn, or cost exceeds budget. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - It fails closed: if Sentry, selection, authentication, or deduplication fails, no task is created and no agent starts. Its budgets include one run, one Copilot session, and one draft PR per repository per week, plus timeouts and cooldowns. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- Proposed agent interrupt criteria: a change in scope, access to data outside the task, a request for more permission, or inability to verify an important condition; offered for teams to evaluate, not as a demonstrated checklist. See [[concepts/intervention-points]]. ([[posts/human-approval-agent-workflows-evidence]])
 
 ## Tensions and open questions
 
@@ -30,3 +31,5 @@ The rules a loop evaluates each iteration to decide whether to continue. The pos
 - [[concepts/executable-controls]]
 - [[concepts/progressive-rollout]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[concepts/intervention-points]]
+- [[posts/human-approval-agent-workflows-evidence]]

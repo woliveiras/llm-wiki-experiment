@@ -10,6 +10,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — An evidence review (2026-08-09) arguing companies unbundle AI coding subscriptions into internal agents, gateways, routing, and governance, owning control before frontier inference.
 - [[posts/how-early-bubble-warnings-ai-2026]] — An analysis (2026-09-10) comparing historical bubble-warning lead times with the AI investment boom, arguing a warning's mechanism matters more than its age.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — A research synthesis (2026-08-04) proposing a coding-agent harness architecture built on navigation maps, executable controls, independent oracles, telemetry, and longitudinal evaluation.
+- [[posts/human-approval-agent-workflows-evidence]] — An evidence review (2026-10-22) of studies on per-action approval, risk-based escalation, and reviewer habituation, arguing oversight should start from the decision and its evidence.
 - [[posts/hype-check-on-loop-engineering]] — A hype check (2026-06-14) that treats loop engineering as a real but evolutionary shift toward designing control systems around coding agents.
 - [[posts/turning-unknown-duplication-into-solid-architecture]] — A case study (2026-08-31) on reviewing 636 jscpd clones in a monorepo, giving shared rules canonical owners, and justifying the 168 that remain.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — A guided tour (2026-07-23) of the layers behind `uv run fastapi dev`: uv, the FastAPI CLI, Uvicorn, ASGI, and auto-reload.
@@ -27,6 +28,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/ai-bubble-indicators]] — Signals the bubble post's author watches instead of predictions, plus the AI-revenue measurement problem.
 - [[concepts/ai-bust-outcomes]] — Four distinct endings collapsed into "the AI bubble bursting," from soft diffusion to systemic crisis.
 - [[concepts/ai-infrastructure-overinvestment]] — The risk that AI capacity is built or financed faster than future cash flows can repay, even if demand is real.
+- [[concepts/approval-habituation]] — Repeated exposure to an approval process may lower attention per decision; read from rising approval and falling comments among agent-PR reviewers.
 - [[concepts/approval-policy]] — An approval policy decides which agent operations need consent; it is a decision boundary, separate from the sandbox.
 - [[concepts/architecture-decision-record]] — An architecture decision record is a short document that keeps the reasoning behind a design choice.
 - [[concepts/asgi]] — ASGI is the contract that defines how a Python server and a web application talk to each other.
@@ -51,9 +53,11 @@ Catalog of every wiki page. Read this first.
 - [[concepts/diff-coverage]] — Diff coverage measures whether tests execute the lines a patch changed; it reveals unexercised changes but cannot judge assertions.
 - [[concepts/discoverable-boundary]] — A discoverable boundary is an extracted unit that owns a searchable concept, not a split made only to shorten code.
 - [[concepts/executable-controls]] — Executable controls enforce critical workflow steps through the harness instead of relying on written instructions.
+- [[concepts/execution-authority-accountability]] — Three parts of responsibility in agent workflows: who performs, who can decide or interrupt, and who answers for consequences.
 - [[concepts/gpu-economic-life]] — How long an accelerator earns its cost, which can end well before the hardware stops working.
 - [[concepts/harness-evaluation]] — Harness evaluation measures each harness component with ablations, stratified metrics, and repeated runs.
 - [[concepts/hidden-dependency]] — A hidden dependency is a structural relationship a change must follow that shares no vocabulary with the task (the Navigation Paradox).
+- [[concepts/human-oversight-strategies]] — Approval for every action, risk-based escalation, plan approval, and user-authored rules, and what studies show about each.
 - [[concepts/illusion-of-explanatory-depth]] — Believing you understand a mechanism in more depth than you do, until you try to explain it.
 - [[concepts/illusion-of-sophistication]] — Reading the signals of engineering maturity in AI-generated code as evidence that someone understands it.
 - [[concepts/import-string]] — An import string such as `main:app` tells an ASGI server which module and object to load.
@@ -63,6 +67,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/intentional-duplication]] — Intentional duplication is similar code left in place with a recorded reason; one of four clone-review outcomes.
 - [[concepts/internal-ai-gateway]] — An internal AI gateway is one model-neutral endpoint that centralizes credentials, policy, and cost attribution between tools and model backends.
 - [[concepts/internal-coding-agent-platform]] — An internal coding-agent platform is the ten-layer stack a company operates around coding agents, from client to versioned configuration.
+- [[concepts/intervention-points]] — Five workflow points (before implementation through after release) where a developer decision can change an agent outcome.
 - [[concepts/isolation-boundaries]] — The layered model (branch, worktree, container or VM, service resources, permissions) for giving an agent task an independent place to work.
 - [[concepts/least-privilege-credentials]] — Least-privilege credentials give an agent loop only the access its task needs.
 - [[concepts/lifespan-events]] — Lifespan events are an ASGI app's startup and shutdown phases, modeled in FastAPI with a context manager.
@@ -146,6 +151,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/alphabet-q2-2026-results]] — Alphabet's Q2 2026 earnings release, cited for Google Cloud revenue.
 - [[sources/amazon-q2-2026-results]] — Amazon's Q2 2026 results, cited for AWS revenue and trailing free cash flow.
 - [[sources/anthropic-claude-code-sandboxing]] — Anthropic engineering post from October 2025 on sandboxing Claude Code beyond permission prompts.
+- [[sources/anthropic-measuring-agent-autonomy]] — Anthropic industry research (2026-02-18) linking agent experience to more auto-approvals and more interruptions.
 - [[sources/asgi-specification]] — The ASGI specification documentation, cited for the server/application interface.
 - [[sources/bai-ai-agents-spend-money]] — Bai et al.'s 2026 arXiv preprint (v2) on token consumption in agentic coding.
 - [[sources/barke-grounded-copilot]] — Barke et al.'s 2023 OOPSLA paper on how programmers interact with code-generating models.
@@ -155,6 +161,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/bis-caruana-spanish-parliament]] — BIS page for Caruana's 2017 Spanish Parliament intervention, cited for Banco de España's 2003 warning.
 - [[sources/business-insider-walmart-code-puppy]] — Business Insider Japan's June 2026 article on Walmart and Code Puppy.
 - [[sources/chen-agent-generated-tests]] — Chen et al.'s 2026 arXiv preprint (v2) on the value of agent-generated tests.
+- [[sources/chen-human-oversight-computer-use-agents]] — Chaoran Chen et al.'s 2026 arXiv preprint (v2) comparing four oversight strategies for computer-use agents.
 - [[sources/cisco-2001-annual-report]] — Cisco's 2001 Annual Report, cited for fiscal 2000 results and a fiscal 2001 inventory provision.
 - [[sources/claude-code-cli-reference]] — Anthropic's Claude Code CLI reference, cited for `--worktree`.
 - [[sources/claude-code-desktop]] — Anthropic's Claude Code desktop documentation.
@@ -267,6 +274,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/oci-runtime-spec]] — The Open Container Initiative Runtime Specification configuration page.
 - [[sources/oci-runtime-spec-linux]] — The OCI Runtime Specification's Linux-specific configuration document.
 - [[sources/openai-agent-approvals-security]] — OpenAI documentation on agent approvals and security.
+- [[sources/openai-auto-review-agent-actions]] — OpenAI Alignment blog post (2026-04-30) evaluating a model that decides when to escalate agent actions.
 - [[sources/openai-codex-agent-skills]] — OpenAI Codex documentation page on Agent Skills.
 - [[sources/openai-codex-cloud-environments]] — OpenAI Codex documentation on cloud environments.
 - [[sources/openai-codex-follow-a-goal]] — OpenAI Codex documentation page on following a goal.
@@ -280,6 +288,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/owasp-top-10-agentic-2026]] — OWASP's Top 10 for Agentic Applications for 2026, listed as December 2025.
 - [[sources/owasp-top-10-llm]] — OWASP's Top 10 for Large Language Model Applications.
 - [[sources/paipuru-codecompass]] — Paipuru's 2026 arXiv preprint CodeCompass on semantic vs structural navigation.
+- [[sources/park-work-behind-delegation]] — Yeon Su Park et al.'s 2026 arXiv preprint (v1, under review) on the work of supervising coding agents.
 - [[sources/perry-insecure-code-ai-assistants]] — Perry et al.'s 2023 CCS paper on insecure code written with AI assistants.
 - [[sources/pnpm-build-settings]] — pnpm documentation on dependency build settings.
 - [[sources/pnpm-dlx-docs]] — The pnpm documentation page for `pnpm dlx`.
@@ -325,7 +334,9 @@ Catalog of every wiki page. Read this first.
 - [[sources/watchfiles-docs]] — The watchfiles documentation site.
 - [[sources/williams-linkedin-code-puppy]] — Johnathan Williams' March 2026 LinkedIn post on a Walmart Code Puppy session.
 - [[sources/willison-designing-agentic-loops]] — Simon Willison's September 2025 post on designing agentic loops.
+- [[sources/yan-user-authored-permission-policies]] — Ting Yan's 2026 arXiv preprint (v1) on user-authored permission policies and agent overreach.
 - [[sources/yang-swe-agent]] — Yang et al.'s SWE-agent paper on agent-computer interfaces, listed as NeurIPS 2024.
 - [[sources/yao-react]] — ReAct paper by Yao et al., listed as 2022, on combining reasoning and acting in language models.
+- [[sources/yu-habituation-at-the-gate]] — Haoran Yu et al.'s 2026 paper (KDD 2026 SE 3.0 workshop) on rising approval in human review of agent code.
 - [[sources/zhou-language-agent-tree-search]] — Language Agent Tree Search paper by Zhou et al., listed as 2023.
 - [[sources/zup-internal-coding-agent-paper]] — Zup Innovation's April 2026 arXiv preprint on building an internal coding agent.

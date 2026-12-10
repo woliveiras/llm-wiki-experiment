@@ -14,6 +14,8 @@ The post proposes six metrics: completion rate, halt quality, cost per completed
 - The Sentry triage pilot targets selection precision of at least 70%, useful investigations of at least 60%, draft PR CI pass of at least 60% within one iteration, review time no worse than a manual fix, 14-day recurrence below 20%, zero duplicates and leaks, and a cost baseline per approved candidate. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - Human judgments (candidate valid, investigation useful, recurrence) are recorded as labels and combined with PR, checks, and Sentry data in a monthly report, without a dashboard or database. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - "The number of agent pull requests is not a success metric"; draft PR creation rate is observed, not optimized in isolation. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- To compare oversight approaches, look at active work time, unnoticed errors, rework, and recovery ability; approved PRs or time to integration alone do not answer quality and effort questions. ([[posts/human-approval-agent-workflows-evidence]])
+- Fewer approval requests do not necessarily mean less work; effort may move to after release, when a failure is harder to contain. ([[posts/human-approval-agent-workflows-evidence]])
 
 ## Tensions and open questions
 
@@ -30,3 +32,5 @@ The post proposes six metrics: completion rate, halt quality, cost per completed
 - [[concepts/harness-evaluation]]
 - [[concepts/progressive-rollout]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[concepts/human-oversight-strategies]]
+- [[posts/human-approval-agent-workflows-evidence]]
