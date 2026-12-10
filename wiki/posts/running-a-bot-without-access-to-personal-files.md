@@ -60,3 +60,5 @@ A VM or container does not make an agent safe by itself; isolation works only wh
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] — linked in the body; the post reuses its file read and network connection to choose an isolation option ([[posts/running-a-bot-without-access-to-personal-files]]).
 
 > Maintainer note: The post does not link [[posts/how-codex-sandboxes-local-commands]] or [[posts/human-approval-agent-workflows-evidence]], though its process-sandbox row and its recipient-and-attachment approval advice touch both. Connections are synthesis.
+
+> Maintainer note: [[posts/how-much-autonomy-should-an-ai-agent-have]] also cites OWASP LLM06 and scopes access per task (one order for one customer). Neither post links the other; synthesis.

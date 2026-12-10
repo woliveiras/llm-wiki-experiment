@@ -1,4 +1,4 @@
-The software around a model that supplies context, tools, permissions, retries, checkpoints, and recording in a coding agent.
+The software around a model that supplies context, tools, permissions, retries, checkpoints, and recording, in coding agents and other LLM agents.
 
 ## Definition
 
@@ -13,6 +13,11 @@ The blog separates four layers: the model generates and interprets text; the har
 - Benchmarks are a starting point; they cannot show that a combination lowers cost per accepted task in your repository ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 
 > Maintainer note: None of the Artificial Analysis, RUNTA/Baseten, or CursorBench claims has a reference entry in the post, so there is no source page for them.
+
+- Outside coding agents, the blog calls the runtime "sometimes called the agent harness": application code that assembles state, invokes the model, enforces budgets, executes permitted actions, and records results ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+- Approval and completion are ordinary application states; the runtime persists pending proposals so a restarted worker can recover them, and checks evidence before accepting a model's claim of completion ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+
+> Maintainer note: The cost post lists the harness for coding tools; the autonomy post describes it for an order-support agent. Both include permissions and recording, so the summary line's "in a coding agent" is narrower than the blog's use.
 
 ## Tensions and open questions
 
@@ -30,3 +35,6 @@ The blog separates four layers: the model generates and interprets text; the har
 - [[tools/cursor]]
 - [[tools/opencode]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[concepts/delegation-contract]]
+- [[concepts/idempotent-retry]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

@@ -17,6 +17,9 @@ An agent should not receive access that exceeds the task. The boundary must be n
 
 > Maintainer note: The post cites OWASP LLM06:2025 Excessive Agency ([[sources/owasp-2025-llm06-excessive-agency]]) under References; this page is the closest match, but the post never uses the term "excessive agency" in the body, and it does not use "least privilege" either. The page name is mine.
 
+- For a support agent, scope is one order for the authenticated customer; an order ID supplied in conversation carries no authority, and authorization is checked in the service that owns the resource ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+- Per-operation caps need a task-level volume limit to bound many small actions ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+
 ## Tensions and open questions
 
 - Deleting the VM removes the guest disk but not effects that already left it: data at a model provider, an email in a recipient's inbox ([[posts/running-a-bot-without-access-to-personal-files]]).
@@ -33,3 +36,6 @@ An agent should not receive access that exceeds the task. The boundary must be n
 - [[concepts/virtual-machine-isolation]]
 - [[sources/owasp-2025-llm06-excessive-agency]]
 - [[posts/running-a-bot-without-access-to-personal-files]]
+- [[concepts/agent-autonomy]]
+- [[concepts/delegation-contract]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

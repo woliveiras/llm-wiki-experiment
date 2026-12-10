@@ -13,6 +13,9 @@ The agent continues within defined boundaries; a mechanism must call in a person
 - The post found no evidence that risk-based escalation solves the oversight problem ([[posts/human-approval-agent-workflows-evidence]]).
 - Proposed (unvalidated) interrupt criteria: scope change, access to data outside the task, request for more permission, inability to verify an important condition ([[posts/human-approval-agent-workflows-evidence]]).
 - OpenAI's auto-review evaluation is cited as evidence about a model that decides when to escalate, tested on company-selected cases ([[posts/human-approval-agent-workflows-evidence]]).
+- A later post encodes approval points and stop conditions in a [[concepts/delegation-contract]]: approval for refunds, stop when budget expires or an action falls outside scope ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+
+> Maintainer note: That contract is presented as a starting point, not evaluated, so it does not answer the earlier post's open question about detecting misses. It does suggest counting policy-rejected proposals separately from unauthorized effects that occurred ([[concepts/delegated-work-evaluation]]), which is one way to observe the mechanism.
 
 ## Tensions and open questions
 
@@ -28,3 +31,6 @@ The agent continues within defined boundaries; a mechanism must call in a person
 - [[sources/yan-2026-user-authored-permission-policies]]
 - [[sources/openai-2026-auto-review-agent-actions]]
 - [[posts/human-approval-agent-workflows-evidence]]
+- [[concepts/delegation-contract]]
+- [[concepts/delegated-work-evaluation]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

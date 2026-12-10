@@ -16,6 +16,9 @@ The arrangements by which people check, approve, interrupt, or redirect agent wo
 - When buying a tool, review, rework, and validation time belong in the cost; the time an agent saves can move to the person reviewing it ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - A successful interaction, a completed pull request, and a change that remains safe in production are different outcomes ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - For high-risk work, prioritize permission scope and recovery requirements over monthly price ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
+- Autonomy can be set per decision (initiation, information acquisition, interpretation and planning, action, time and resources, completion and escalation) ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+- Verify results against the system of record, not the agent's report ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+- A handoff should state which verified state the system reached, what evidence it has, and which decision remains open ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
 
 ## Tensions and open questions
 
@@ -36,3 +39,7 @@ The arrangements by which people check, approve, interrupt, or redirect agent wo
 - [[concepts/cost-per-accepted-task]]
 - [[concepts/coding-agent-pilot]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[concepts/agent-autonomy]]
+- [[concepts/delegation-contract]]
+- [[concepts/delegated-work-evaluation]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

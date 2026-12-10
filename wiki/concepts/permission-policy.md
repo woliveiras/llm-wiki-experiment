@@ -10,6 +10,7 @@ A policy can allow an action, block it, or ask for confirmation; on its own it d
 - In Yan's study, user-authored rules cut average approval requests from 18 to 10.9 without a reliable reduction in total intervention time once rule-configuration time was counted ([[posts/human-approval-agent-workflows-evidence]]).
 - Participants chose "ask" in 81.4% of their rules ([[posts/human-approval-agent-workflows-evidence]]).
 - Fewer requests alone do not show that a policy reduces work or protects better ([[posts/human-approval-agent-workflows-evidence]]).
+- A delegation contract states allowed actions, approvals, limits, and stop conditions as rules the application enforces, with authorization in the owning service ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
 
 ## Tensions and open questions
 
@@ -29,3 +30,5 @@ A policy can allow an action, block it, or ask for confirmation; on its own it d
 - [[concepts/human-oversight-of-agents]]
 - [[sources/yan-2026-user-authored-permission-policies]]
 - [[posts/human-approval-agent-workflows-evidence]]
+- [[concepts/delegation-contract]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

@@ -61,3 +61,5 @@ A subscription price describes the purchase, not the value; the useful unit is a
 - [[posts/how-codex-sandboxes-local-commands]] — linked from the word "sandboxing" in the Codex section ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 
 > Maintainer note: `how-experienced-developers-actually-use-ai-agents-in-their-daily-work` has not been ingested; that link has no page yet. The filename slug (validated task) differs from the title (which tool to pay for), and the body says "accepted", not "validated".
+
+> Maintainer note: [[posts/how-much-autonomy-should-an-ai-agent-have]] (later, does not link here) uses cost per verified resolution with the same structure as cost per accepted task. Connection is synthesis.

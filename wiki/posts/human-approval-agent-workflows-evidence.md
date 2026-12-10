@@ -45,3 +45,5 @@ Counting how often a system asks a person for approval does not show whether tha
 - [[posts/code-review-in-the-ai-era-we-need-to-change]] — the earlier post this one continues; it discussed risk-based reviews, specifications, and architecture documentation ([[posts/human-approval-agent-workflows-evidence]]).
 
 > Maintainer note: `code-review-in-the-ai-era-we-need-to-change` has not been ingested yet, so this link has no page. Its description here comes only from this post.
+
+> Maintainer note: [[posts/how-much-autonomy-should-an-ai-agent-have]] (later, does not link here) turns several of this post's open points into a delegation contract: approval bound to an exact proposal, stop conditions, and metrics that separate rejected proposals from unauthorized effects. Connection is synthesis.

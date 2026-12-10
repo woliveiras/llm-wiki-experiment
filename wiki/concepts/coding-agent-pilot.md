@@ -12,6 +12,8 @@ A pilot that replaces assumptions about acceptance, review, and rework with meas
 - Missing evidence calls for a narrower pilot, not choice by intuition; discovery, architecture, mobile, embedded, SQL migrations, production behavior, and incident recovery need different acceptance criteria ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - Public studies give no universal productivity percentage, so measure duration, acceptance, review, and rework locally ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 
+> Maintainer note: [[concepts/fixed-workflow-baseline]] describes a similar staged trial (historical or synthetic cases, shadow mode, small live slice) for comparing an agent against a fixed workflow ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+
 ## Tensions and open questions
 
 - The post gives no sample size or duration for a pilot.
@@ -26,3 +28,5 @@ A pilot that replaces assumptions about acceptance, review, and rework with meas
 - [[sources/becker-2025-early-2025-ai-developer-productivity]]
 - [[sources/cui-2026-effects-generative-ai-high-skilled-work]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[concepts/fixed-workflow-baseline]]
+- [[concepts/delegated-work-evaluation]]

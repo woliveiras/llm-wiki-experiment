@@ -16,7 +16,11 @@ A three-way split of responsibility: who performs a task, who can decide or chan
 
 > Maintainer note: The post presents this split as the author's own framing, not as a finding from the cited studies.
 
+> Maintainer note: [[concepts/agent-autonomy]] splits capability, authority, and autonomy for the system itself, where "authority" is what application and credentials permit ([[posts/how-much-autonomy-should-an-ai-agent-have]]). This page's "authority" is a person's power to decide or change boundaries ([[posts/human-approval-agent-workflows-evidence]]). Related but not the same split.
+
 ## Related
 
 - [[concepts/human-oversight-of-agents]]
 - [[posts/human-approval-agent-workflows-evidence]]
+- [[concepts/agent-autonomy]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

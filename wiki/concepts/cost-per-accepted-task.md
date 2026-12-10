@@ -12,6 +12,9 @@ Cost per accepted task = (S + U + I + rH) / A, where S is subscription cost for 
 - In a hypothetical model, a US$ 100 plan had a lower cost per accepted task (US$ 22.50) than a US$ 20 plan (US$ 25.39) because of higher acceptance and less human time ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - The hourly rate should fit the work: a small team should not use a senior engineer's rate for work that only waits until after a deadline ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - The lowest monthly price is rarely the lowest cost per accepted task ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
+- A later post defines cost per verified resolution: model, tool, retry, and human review costs for all evaluated cases divided by cases independently verified as resolved; example USD 240 / 80 = USD 3 ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+
+> Maintainer note: Same shape as this formula, applied to support requests rather than coding tasks; see [[concepts/delegated-work-evaluation]].
 
 ## Tensions and open questions
 
@@ -26,3 +29,5 @@ Cost per accepted task = (S + U + I + rH) / A, where S is subscription cost for 
 - [[concepts/agent-harness]]
 - [[concepts/human-oversight-of-agents]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[concepts/delegated-work-evaluation]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

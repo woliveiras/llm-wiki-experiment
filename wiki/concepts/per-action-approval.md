@@ -10,6 +10,8 @@ With approval for every action, the agent waits for a person's decision before e
 - In Yan's study, per-action approval blocked more out-of-scope actions than user-authored rules (difference 20.1 percentage points, 95% CI −32.1 to −8.1) ([[posts/human-approval-agent-workflows-evidence]]).
 - The post warns against judging any strategy by how often it calls in a person ([[posts/human-approval-agent-workflows-evidence]]).
 - For sending data, an approval should show the recipient and attachment, not merely ask to approve the overall task ([[posts/running-a-bot-without-access-to-personal-files]]).
+- Routing every tool call to one reviewer spends their time approving reads that are easy to verify; place approval where someone has information that could change the decision ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
+- An approval should bind to the exact proposal (order, amount, currency) and be rechecked against current permissions and state on resume ([[posts/how-much-autonomy-should-an-ai-agent-have]]).
 
 ## Tensions and open questions
 
@@ -29,3 +31,5 @@ With approval for every action, the agent waits for a person's decision before e
 - [[sources/yan-2026-user-authored-permission-policies]]
 - [[posts/human-approval-agent-workflows-evidence]]
 - [[concepts/prompt-injection]]
+- [[concepts/delegation-contract]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]
