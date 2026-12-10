@@ -53,5 +53,6 @@ AI agents can produce the visible signs of engineering maturity (layers, passing
 - The post links to `/posts/code-review-in-the-ai-era-we-need-to-change/` as its team-level counterpart. That post is not in the wiki and was not ingested.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]. Links to this post for the gap between polished code and real understanding. Its point that tests can match the implementation rather than the requirement is the verification side of the same concern.
 - [[posts/turning-unknown-duplication-into-solid-architecture]]. Describes a team that recorded a decision for each duplicate group, so the reason for each choice survives the change. That is one practical answer to the gap this post describes.
+- [[posts/intention-is-all-you-need]]. Makes the same point about generated code: the author still has to understand enough of it to assess and maintain it.
 
 > Maintainer note: The overlap with [[concepts/loop-failure-modes]] (verification theater) is close. This post's point that tests can confirm implementation rather than requirements is the same concern, stated for a single developer.
