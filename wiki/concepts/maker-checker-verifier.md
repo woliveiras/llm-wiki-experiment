@@ -1,0 +1,30 @@
+Maker, checker, and verifier are three roles in an agent loop: one changes the system, one judges it against the spec, and one runs objective checks.
+
+## Definition
+
+- Maker: changes the system by writing code, docs, configuration, or a migration.
+- Checker: reviews the maker's output against the spec, conventions, and scope.
+- Verifier: runs objective checks such as tests, type checks, linters, scanners, or benchmarks.
+
+All three are defined as roles, not as specific agents. ([[posts/hype-check-on-loop-engineering]])
+
+## What the blog says
+
+- The maker should be optimized for productive implementation, not final judgment. ([[posts/hype-check-on-loop-engineering]])
+- The checker looks for missed acceptance criteria, scope expansion, risky patterns, and unnecessary complexity. ([[posts/hype-check-on-loop-engineering]])
+- The verifier is where ambiguity should turn into evidence. ([[posts/hype-check-on-loop-engineering]])
+- Strong loops run deterministic checks first and judgment checks second. ([[posts/hype-check-on-loop-engineering]])
+- The maker should not grade its own work. Self-review before handoff is allowed, but the loop should not rely only on the same agent's confidence. ([[posts/hype-check-on-loop-engineering]])
+- Agents are good at producing plausible explanations for incomplete work, so independent checking matters. ([[posts/hype-check-on-loop-engineering]])
+- In the failing-test example, the verifier runs the targeted test, then the related file, then the wider package tests. The checker compares the diff to the original failure. ([[posts/hype-check-on-loop-engineering]])
+
+## Tensions and open questions
+
+> Maintainer note: The post says a checker may be "another agent with a different prompt" and also a human. It does not say when independent checking is required versus optional.
+
+## Related
+
+- [[concepts/subagents]]
+- [[concepts/loop-failure-modes]]
+- [[concepts/loop-engineering]]
+- [[posts/hype-check-on-loop-engineering]]

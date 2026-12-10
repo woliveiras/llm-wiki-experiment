@@ -1,0 +1,24 @@
+Safe execution is the set of isolation and credential limits that bound what an agent loop can read, write, and send.
+
+## Definition
+
+Boundaries around an agent loop: isolated worktrees or branches, filesystem and network sandboxing, scoped credentials, and permissions matched to the task. ([[posts/hype-check-on-loop-engineering]])
+
+## What the blog says
+
+- Each loop should work in an isolated branch or worktree, so its changes are reviewable, discardable, and separate from human work. ([[posts/hype-check-on-loop-engineering]])
+- Sandboxing should restrict both filesystem and network access. Either one alone is incomplete. ([[posts/hype-check-on-loop-engineering]])
+- Credentials should be scoped to the minimum needed, for example one repository and only the required actions. Publish rights should be absent unless publishing is the goal. ([[posts/hype-check-on-loop-engineering]])
+- Permissions should match the task. A documentation freshness loop does not need production database access. ([[posts/hype-check-on-loop-engineering]])
+- Agent autonomy should expand only after the environment is constrained. ([[posts/hype-check-on-loop-engineering]])
+- The post names prompt injection, tool misuse, secret exposure, and accidental destructive operations as operational risks. ([[posts/hype-check-on-loop-engineering]])
+
+## Tensions and open questions
+
+> Maintainer note: The post does not name a sandbox mechanism or product. Its references include vendor sandbox documentation (see [[sources/openai-codex-sandboxing]] and [[sources/anthropic-claude-code-sandboxing]]), but the body does not describe either.
+
+## Related
+
+- [[concepts/loop-engineering]]
+- [[concepts/loop-failure-modes]]
+- [[posts/hype-check-on-loop-engineering]]
