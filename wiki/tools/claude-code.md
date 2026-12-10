@@ -12,11 +12,15 @@ The post does not describe Claude Code directly. It cites Anthropic documentatio
 - The post lists "Codex, Claude, Pi, and OpenCode" as adding internal architecture and failure modes; the harness determines what they see and do. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The code cleanliness study ran Claude Sonnet 4.6 in Claude Code; CodeCompass ran Claude Sonnet 4.5 through Claude Code. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The navigable-code post describes the cleanliness study's 660 trials as Claude Code runs with Claude Sonnet 4.6. ([[posts/writing-code-coding-agents-can-navigate]])
+- Named among subscriptions companies are said to replace; the platform post finds no public evidence of companies canceling every Claude Code subscription. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- Reuters reported (one unnamed source) that Alibaba prohibited Claude Code for work in favor of [[tools/qoder]], citing scrutiny of mechanisms that inspected China-linked environment signals. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- Infralovers configured Claude Sonnet 4.5 (Anthropic API) as fallback behind a shared local server. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 ## Version-specific claims
 
 - No version given. The cited goal and hooks docs are undated in the post. The sandboxing post is listed as October 2025. ([[posts/hype-check-on-loop-engineering]])
 - Studies cited in 2026 used Claude Sonnet 4.6 (cleanliness study) and Claude Sonnet 4.5 (CodeCompass) inside Claude Code; no Claude Code version is given. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Alibaba report dated July 3, 2026. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 > Maintainer note: the post writes "Claude," not "Claude Code," in that list, so it may mean the model rather than this tool.
 
@@ -33,3 +37,6 @@ The post does not describe Claude Code directly. It cites Anthropic documentatio
 - [[sources/paipuru-codecompass]]
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
 - [[posts/writing-code-coding-agents-can-navigate]]
+- [[tools/qoder]]
+- [[sources/reuters-alibaba-claude-code]]
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]

@@ -10,10 +10,12 @@ Scoping tokens and accounts to the minimum repositories, actions, and budgets a 
 - Examples: a GitHub token scoped to one repo, a test cloud account with temporary credentials, low budget, and deny rules for destructive operations, and no registry publish rights unless publishing is the goal. ([[posts/hype-check-on-loop-engineering]])
 - The security model should match the task. A documentation freshness loop does not need production database access. ([[posts/hype-check-on-loop-engineering]])
 - "Permission mismatch" is one of the post's [[concepts/loop-failure-modes]]. ([[posts/hype-check-on-loop-engineering]])
+- In an internal platform, each tool call needs an attributable identity and least-privilege scope; MCP standardizes tools but does not authorize them. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- Cloudflare keeps provider API keys off developer machines: a proxy injects a server-side credential after validating a short-lived employee token. See [[concepts/internal-ai-gateway]]. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 ## Tensions and open questions
 
-None recorded yet.
+> Maintainer note: the hype check scopes credentials per loop; the platform post scopes them per employee identity and per tool call through central policy. The two are compatible but operate at different layers.
 
 ## Related
 
@@ -21,3 +23,5 @@ None recorded yet.
 - [[concepts/worktree-isolation]]
 - [[concepts/prompt-injection]]
 - [[sources/owasp-top-10-agentic-2026]]
+- [[concepts/internal-ai-gateway]]
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]

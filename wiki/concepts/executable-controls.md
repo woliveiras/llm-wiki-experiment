@@ -12,6 +12,7 @@ The post's principle: "a prompt can describe a workflow; it cannot prove that th
 - Style, optional exploration, naming preferences, and response structure can stay advisory. Steps whose omission can invalidate the result need controls: impact analysis, test and build commands, protected tests, migration checks, schema validation, static analysis, secret scanning, approvals, evidence completeness. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - "The more important the constraint, the less enforcement should depend on model memory." ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Operational reliability metrics include skipped mandatory steps, ignored tools, bypassed gates, and protected artifacts modified. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- "A prompt saying 'do not push' is not an authorization control"; execution sandboxes should constrain egress, secrets, and repository tokens instead. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 ## Tensions and open questions
 
@@ -30,3 +31,4 @@ The post's principle: "a prompt can describe a workflow; it cannot prove that th
 - [[sources/claude-code-hooks-guide]]
 - [[sources/openai-codex-hooks]]
 - [[concepts/hidden-dependency]]
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]

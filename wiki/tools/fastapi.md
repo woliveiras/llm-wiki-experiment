@@ -27,3 +27,4 @@ FastAPI is a Python web framework that builds on Starlette for the web layer and
 - [[tools/uvicorn]]
 - [[concepts/asgi]]
 - [[sources/fastapi-source-applications]]
+- [[tools/zup-codegen]] — Zup's internal coding agent uses a FastAPI backend for authentication and routing. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])

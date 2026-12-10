@@ -9,6 +9,8 @@ OS-level restriction of a coding agent's shell, so a misled or compromised proce
 - Sandboxing is the second safety boundary for loops, after worktrees. An agent with shell access can do roughly what you can do from a terminal. ([[posts/hype-check-on-loop-engineering]])
 - Filesystem isolation without network isolation is incomplete because data can still leave. Network isolation without filesystem isolation is incomplete because local secrets can still be read. ([[posts/hype-check-on-loop-engineering]])
 - Agent autonomy should expand only after the environment is constrained. ([[posts/hype-check-on-loop-engineering]])
+- In an internal platform, autonomous agents should run in ephemeral containers or microVMs that constrain network egress, secrets, filesystem mounts, compute budgets, lifetime, and repository tokens; running them on a laptop or shared CI runner expands the blast radius. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- "Self-hosting does not neutralize excessive authority": sandboxes, scoped credentials, egress policy, human approval for irreversible actions, and audit trails remain necessary. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 ## Tensions and open questions
 
@@ -23,3 +25,5 @@ OS-level restriction of a coding agent's shell, so a misled or compromised proce
 - [[tools/claude-code]]
 - [[sources/openai-codex-sandbox]]
 - [[sources/anthropic-claude-code-sandboxing]]
+- [[concepts/internal-coding-agent-platform]]
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]

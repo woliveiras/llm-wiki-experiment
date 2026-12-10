@@ -22,7 +22,7 @@ Reliability depends on the system around the model, not the model alone. A relia
 
 > Maintainer note: unlike the earlier agent posts, this one links each source next to the claim it supports and points to specific tables and sections, so the "Used to support" sections on its source pages follow the post rather than maintainer inference.
 
-> Maintainer note: the post names Codex, Claude, Pi, and OpenCode as models or agents that "add internal architecture and failure modes." Pi and OpenCode appear nowhere else in the wiki and get no tool page; the post says nothing further about them.
+> Maintainer note: the post names Codex, Claude, Pi, and OpenCode as models or agents that "add internal architecture and failure modes." The post says nothing further about them. OpenCode now has a page ([[tools/opencode]]) from a later post; Pi still has none.
 
 ## Concepts and tools
 
@@ -59,3 +59,4 @@ Reliability depends on the system around the model, not the model alone. A relia
 - [[posts/hype-check-on-loop-engineering]] — also discusses harnesses, independent verification, and cost; the two posts define "harness" differently (see [[concepts/agent-harness]]). (maintainer link; neither post links the other)
 - Not ingested: code-review-in-the-ai-era-we-need-to-change, linked as the post on code review under increased agent output. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - [[posts/writing-code-coding-agents-can-navigate]] — its code-side companion; that post links this one three times, but this post does not link back. ([[posts/writing-code-coding-agents-can-navigate]])
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — links this post as the article on making the harness verifiable; this post does not link back. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])

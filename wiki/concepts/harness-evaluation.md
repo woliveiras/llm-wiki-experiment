@@ -15,6 +15,9 @@ A harness should not accumulate prompts, agents, tools, and gates without measur
 - Evaluate repeated runs, report distributions, pair comparisons by task, report cost with correctness, and define outlier handling in advance. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Tokens are a resource measure, not money; financial cost also depends on pricing, caching, model, queueing, and infrastructure. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - A companion post cites the same token study to argue avoidable navigation is worth removing, while noting it does not show navigable code removes variance. ([[posts/writing-code-coding-agents-can-navigate]])
+- The platform post asks for representative evaluations built from internal repositories (real languages, frameworks, build tools, incidents, with secrets and personal data removed), measuring correct tests, unauthorized files, tool trajectory, latency, and review effort, not only compilation. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- Public benchmarks can screen models, but internal tasks test the company's build systems and failure modes. Separate evaluation from serving so cost alone cannot promote a model. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- Model upgrades, quantization, and prompt-template changes can shift tool behavior, quality, or evaluation baselines, so the evaluation and update burden becomes internal. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 ## Tensions and open questions
 
@@ -32,3 +35,5 @@ A harness should not accumulate prompts, agents, tools, and gates without measur
 - [[sources/bai-ai-agents-spend-money]]
 - [[sources/trivedi-code-cleanliness]]
 - [[posts/writing-code-coding-agents-can-navigate]]
+- [[concepts/model-routing]]
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]

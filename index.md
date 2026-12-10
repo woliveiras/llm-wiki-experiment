@@ -4,6 +4,7 @@ Catalog of every wiki page. Read this first.
 
 ## Posts
 
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — An evidence review (2026-08-09) arguing companies unbundle AI coding subscriptions into internal agents, gateways, routing, and governance, owning control before frontier inference.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — A research synthesis (2026-08-04) proposing a coding-agent harness architecture built on navigation maps, executable controls, independent oracles, telemetry, and longitudinal evaluation.
 - [[posts/hype-check-on-loop-engineering]] — A hype check (2026-06-14) that treats loop engineering as a real but evolutionary shift toward designing control systems around coding agents.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — A guided tour (2026-07-23) of the layers behind `uv run fastapi dev`: uv, the FastAPI CLI, Uvicorn, ASGI, and auto-reload.
@@ -24,6 +25,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/comprehension-debt]] — Comprehension debt is the gap between what a team or developer understands about code and what they need to understand to maintain and change it.
 - [[concepts/comprehension-test]] — The five-question check and seven-level scale of command for judging whether you understand a system.
 - [[concepts/context-engineering]] — Context engineering is choosing what information an agent receives on each step.
+- [[concepts/control-plane-ownership]] — Control-plane ownership means operating the client, identity, policy, tools, routing, and telemetry while inference may stay external.
 - [[concepts/development-vs-production-server]] — The dev server optimizes for fast feedback; production optimizes for stability and predictable operation.
 - [[concepts/diff-coverage]] — Diff coverage measures whether tests execute the lines a patch changed; it reveals unexercised changes but cannot judge assertions.
 - [[concepts/discoverable-boundary]] — A discoverable boundary is an extracted unit that owns a searchable concept, not a split made only to shorten code.
@@ -34,6 +36,10 @@ Catalog of every wiki page. Read this first.
 - [[concepts/illusion-of-sophistication]] — Reading the signals of engineering maturity in AI-generated code as evidence that someone understands it.
 - [[concepts/import-string]] — An import string such as `main:app` tells an ASGI server which module and object to load.
 - [[concepts/independent-test-oracle]] — An independent test oracle carries information that did not come from the implementation it judges.
+- [[concepts/inference-capacity-economics]] — Inference capacity economics is the shift from per-seat subscriptions to a shared pool of accelerators, licenses, staff, and fallback APIs.
+- [[concepts/inference-topology]] — Inference topology describes where inference runs (laptop, shared server, on-premises, private cloud, hybrid), separate from ownership.
+- [[concepts/internal-ai-gateway]] — An internal AI gateway is one model-neutral endpoint that centralizes credentials, policy, and cost attribution between tools and model backends.
+- [[concepts/internal-coding-agent-platform]] — An internal coding-agent platform is the ten-layer stack a company operates around coding agents, from client to versioned configuration.
 - [[concepts/least-privilege-credentials]] — Least-privilege credentials give an agent loop only the access its task needs.
 - [[concepts/lifespan-events]] — Lifespan events are an ASGI app's startup and shutdown phases, modeled in FastAPI with a context manager.
 - [[concepts/loop-engineering]] — Loop engineering is designing the control system that drives a coding agent toward a goal, instead of prompting it turn by turn.
@@ -41,9 +47,11 @@ Catalog of every wiki page. Read this first.
 - [[concepts/loop-metrics]] — Loop metrics measure whether an agent loop is worth running.
 - [[concepts/loop-stop-conditions]] — Stop conditions and budget limits define when an agent loop must halt, pause, or escalate.
 - [[concepts/maker-checker-verifier]] — Maker, checker, and verifier are three roles in an agent loop that keep the agent from grading its own work.
+- [[concepts/model-routing]] — Model routing sends each coding workload to a backend chosen by task, sensitivity, latency, and cost, with controlled frontier fallback.
 - [[concepts/process-sandbox]] — A process sandbox restricts what an agent's commands can reach on the filesystem and the network.
 - [[concepts/prompt-injection]] — Prompt injection is an attack in which untrusted content steers an agent into actions its user did not intend.
 - [[concepts/proportional-verification]] — Proportional verification scales verification layers to a change's risk.
+- [[concepts/replacement-levels]] — Three distinct ways to replace an AI coding subscription: client and control plane, private inference, or agent, model, and serving.
 - [[concepts/repository-navigation]] — Repository navigation is how an agent discovers the change surface through names, search, retrieval, and structural tools.
 - [[concepts/smallest-coherent-change]] — The smallest coherent change puts required behavior behind the right existing boundary without adjacent cleanup or speculative abstraction.
 - [[concepts/spec-driven-development]] — Spec Driven Development is the spec-first workflow from the author's book Hands-on Coding Assistants.
@@ -56,29 +64,50 @@ Catalog of every wiki page. Read this first.
 ## Tools
 
 - [[tools/claude-code]] — Claude Code is Anthropic's coding agent, cited for goal mode, hooks, and sandboxing, and mentioned as an agent a developer may depend on.
+- [[tools/cloudflare-ai-gateway]] — Cloudflare AI Gateway is the routing layer of Cloudflare's internal AI engineering stack, behind a credential-injecting proxy.
+- [[tools/code-puppy]] — Code Puppy is Walmart engineers' open-source, MIT-licensed, model-neutral coding agent used across Walmart.
+- [[tools/codecompose]] — CodeCompose is Meta's internal code-completion system built on fine-tuned InCoder and an internal A100 tier.
+- [[tools/codefuse]] — CodeFuse is Ant Group's internally pretrained code model program centered on CodeFuse-13B.
 - [[tools/codex]] — Codex is OpenAI's coding agent, cited for goal mode, skills, hooks, and sandboxing.
+- [[tools/continue]] — Continue is an open coding-assistant client that Mistral Code forks.
 - [[tools/fastapi]] — FastAPI is a Python web framework built on Starlette and Pydantic.
 - [[tools/fastapi-cli]] — The FastAPI CLI provides `fastapi dev` and `fastapi run`, discovering the app and starting Uvicorn.
 - [[tools/geremmyas]] — Geremmyas is the author's GitHub repository where the post says its example loops will be published.
 - [[tools/github-copilot]] — GitHub Copilot is a code-generating assistant that several studies cited by the blog examine.
+- [[tools/gitlab-duo-self-hosted]] — GitLab Duo Self-Hosted lets customers run the AI Gateway and models themselves, with paid add-on billing.
+- [[tools/mellum]] — Mellum is JetBrains' small code-completion model trained from scratch for low-latency completion.
+- [[tools/mistral-code]] — Mistral Code is Mistral AI's enterprise coding product with a Continue-derived agent, four model classes, and private or cloud inference.
+- [[tools/ollama]] — Ollama is a local model runner used in the blog's shared-server and laptop examples.
+- [[tools/opencode]] — OpenCode is a model-neutral coding agent that Cloudflare and Infralovers used in front of controlled model endpoints.
 - [[tools/pydantic]] — Pydantic is the data validation and serialization library FastAPI uses.
+- [[tools/qoder]] — Qoder is Alibaba's agentic coding platform, reportedly replacing Claude Code for Alibaba employees.
+- [[tools/samsung-code-i]] — `code.i` is Samsung's internal coding assistant powered by the Gauss and Gauss2 model family.
+- [[tools/sglang]] — SGLang is an inference server cited for the batch size, KV-cache, and memory tradeoff.
 - [[tools/starlette]] — Starlette is the ASGI framework and toolkit FastAPI builds on for its web layer.
 - [[tools/swe-bench-verified]] — SWE-bench Verified is a 500-task benchmark used by three studies the harness post cites.
 - [[tools/uv]] — uv is a Python package and project manager that prepares the environment and runs commands in it.
 - [[tools/uvicorn]] — Uvicorn is the ASGI server that opens the port, speaks HTTP, and runs the FastAPI app.
+- [[tools/vllm]] — vLLM is an inference server for shared serving with batching, KV and prefix caching, and quantization.
 - [[tools/watchfiles]] — watchfiles provides OS-level filesystem change notifications that Uvicorn can use for reload.
+- [[tools/workers-ai]] — Workers AI is Cloudflare's company-operated inference platform handling its repetitive internal workloads.
+- [[tools/zup-codegen]] — Zup CodeGen is Zup Innovation's internal coding agent with a CLI, FastAPI backend, and durable agent loop.
 
 ## Sources
 
 - [[sources/ahmad-comprehension-debt]] — Ahmad's 2026 arXiv paper on comprehension debt in GenAI-assisted software projects.
 - [[sources/al-madi-readability-copilot]] — Al Madi's 2022 ASE paper on readability and visual inspection of Copilot code.
+- [[sources/alibaba-cloud-qoder-docs]] — Alibaba Cloud Model Studio documentation page on the Qoder agent.
 - [[sources/anthropic-claude-code-sandboxing]] — Anthropic engineering post from October 2025 on sandboxing Claude Code beyond permission prompts.
 - [[sources/asgi-specification]] — The ASGI specification documentation, cited for the server/application interface.
 - [[sources/bai-ai-agents-spend-money]] — Bai et al.'s 2026 arXiv preprint (v2) on token consumption in agentic coding.
 - [[sources/barke-grounded-copilot]] — Barke et al.'s 2023 OOPSLA paper on how programmers interact with code-generating models.
+- [[sources/business-insider-walmart-code-puppy]] — Business Insider Japan's June 2026 article on Walmart and Code Puppy.
 - [[sources/chen-agent-generated-tests]] — Chen et al.'s 2026 arXiv preprint (v2) on the value of agent-generated tests.
 - [[sources/claude-code-goal]] — Anthropic's Claude Code documentation page on keeping Claude working toward a goal.
 - [[sources/claude-code-hooks-guide]] — Anthropic's Claude Code guide to automating actions with hooks.
+- [[sources/cloudflare-internal-ai-engineering-stack]] — Cloudflare's April 20, 2026 post on its internal AI engineering stack.
+- [[sources/code-puppy-repository]] — The public GitHub repository for Code Puppy.
+- [[sources/codefuse-13b-paper]] — Ant Group's CodeFuse-13B arXiv paper (v2).
 - [[sources/dipongkor-test-coverage-agentic-prs]] — Dipongkor et al.'s 2026 paper on test coverage of agentic PRs, listed as to appear at ICSME.
 - [[sources/fastapi-async-docs]] — FastAPI documentation page on concurrency and async / await.
 - [[sources/fastapi-cli-docs]] — FastAPI documentation page on the FastAPI CLI.
@@ -87,12 +116,22 @@ Catalog of every wiki page. Read this first.
 - [[sources/fastapi-source-applications]] — FastAPI source file `applications.py` on GitHub (master branch).
 - [[sources/ferdowsi-live-programming]] — Ferdowsi et al.'s 2024 CHI paper on validating AI-generated code with live programming.
 - [[sources/firecrawl-loop-engineering]] — Firecrawl's June 2026 post asking whether to stop prompting agents and start designing loops.
+- [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on GitLab Duo Self-Hosted models.
+- [[sources/gitlab-vllm-gpt-oss-120b-reference]] — GitLab's vLLM reference page for serving gpt-oss-120b.
+- [[sources/infralovers-mac-mini-opencode]] — Infralovers' March 3, 2026 evaluation of a shared Mac Mini with Ollama, Headscale, and OpenCode.
+- [[sources/jetbrains-ide-services-mellum-docs]] — JetBrains IDE Services documentation on deploying Mellum on-premises.
+- [[sources/jetbrains-mellum-local]] — JetBrains' July 2025 post on Mellum's language support and local use.
+- [[sources/jetbrains-mellum-training]] — JetBrains' April 2025 post on how Mellum was trained for code completion.
+- [[sources/jetbrains-why-how-mellum]] — JetBrains' February 2025 post on why and how it built Mellum.
 - [[sources/kilo-what-is-loop-engineering]] — Kilo's June 2026 article on loop engineering and AI feedback loops.
 - [[sources/konstantinou-coding-before-testing]] — Konstantinou et al.'s 2026 arXiv preprint on the risk of coding before testing.
 - [[sources/kruchten-technical-debt]] — Kruchten et al.'s 2012 IEEE Software article on technical debt.
+- [[sources/kumar-linkedin-code-puppy]] — Walmart CTO Suresh Kumar's 2026 LinkedIn post on Code Puppy.
 - [[sources/le-when-names-disappear]] — Le et al.'s 2025 arXiv preprint on identifier obfuscation and LLM code understanding.
 - [[sources/li-sting-mutation-regression-suites]] — Li et al.'s 2026 arXiv preprint (STING) on mutation-guided augmentation of regression suites.
+- [[sources/meta-codecompose-paper]] — Meta's 2023 arXiv paper on CodeCompose, AI-assisted code authoring at scale.
 - [[sources/mindstudio-what-is-loop-engineering]] — MindStudio's June 2026 explainer on loop engineering for AI coding agents.
+- [[sources/mistral-code-announcement]] — Mistral AI's June 4, 2025 announcement of Mistral Code.
 - [[sources/openai-codex-agent-skills]] — OpenAI Codex documentation page on Agent Skills.
 - [[sources/openai-codex-follow-a-goal]] — OpenAI Codex documentation page on following a goal.
 - [[sources/openai-codex-hooks]] — OpenAI Codex documentation page on hooks.
@@ -106,8 +145,14 @@ Catalog of every wiki page. Read this first.
 - [[sources/perry-insecure-code-ai-assistants]] — Perry et al.'s 2023 CCS paper on insecure code written with AI assistants.
 - [[sources/pydantic-docs]] — The Pydantic documentation site.
 - [[sources/qiao-genai-code-comprehension-review]] — Qiao et al.'s 2025 systematic review of GenAI assistants for code comprehension.
+- [[sources/qoder-model-docs]] — Qoder CLI documentation on model configuration.
+- [[sources/qoder-qwen-coder-qoder-post]] — Qoder engineering post on the Qwen-Coder-Qoder model.
+- [[sources/reuters-alibaba-claude-code]] — Reuters' July 3, 2026 report, via Investing.com, on Alibaba banning Claude Code.
 - [[sources/risko-cognitive-offloading]] — Risko and Gilbert's 2016 article on cognitive offloading.
 - [[sources/rozenblit-illusion-of-explanatory-depth]] — Rozenblit and Keil's 2002 paper on the illusion of explanatory depth.
+- [[sources/samsung-ai-forum-2023]] — Samsung Newsroom article on Samsung AI Forum 2023, Gauss, and code.i.
+- [[sources/samsung-sdc-korea-2024-gauss2]] — Samsung Newsroom article on SDC Korea 2024 and Gauss2.
+- [[sources/sglang-hyperparameter-tuning-docs]] — SGLang documentation on serving hyperparameter tuning.
 - [[sources/shinn-reflexion]] — Reflexion paper by Shinn et al., listed as 2023, on language agents with verbal reinforcement learning.
 - [[sources/skitka-automation-bias]] — Skitka et al.'s 1999 paper on automation bias in decision-making.
 - [[sources/starlette-docs]] — The Starlette documentation site.
@@ -118,7 +163,10 @@ Catalog of every wiki page. Read this first.
 - [[sources/uv-working-on-projects-docs]] — uv guide on working on projects.
 - [[sources/uvicorn-docs]] — The Uvicorn documentation site.
 - [[sources/vaithilingam-expectation-vs-experience]] — Vaithilingam et al.'s 2022 CHI EA paper on the usability of LLM code generation tools.
+- [[sources/vllm-prefix-caching-docs]] — vLLM documentation on automatic prefix caching.
 - [[sources/watchfiles-docs]] — The watchfiles documentation site.
+- [[sources/williams-linkedin-code-puppy]] — Johnathan Williams' March 2026 LinkedIn post on a Walmart Code Puppy session.
 - [[sources/willison-designing-agentic-loops]] — Simon Willison's September 2025 post on designing agentic loops.
 - [[sources/yao-react]] — ReAct paper by Yao et al., listed as 2022, on combining reasoning and acting in language models.
 - [[sources/zhou-language-agent-tree-search]] — Language Agent Tree Search paper by Zhou et al., listed as 2023.
+- [[sources/zup-internal-coding-agent-paper]] — Zup Innovation's April 2026 arXiv preprint on building an internal coding agent.

@@ -8,6 +8,7 @@ The post does not describe the product. It appears as the subject of cited resea
 
 - Research on Copilot found developers liked the tool yet struggled to understand, edit, and debug its output. ([[posts/your-code-looks-professional-can-you-explain-it]])
 - Two cited paper titles name Copilot: Al Madi (2022) on readability and visual inspection, and Barke et al. (2023) on how programmers interact with code-generating models. ([[posts/your-code-looks-professional-can-you-explain-it]])
+- Named among subscriptions companies are said to replace; the platform post finds no evidence of companies canceling every Copilot subscription. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 ## Version-specific claims
 
@@ -21,3 +22,4 @@ The post does not describe the product. It appears as the subject of cited resea
 - [[sources/vaithilingam-expectation-vs-experience]]
 - [[sources/al-madi-readability-copilot]]
 - [[sources/barke-grounded-copilot]]
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]

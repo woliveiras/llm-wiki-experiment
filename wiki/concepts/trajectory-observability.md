@@ -13,6 +13,8 @@ The final diff does not show why the agent chose its files, which tools it ignor
 - Navigation signals to watch as trends over many changes: files revisited, distinct files read, time or tokens before the first relevant edit, repeated hotspot growth, unrelated files changed. Each has a caveat (legitimate verification, cross-cutting tasks, model and harness changes, metric limits, real hidden dependencies). ([[posts/writing-code-coding-agents-can-navigate]])
 - Do not turn these signals into universal thresholds without calibration; compare similar tasks, repeat runs, and inspect outliers. Token count alone does not prove architecture quality. ([[posts/writing-code-coding-agents-can-navigate]])
 - File revisitation is observable behavior, not a direct measure of confidence or confusion, but a useful proxy for an uncertain route. ([[posts/writing-code-coding-agents-can-navigate]])
+- Zup's CodeGen keeps a durable timeline of model responses, tool calls, and transitions for debugging and compliance. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- Inspect autonomous trajectories when measuring outcomes: passing after unsafe commands, excessive retries, or accidental network access is not a clean success. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 ## Tensions and open questions
 
@@ -26,3 +28,5 @@ The final diff does not show why the agent chose its files, which tools it ignor
 - [[concepts/context-engineering]]
 - [[concepts/structural-erosion]]
 - [[posts/writing-code-coding-agents-can-navigate]]
+- [[tools/zup-codegen]]
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]

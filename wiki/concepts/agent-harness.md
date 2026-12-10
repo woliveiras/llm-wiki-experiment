@@ -18,12 +18,15 @@ The environment around an agent in a real project: repo instructions, coding con
 - The proposed reference architecture runs from task normalization and risk classification through semantic localization, structural impact mapping, independent oracle construction, implementation, deterministic gates, independent evaluation, human review, an evidence manifest, and longitudinal evaluation. The post says no study evaluated it as a whole. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The harness itself should be measured with ablations; see [[concepts/harness-evaluation]]. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - A companion post covers the code side of the harness: rules in AGENTS.md for naming, boundaries, and wiring, plus a navigability review pass. It says harness-level impact analysis and code-level searchable wiring are both needed. ([[posts/writing-code-coding-agents-can-navigate]])
+- The platform post says its ten recurring layers (client, identity, gateway, router, inference, fallback, tools, sandbox, observability, versioned configuration) together form the coding-agent harness, with its diagram focused on who operates each layer. See [[concepts/internal-coding-agent-platform]]. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 ## Tensions and open questions
 
 > Maintainer note: the post puts context (AGENTS.md, docs, logs, prior attempts) under "the harness" in its loop anatomy, which overlaps with [[concepts/context-engineering]]. It does not separate the two.
 
 > Maintainer note: the two posts frame the harness differently. [[posts/hype-check-on-loop-engineering]] treats it as operating context (instructions, skills, hooks) that a loop invokes, and lists verification steps as one ingredient. [[posts/how-to-build-a-reliable-coding-agent-harness]] makes verification, workflow control, and completion decisions central, which covers ground the hype check assigns to the loop (verifiers, stop decisions). The definitions overlap but are not identical, and neither post references the other.
+
+> Maintainer note: the platform post adds a third framing: the harness as company-operated infrastructure (identity, gateways, routing, inference). It links the harness post for verification and does not engage the hype check's definition.
 
 ## Related
 
@@ -44,3 +47,5 @@ The environment around an agent in a real project: repo instructions, coding con
 - [[concepts/harness-evaluation]]
 - [[concepts/proportional-verification]]
 - [[posts/writing-code-coding-agents-can-navigate]]
+- [[concepts/internal-coding-agent-platform]]
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
