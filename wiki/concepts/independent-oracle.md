@@ -14,6 +14,7 @@ The post's oracle requirement: a test suite needs information that did not origi
 - The changed code may not run at all. Of 4,387 agent PRs that modified code under test, 50.4% contained no test changes. Agent-added tests increased diff coverage in 35.9% of the Java cases and 22.5% of the Python cases. ([[posts/how-to-build-a-reliable-coding-agent-harness]], [[sources/dipongkor-agentic-pr-coverage-2026]])
 - Coverage shows unexecuted changes, not wrong expectations. The post suggests changed-code and branch coverage, explicit error scenarios, and integration validation where unit tests cannot reach a boundary. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Protect independent tests from the implementation agent. Acceptance criteria should exist before implementation, and held-out scenarios should be preserved. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- The 3D printing post treats the physical print as the last check on a slicing hypothesis. A Preview screenshot can support a review, but it cannot show that the print will succeed. ([[posts/ai-agent-3d-printing-creality-k2]], [[tools/creality-print]])
 
 ## Tensions and open questions
 
@@ -23,6 +24,8 @@ The post's oracle requirement: a test suite needs information that did not origi
 
 > Maintainer note: The test-writing study measured test volume in a lightweight agent environment, not in a production harness. The post says it does not show that tests are useless.
 
+> Maintainer note: The 3D printing post does not use the term "oracle." Reading a physical print as an independent check on a setting is this wiki's synthesis, not the post's claim.
+
 ## Related
 
 - [[concepts/mutation-testing]]
@@ -31,3 +34,5 @@ The post's oracle requirement: a test suite needs information that did not origi
 - [[concepts/executable-controls]]
 - [[concepts/loop-failure-modes]]
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
+- [[posts/ai-agent-3d-printing-creality-k2]]
+- [[concepts/agent-skills]]

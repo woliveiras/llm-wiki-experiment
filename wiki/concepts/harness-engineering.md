@@ -40,3 +40,5 @@ The environment around an agent inside a real project: repository instructions, 
 - [[posts/why-git-worktrees-matter-coding-agents]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[concepts/agent-skills]]
+- [[posts/ai-agent-3d-printing-creality-k2]]

@@ -3,7 +3,7 @@
 Catalog of every wiki page. Read this first.
 
 ## Posts
-
+- [[posts/ai-agent-3d-printing-creality-k2]] — Describes an Agent Skill the author built for his Creality K2 workflow, and why it stops short of replacing test prints.
 - [[posts/coding-agent-execution-boundaries]] — A post arguing that a Git worktree is only one layer of a coding agent's execution boundary.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — Argues companies unbundle AI coding subscriptions, moving control in-house first and adding private inference only where internal evaluations justify it.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — Argues a reliable coding-agent harness must make the repository navigable for agents and move verification into executable, independent, measurable checks.
@@ -13,10 +13,11 @@ Catalog of every wiki page. Read this first.
 - [[posts/writing-code-coding-agents-can-navigate]] — Argues navigable code cuts an agent's search and revisits without making it more correct, and turns naming, boundary, and dependency evidence into coding and review rules.
 - [[posts/your-code-looks-professional-can-you-explain-it]] — Argues AI-assisted code can look sophisticated while its author lacks understanding, with five questions to test it.
 
-## Concepts
 
+## Concepts
 - [[concepts/acceleration-and-exploration]] — Two modes of using a code model: speeding up a known solution, or helping define one.
 - [[concepts/agent-navigation]] — How a coding agent finds the full set of files and dependencies a change touches, shaped by repository structure and names.
+- [[concepts/agent-skills]] — A packaged set of instructions, references, and optional tools that an agent loads when a task matches its purpose.
 - [[concepts/agentic-loop]] — A repeated act, observe, and decide cycle that drives an agent toward a goal.
 - [[concepts/ai-gateway]] — One model-neutral endpoint that centralizes credentials, policy, metadata, routing, and cost attribution between tools and model backends.
 - [[concepts/ambient-authority]] — Ambient authority is what an agent can use simply because its environment holds it: inherited credentials, agent sockets, cloud CLI profiles, credential helpers, and production variables.
@@ -54,13 +55,15 @@ Catalog of every wiki page. Read this first.
 - [[concepts/task-service-resources]] — Task-specific service resources are databases, schemas, queues, buckets, tenants, storage prefixes, or ports allocated to one task, so that mutable application state from different tasks does not collide.
 - [[concepts/trajectory-telemetry]] — Recorded actions of an agent run (reads, tools, gates, permissions) kept as evidence beyond the final diff.
 
-## Tools
 
+## Tools
 - [[tools/claude-code]] — Anthropic's coding agent, named as the environment for two cited studies.
 - [[tools/code-puppy]] — Walmart's open-source, MIT-licensed coding agent with multiple providers and local endpoints.
 - [[tools/codecompose]] — Meta's internal completion system on a fine-tuned InCoder model, with 2023 deployment figures.
 - [[tools/codefuse]] — Ant Group's CodeFuse program, including the 13-billion-parameter CodeFuse-13B model and IDE integrations.
 - [[tools/codex]] — OpenAI's coding agent, cited for managed worktree chats in the desktop app and a container-based cloud product.
+- [[tools/creality-k2]] — Creality K2 Combo, the printer the post's author uses and the family its skill covers.
+- [[tools/creality-print]] — Slicer software the post uses with the K2, for finding settings and reviewing Preview.
 - [[tools/cursor]] — Coding-agent product cited for local worktree agents and cloud background agents in isolated remote machines.
 - [[tools/docker]] — Docker is the container engine and CLI that the post uses for its practical examples.
 - [[tools/fastapi]] — Python web framework built on Starlette and Pydantic, with the `fastapi` CLI used for dev and run.
@@ -69,6 +72,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/git]] — Version-control system behind `git worktree`, with its shared and per-worktree state and version history.
 - [[tools/github-copilot]] — GitHub's AI coding assistant, the subject of two studies cited by the code-understanding post.
 - [[tools/jetbrains-mellum]] — JetBrains' code-completion model under four billion parameters, with cloud, local, and enterprise options.
+- [[tools/k2-3d-printing-skill]] — GitHub repository for the author's Agent Skill for the Creality K2 family, with optional read-only file tools.
 - [[tools/mini-swe-agent]] — Lightweight agent setup named for a SWE-bench agent-generated-tests study.
 - [[tools/mistral-code]] — Mistral's enterprise coding product with four model classes and private deployment options.
 - [[tools/ollama]] — Local model runtime used in Infralovers' shared Mac Mini test and for local Mellum.
@@ -77,6 +81,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/pnpm]] — pnpm is a JavaScript package manager.
 - [[tools/pydantic]] — Data validation and serialization library used by FastAPI.
 - [[tools/qoder]] — Alibaba's agentic coding platform, reported as the replacement for Claude Code.
+- [[tools/skills-cli]] — Command-line installer for Agent Skills, run as `npx skills add`.
 - [[tools/sonarqube]] — Code-quality analysis platform whose violation counts served as clean-code proxies in one study.
 - [[tools/starlette]] — Lightweight ASGI web toolkit that FastAPI builds on.
 - [[tools/uv]] — Python package and project manager; `uv run` prepares the project environment and runs a command in it.
@@ -84,8 +89,8 @@ Catalog of every wiki page. Read this first.
 - [[tools/vllm]] — Inference server; the post cites its prefix-caching behavior.
 - [[tools/watchfiles]] — Filesystem change-notification library used for auto-reload.
 
-## Sources
 
+## Sources
 - [[sources/addy-osmani-loop-engineering]] — Osmani, _Loop Engineering_ (June 2026, as listed).
 - [[sources/ahmad-comprehension-debt-2026]] — Ahmad, _Comprehension Debt in GenAI-Assisted Software Engineering Projects_ (arXiv 2604.13277, 2026).
 - [[sources/al-madi-copilot-readability-2022]] — Al Madi, readability and visual inspection of GitHub Copilot code (ASE 2022).
@@ -116,6 +121,8 @@ Catalog of every wiki page. Read this first.
 - [[sources/compose-ps]] — Docker Compose CLI reference for `ps`, listed by the post for inspecting a project before cleanup.
 - [[sources/compose-service-reference]] — Docker Compose file reference for services, listed by the post for `container_name`, ports, and volume behavior.
 - [[sources/compose-volume-reference]] — Docker Compose file reference for volumes, listed by the post for the rule that custom global names and `external: true` volumes escape project naming.
+- [[sources/creality-cloud]] — Creality Cloud model website, named as a place the author downloaded models.
+- [[sources/creality-support-wiki]] — Creality's support wiki, listed in the K2 post's references only.
 - [[sources/cursor-3-changelog]] — Cursor, _Cursor 3: New Cursor Interface_ (date not listed).
 - [[sources/cursor-background-agents]] — Cursor, background agents documentation (date not listed).
 - [[sources/cursor-cloud-agent-security]] — Cursor documentation on Cloud Agent security, cited by the post for its dedicated managed Firecracker microVM.
@@ -164,6 +171,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on self-hosted Duo models and the AI gateway.
 - [[sources/infralovers-mac-mini-opencode-2026]] — Infralovers, Mac Mini and OpenCode proof of concept (March 3, 2026).
 - [[sources/jetbrains-mellum-training-2025]] — JetBrains, how Mellum was trained for code completion (April 2025).
+- [[sources/k2-3d-printing-skill-repository]] — GitHub repository for the K2 3D Printing Agent Skill, cited for its contents and install command.
 - [[sources/kilo-what-is-loop-engineering]] — Kilo article on loop engineering and AI feedback loops (June 2026, as listed).
 - [[sources/konstantinou-coding-before-testing-2026]] — Konstantinou et al., _On the Risk of Coding Before Testing_ (arXiv 2607.05139, 2026, as listed).
 - [[sources/kruchten-technical-debt-2012]] — Kruchten et al., _Technical Debt: From Metaphor to Theory and Practice_ (IEEE Software 2012).
@@ -172,6 +180,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/linux-capabilities-manual]] — Linux manual page for capabilities, listed by the post for splitting root privileges into narrower permissions.
 - [[sources/linux-cgroups-v2]] — Linux kernel documentation for control groups v2, listed by the post for CPU, memory, PID, and I/O accounting and limits.
 - [[sources/linux-namespaces-manual]] — Linux manual page for namespaces, listed by the post for the process, mount, network, and user isolation mechanisms behind containers.
+- [[sources/makerworld]] — MakerWorld model website, named as a place the author downloaded models.
 - [[sources/meta-codecompose-2023]] — Meta, _AI-assisted Code Authoring at Scale_ (2023, as listed; arXiv 2305.12050).
 - [[sources/microsoft-containers-vs-vms]] — Microsoft documentation comparing containers and virtual machines, listed by the post.
 - [[sources/microsoft-windows-container-security]] — Microsoft documentation on Windows container security boundaries, listed by the post.
@@ -197,6 +206,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/pnpm-git-worktrees]] — pnpm documentation on Git worktrees and shared-store trust, listed by the post.
 - [[sources/pnpm-supply-chain-security]] — pnpm documentation on supply-chain security, cited by the post as a reminder that installing packages is both state management and a software-trust decision.
 - [[sources/postgres-docker-image-pgdata]] — PostgreSQL Docker Official Image documentation on `PGDATA` and volume paths, listed by the post for its Compose database example.
+- [[sources/printables]] — Printables model website, named as a place the author downloaded models.
 - [[sources/pydantic-docs]] — Pydantic documentation for data validation and serialization.
 - [[sources/qiao-genai-code-comprehension-review-2025]] — Qiao et al., systematic review of GenAI assistants for code comprehension (TOCE 2025).
 - [[sources/reuters-alibaba-claude-code-ban-2026]] — Reuters, via Investing.com, on Alibaba's Claude Code decision (July 3, 2026, as listed).
@@ -207,6 +217,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/sglang-hyperparameter-tuning-docs]] — SGLang documentation on serving hyperparameters.
 - [[sources/shinn-reflexion-2023]] — Shinn et al., Reflexion (arXiv 2303.11366, 2023).
 - [[sources/simon-willison-designing-agentic-loops]] — Simon Willison, _Designing agentic loops_ (September 2025, as listed).
+- [[sources/skills-cli-docs]] — Documentation for the skills CLI, linked for installing Agent Skills.
 - [[sources/skitka-automation-bias-1999]] — Skitka et al., _Does Automation Bias Decision-Making?_ (IJHCS 1999).
 - [[sources/starlette-source-applications]] — Starlette source file `applications.py` on GitHub (master branch, as listed).
 - [[sources/starlette-website]] — Starlette project website.
@@ -226,3 +237,4 @@ Catalog of every wiki page. Read this first.
 - [[sources/yao-react-2022]] — Yao et al., ReAct (arXiv 2210.03629, 2022).
 - [[sources/zhou-lats-2023]] — Zhou et al., Language Agent Tree Search (arXiv 2310.04406, 2023).
 - [[sources/zup-internal-coding-agent-2026]] — Zup Innovation, _Building an Internal Coding Agent_ (arXiv 2604.09805, April 2026, preprint as listed by the post).
+
