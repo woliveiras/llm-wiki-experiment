@@ -7,6 +7,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — Argues a reliable coding-agent harness must make the repository navigable for agents and move verification into executable, independent, measurable checks.
 - [[posts/hype-check-on-loop-engineering]] — Hype check arguing loop engineering is a real but narrower practice than its coverage suggests.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — Walkthrough of what `uv run fastapi dev` starts, from environment setup through ASGI, auto-reload, and the limits of the dev server.
+- [[posts/writing-code-coding-agents-can-navigate]] — Argues navigable code cuts an agent's search and revisits without making it more correct, and turns naming, boundary, and dependency evidence into coding and review rules.
 - [[posts/your-code-looks-professional-can-you-explain-it]] — Argues AI-assisted code can look sophisticated while its author lacks understanding, with five questions to test it.
 
 ## Concepts
@@ -22,6 +23,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/dev-server-vs-production]] — Why a dev server optimized for fast feedback is not a production setup.
 - [[concepts/executable-controls]] — Workflow requirements enforced by gates or state transitions, as opposed to instructions the model is asked to follow.
 - [[concepts/harness-engineering]] — The operating environment that makes a coding agent useful, at project level or as the execution and verification system around the model.
+- [[concepts/hidden-dependencies]] — Structural dependencies, such as imports, inheritance, instantiation, and registration, that a change needs but text search for the task's words does not reveal.
 - [[concepts/illusion-of-explanatory-depth]] — Belief that one understands a mechanism better than one does, until asked to explain it.
 - [[concepts/independent-oracle]] — Tests or evaluators that can contradict an implementation because they carry information not drawn from it.
 - [[concepts/lifespan-events]] — Startup and shutdown hooks an ASGI app runs once per server process, re-run on every reload.

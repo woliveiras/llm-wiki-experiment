@@ -12,6 +12,7 @@ arXiv preprint by Paipuru (2026) that measures how often a coding agent uses a g
 ## Cited by
 
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] (body and References)
+- [[posts/writing-code-coding-agents-can-navigate]] (body and References)
 
 ## Used to support
 
@@ -19,3 +20,5 @@ arXiv preprint by Paipuru (2026) that measures how often a coding agent uses a g
 - Adoption varied by task type, with 0% on structural tasks even under an explicit instruction. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Semantic retrieval (BM25) and structural graph navigation led on different task types. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Study design: one FastAPI application of about 3,500 lines, 30 tasks, Claude Sonnet 4.5 through Claude Code. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- On hidden-dependency tasks, required-file coverage (ACS) was 76.2% for vanilla navigation, 78.2% for BM25, and 99.4% for graph navigation, in one FastAPI repository. The navigable-code post uses this as the Navigation Paradox. ([[posts/writing-code-coding-agents-can-navigate]])
+- The paradox example: a logger parameter on `BaseRepository.__init__` also requires a file that instantiates repositories through `get_repository()`, which shares no words with the task. ([[posts/writing-code-coding-agents-can-navigate]])

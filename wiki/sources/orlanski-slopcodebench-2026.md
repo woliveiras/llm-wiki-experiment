@@ -12,6 +12,7 @@ arXiv preprint by Orlanski et al. (2026) introducing SlopCodeBench, a sequential
 ## Cited by
 
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] (body and References)
+- [[posts/writing-code-coding-agents-can-navigate]] (body and References)
 
 ## Used to support
 
@@ -19,3 +20,4 @@ arXiv preprint by Orlanski et al. (2026) introducing SlopCodeBench, a sequential
 - Structural erosion rose in 77% of trajectories and verbosity in 75.5%. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Quality prompts reduced initial erosion but not the rate of degradation. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Study design: 15 coding agents, 36 problems, 196 sequential checkpoints. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- Explicit quality prompts reduced initial verbosity by up to 34.8%. Across prompt strategies, cost per checkpoint rose 12.1% and aggregate strict correctness fell 2.3 percentage points. ([[posts/writing-code-coding-agents-can-navigate]])

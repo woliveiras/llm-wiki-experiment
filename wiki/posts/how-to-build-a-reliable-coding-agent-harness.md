@@ -53,6 +53,7 @@ A coding agent can find the right files, pass the build, and still leave a wrong
 ## Related posts
 
 - [[posts/hype-check-on-loop-engineering]]. Both treat the environment around the agent as the control system. The hype check focuses on loop design and six loop metrics; this post focuses on navigation and verification evidence.
+- [[posts/writing-code-coding-agents-can-navigate]]. The companion article on writing navigable code. This post covers the harness around the model; that one covers the code the agent navigates. Both cite the same cleanliness, identifier, CodeCompass, and SlopCodeBench evidence.
 - [[posts/your-code-looks-professional-can-you-explain-it]]. This post links to it for the gap between polished code and real understanding.
 - The post links to `/posts/code-review-in-the-ai-era-we-need-to-change/`, which is not in the wiki and was not ingested.
 

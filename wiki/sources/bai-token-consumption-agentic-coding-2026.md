@@ -12,6 +12,7 @@ arXiv preprint by Bai et al. (2026) that measures and predicts token consumption
 ## Cited by
 
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] (body and References)
+- [[posts/writing-code-coding-agents-can-navigate]] (body and References)
 
 ## Used to support
 

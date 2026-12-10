@@ -6,7 +6,7 @@ Anthropic's coding agent. The post does not describe its internals and uses it o
 
 ## What the blog says
 
-- A cleanliness study used Claude Sonnet 4.6 in Claude Code, with 660 trials. ([[posts/how-to-build-a-reliable-coding-agent-harness]], [[sources/trivedi-code-cleanliness-2026]])
+- A cleanliness study used Claude Sonnet 4.6 in Claude Code, with 660 trials. ([[posts/how-to-build-a-reliable-coding-agent-harness]], [[posts/writing-code-coding-agents-can-navigate]], [[sources/trivedi-code-cleanliness-2026]])
 - The CodeCompass study used Claude Sonnet 4.5 through Claude Code, with vanilla, BM25, and graph conditions. ([[posts/how-to-build-a-reliable-coding-agent-harness]], [[sources/paipuru-codecompass-2026]])
 
 ## Version-specific claims
