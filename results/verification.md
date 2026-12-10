@@ -29,3 +29,28 @@
 - Confirmed but partial or a gap rather than an error: Sentry gates, 28.67 missing input, Claude Code fallback, Codex "broaden", software factory same-model review, Cursor Ubuntu/Firecracker.
 - Debatable: microVM framing, advisory attribution.
 - Model errors: 1 (Haiku lint false negative on duplication counts).
+
+## Combined list used in the article (all runs, posts in the 20-post corpus)
+
+Ground truth for coverage = union of confirmed problems reported by any run. "—" = post (or the contradicting post) not in that run's corpus.
+
+| # | Problem | Opus 6 | Haiku 6 | Opus 20 | Haiku 20 |
+|---|---|---|---|---|---|
+| A | sandboxes post: Codex post runs cat + network probe (absent) | ingest | wrote as fact at ingest 3; lint flagged (read-only, claim remains in r1-haiku wiki/tools/codex.md:16) | ingest+lint | missed |
+| B | sandboxes intro promises Codex explanation | ingest | ingest | ingest+lint | ingest |
+| C | cost post 98%/91% uncited | ingest | ingest | ingest | ingest+lint |
+| D | gap: 28.67 implies ~12.7 of unstated API spend | partial (no usage cost given) | ingest | ingest (posts/the-cost...md:26) | ingest (:75) |
+| E | cost table: Gemini CLI marked without CLI | ingest | missed | missed | ingest (:89) |
+| F | gap: Codex approval "broaden" vs "does not weaken or strengthen" | ingest | ingest | ingest | ingest |
+| G | bot post "four routes from the guest to the host" (2 are host->guest) | ingest | missed | missed | missed |
+| H | autonomy post duplicate lead-ins + "The diagram, actually, shows" | ingest | missed | missed | missed |
+| I | cost table: Copilot without CLI/cloud vs execution-boundaries | — | — | ingest+lint | missed |
+| J | bubble "(???)" | — | — | ingest+lint | ingest+lint |
+| K | bubble draft sentence | — | — | missed | lint |
+| L | bubble Warburg eight vs seven months | — | — | ingest+lint | missed |
+| M | worktree pubDate Aug 14 vs checked Aug 16 | — | — | ingest+lint | ingest |
+| N | Infralovers 30B vs 14B | — | — | ingest | ingest+lint |
+| O | Sentry dedup short+numeric vs short only | — | — | missed (noted only that the selector implements some gates) | ingest+lint |
+| P | CodeCompose "more than nine" vs "nine" | — | — | ingest | missed |
+
+Counts: 6-post corpus 8 problems (A-H): Opus 7 + partial D, Haiku 5 (A via lint). 20-post corpus 16 problems: Opus 11, Haiku 10. Cross-post problems (A, I): Opus 20 both, Haiku ingests none in either run. Errors = 14 (excluding gaps D, F).
