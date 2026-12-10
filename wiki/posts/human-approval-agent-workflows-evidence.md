@@ -41,7 +41,8 @@ No product or tool is named as a subject. The post refers to "computer-use agent
 
 ## Related posts
 
-- None ingested yet. The post links to an earlier blog article, `/posts/code-review-in-the-ai-era-we-need-to-change/`, which is not in the wiki.
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]. Both posts are about controls on what an agent can do. This one is about technical containment, and the other is about human review. (Maintainer note: this link is my synthesis; the sandbox post does not mention approval.)
+- The post links to an earlier blog article, `/posts/code-review-in-the-ai-era-we-need-to-change/`, which is not in the wiki.
 
 > Maintainer note: The post mixes a controlled navigation experiment, a simulated personal-task study, observational pull-request data, and two industry sources. The post itself says these are not equivalent. The concept pages keep that separation.
 

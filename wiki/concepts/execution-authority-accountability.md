@@ -23,4 +23,5 @@ The post's three-way distinction between who performs an agent-assisted task, wh
 
 - [[concepts/developer-intervention-points]]
 - [[concepts/human-oversight-strategies]]
+- [[concepts/process-sandbox]]. Maintainer note: my synthesis. A sandbox policy sets what a process may do without a person approving each action.
 - [[posts/human-approval-agent-workflows-evidence]]
