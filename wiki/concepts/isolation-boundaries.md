@@ -50,3 +50,5 @@ The worktree post replaces the shorthand "branch = history isolation, worktree =
 - [[concepts/approval-policy]]
 - [[concepts/task-environment-lifecycle]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[concepts/process-boundary-inheritance]]
+- [[posts/how-codex-sandboxes-local-commands]]

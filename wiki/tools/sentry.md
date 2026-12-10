@@ -36,3 +36,4 @@ The post uses Sentry SaaS as the source of production telemetry, read through th
 - [[sources/sentry-api-rate-limits]]
 - [[sources/sentry-mcp-docs]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[tools/gvisor]] (name collision only: gVisor's Sentry component is unrelated)

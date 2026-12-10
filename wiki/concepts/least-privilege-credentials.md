@@ -43,3 +43,5 @@ Scoping tokens and accounts to the minimum repositories, actions, and budgets a 
 - [[posts/coding-agent-execution-boundaries]]
 - [[tools/sentry]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[tools/model-context-protocol]]
+- [[concepts/permission-profile]]

@@ -20,6 +20,7 @@ An approval policy decides which agent operations need human consent; it is a de
 - A permission policy (allow, block, ask) does not by itself explain how a system decides which actions need approval; that is the job of an escalation mechanism. See [[concepts/human-oversight-strategies]]. ([[posts/human-approval-agent-workflows-evidence]])
 - "An approval button records a decision", not what the person checked or what evidence supported it. ([[posts/human-approval-agent-workflows-evidence]])
 - In Yan's study, user-authored permission rules cut approval requests but not reliably total intervention time, and blocked fewer out-of-scope actions than per-action approval; 81.4% of rules chose "ask." ([[posts/human-approval-agent-workflows-evidence]])
+- In Codex, an approval policy decides whether an action may run or retry without separate approval, and "does not weaken or strengthen the OS sandbox"; the [[concepts/permission-profile]] decides which operations are possible. An approved command can still fail on a profile denial. ([[posts/how-codex-sandboxes-local-commands]])
 
 ## Tensions and open questions
 
@@ -28,6 +29,8 @@ An approval policy decides which agent operations need human consent; it is a de
 > Maintainer note: earlier posts discuss approval of individual agent operations (commands, file edits). The Sentry triage post approves whole tasks before delegation. Both treat approval as one layer among sandboxing, credentials, and review.
 
 > Maintainer note: the evidence post questions approval from the human side: earlier posts treat approval as a boundary layer, while this one asks what the approver can actually know and change. See [[concepts/execution-authority-accountability]].
+
+> Maintainer note: the Codex post says approval does not change the sandbox, but also that "an approval can broaden the available action for a session." It does not explain how both hold; possibly approval of an escalated or out-of-sandbox action. Worth a human look.
 
 ## Related
 
@@ -47,3 +50,5 @@ An approval policy decides which agent operations need human consent; it is a de
 - [[concepts/human-oversight-strategies]]
 - [[concepts/execution-authority-accountability]]
 - [[posts/human-approval-agent-workflows-evidence]]
+- [[concepts/permission-profile]]
+- [[posts/how-codex-sandboxes-local-commands]]

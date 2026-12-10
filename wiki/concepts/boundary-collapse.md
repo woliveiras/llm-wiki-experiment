@@ -36,3 +36,4 @@ The execution-boundaries post lists configurations that "collapse the intended b
 - [[sources/docker-bind-mounts]]
 - [[sources/github-ssh-agent-forwarding]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[concepts/process-boundary-inheritance]]

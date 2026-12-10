@@ -17,6 +17,7 @@ At a simplified level, Git has an object database (commits, trees, blobs, tags),
 - A branch is a movable ref naming a line of development, and a worktree is another checked-out view of the same repository; "neither creates another machine." ([[posts/coding-agent-execution-boundaries]])
 - A linked worktree's top-level `.git` is usually a file pointing to the common Git directory, often through an absolute host path that may not exist inside a container. ([[posts/coding-agent-execution-boundaries]])
 - `git worktree remove` normally refuses tracked changes or untracked files without force, but ignored files do not make a worktree dirty and can be deleted; run removal from outside the linked worktree. ([[posts/coding-agent-execution-boundaries]])
+- If a sandboxed install script modifies an ignored `node_modules`, Git may show a clean source diff even though executable code changed. ([[posts/how-codex-sandboxes-local-commands]])
 
 ## Version-specific claims
 
@@ -42,3 +43,4 @@ At a simplified level, Git has an object database (commits, trees, blobs, tags),
 - [[concepts/task-environment-lifecycle]]
 - [[sources/git-status-docs]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[posts/how-codex-sandboxes-local-commands]]

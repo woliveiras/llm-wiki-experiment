@@ -14,6 +14,7 @@ The execution-boundaries post uses the OCI Linux runtime configuration as its mo
 - A VM gives its own guest kernel behind a hypervisor; a microVM is "an optimized VM design, not a security level." Writable shares, forwarded SSH agents, open networking, and production credentials can still collapse it. See [[tools/firecracker]]. ([[posts/coding-agent-execution-boundaries]])
 - Non-root users, dropped capabilities, retained seccomp, read-only root filesystems, network limits, and resource limits each answer a specific failure mode; resource limits are availability controls, not confidentiality controls. ([[posts/coding-agent-execution-boundaries]])
 - The worktree post lists the container as giving configurable filesystem, process, dependency, user, and network boundaries, and warns it is not safe with broad mounted secrets. ([[posts/why-git-worktrees-matter-coding-agents]])
+- Bubblewrap uses mount and network namespaces like a conventional Linux container, and both leave system calls to the host kernel; gVisor's Sentry or a microVM's guest kernel handle them instead. See [[tools/bubblewrap]], [[tools/gvisor]]. ([[posts/how-codex-sandboxes-local-commands]])
 
 ## Tensions and open questions
 
@@ -36,3 +37,6 @@ The execution-boundaries post uses the OCI Linux runtime configuration as its mo
 - [[sources/microsoft-windows-container-isolation-modes]]
 - [[posts/coding-agent-execution-boundaries]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
+- [[tools/bubblewrap]]
+- [[tools/gvisor]]
+- [[posts/how-codex-sandboxes-local-commands]]

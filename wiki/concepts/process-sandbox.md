@@ -18,12 +18,20 @@ OS-level restriction of a coding agent's shell, so a misled or compromised proce
 - Copilot CLI's local sandbox, when enabled, leaves network and Git/GitHub credentials available by default. ([[posts/coding-agent-execution-boundaries]])
 - A sandbox limits what a process can do; a permission decides whether it needs consent. See [[concepts/approval-policy]]. ([[posts/coding-agent-execution-boundaries]])
 - Network restrictions need exceptions for registries, source hosts, and model APIs; DNS, proxies, control sockets, and tool integrations may sit outside a simple allowlist. ([[posts/coding-agent-execution-boundaries]])
+- The Codex post describes a host process sandbox: the command keeps the host OS, which applies filesystem and network policy to the process and its descendants. Codex uses Seatbelt on macOS, Bubblewrap on Linux, and is moving to Microsoft eXecution Container on compatible Windows devices. See [[tools/seatbelt]], [[tools/bubblewrap]], [[tools/microsoft-execution-container]]. ([[posts/how-codex-sandboxes-local-commands]])
+- What a Codex sandbox permits comes from a [[concepts/permission-profile]]; the default `:workspace` profile restricts writes and network but may still allow reads the host account can make. ([[posts/how-codex-sandboxes-local-commands]])
+- A process can be isolated from a directory yet still reach a database or send a request, or be cut off from the network while keeping local file access; network is a separate decision. ([[posts/how-codex-sandboxes-local-commands]])
+- The sandbox is attached to the launched process, not the repository: editors, terminals, long-running services, and local MCP servers sit outside it, and repository state can carry effects to them. See [[concepts/process-boundary-inheritance]]. ([[posts/how-codex-sandboxes-local-commands]])
 
 ## Tensions and open questions
 
 > Maintainer note: the post cites Codex and Anthropic sandboxing documentation but does not describe how either product implements sandboxing.
 
 > Maintainer note: the earlier note that no post describes how Codex or Claude Code implement sandboxing is now partly answered by [[posts/coding-agent-execution-boundaries]], which summarizes their documented execution models as of August 15, 2026. It still gives no implementation details.
+
+> Maintainer note: [[posts/how-codex-sandboxes-local-commands]] (2026-11-23) now gives Codex implementation details (Seatbelt, Bubblewrap, MXC, profiles), closing the gap noted above for Codex. Claude Code implementation is still undescribed.
+
+> Maintainer note: the hype check's framing that a sandbox stops reading local secrets is narrower in the Codex post: the default workspace profile does not block reads unless a rule denies them. Both views stand; the later post is more specific to one product's default.
 
 ## Related
 
@@ -44,3 +52,9 @@ OS-level restriction of a coding agent's shell, so a misled or compromised proce
 - [[sources/claude-code-sandboxing-docs]]
 - [[sources/github-copilot-cloud-local-sandboxes]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[concepts/permission-profile]]
+- [[concepts/process-boundary-inheritance]]
+- [[tools/bubblewrap]]
+- [[tools/seatbelt]]
+- [[tools/microsoft-execution-container]]
+- [[posts/how-codex-sandboxes-local-commands]]

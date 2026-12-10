@@ -15,6 +15,9 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - Codex local tasks run commands locally by default under platform-specific OS sandbox controls, with a separate approval policy; both are configurable and can be deliberately bypassed, and a local sandbox is not a container or VM. ([[posts/coding-agent-execution-boundaries]])
 - Codex cloud uses an OpenAI-managed isolated container with setup, network, secret, and caching policies; setup and agent phases have different access, and "container does not mean absolute containment." ([[posts/coding-agent-execution-boundaries]])
 - Outside coding: the author kept 3D printing conversations in a Codex project, whose memory accumulated his setup; he then had Codex interview him about requirements and turned the method into an Agent Skill. See [[concepts/agent-skill]]. ([[posts/ai-agent-3d-printing-creality-k2]])
+- Local commands are bounded by a [[concepts/permission-profile]] (built-in `:workspace` or custom under `CODEX_HOME`), an approval policy, and a platform backend: Seatbelt via `sandbox-exec` on macOS, Bubblewrap on Linux, and a transition to MXC on Windows. ([[posts/how-codex-sandboxes-local-commands]])
+- Configuration keys: `default_permissions`, `[permissions]`, and legacy `sandbox_mode` / `sandbox_workspace_write`; a loaded `sandbox_mode` can take precedence, and managed requirements can limit profiles. ([[posts/how-codex-sandboxes-local-commands]])
+- Codex normally starts local `stdio` MCP servers from `config.toml` outside the shell sandbox; `codex sandbox` can launch a process with an explicit profile. See [[tools/model-context-protocol]]. ([[posts/how-codex-sandboxes-local-commands]])
 
 ## Version-specific claims
 
@@ -22,6 +25,7 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - Worktree and cloud behavior as documented when the post's author checked on August 16, 2026. ([[posts/why-git-worktrees-matter-coding-agents]])
 - Local sandbox and cloud container behavior as documented on August 15, 2026. The post links Codex docs on learn.chatgpt.com, while earlier posts linked developers.openai.com. ([[posts/coding-agent-execution-boundaries]])
 - The post names a Codex "project" feature with memory but gives no version or documentation link. ([[posts/ai-agent-3d-printing-creality-k2]])
+- Sandbox, profile, and backend behavior per sources dated November 18-23, 2026, including Codex CLI release 0.171.0 (November 20, 2026). The Windows move to MXC is described as a transition on compatible devices. Legacy `sandbox_mode` settings are on a compatibility path. ([[posts/how-codex-sandboxes-local-commands]])
 
 ## Related
 
@@ -45,3 +49,13 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - [[concepts/agent-skill]]
 - [[posts/ai-agent-3d-printing-creality-k2]]
 - [[tools/chatgpt]]
+- [[concepts/permission-profile]]
+- [[concepts/process-boundary-inheritance]]
+- [[tools/bubblewrap]]
+- [[tools/seatbelt]]
+- [[tools/microsoft-execution-container]]
+- [[tools/model-context-protocol]]
+- [[sources/bolin-inside-the-codex-sandbox]]
+- [[sources/openai-codex-permissions]]
+- [[sources/codex-cli-release-0-171-0]]
+- [[posts/how-codex-sandboxes-local-commands]]

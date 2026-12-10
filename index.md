@@ -7,6 +7,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/ai-agent-3d-printing-creality-k2]] — A build story (2026-08-21) about turning Codex project memory into a portable Agent Skill for learning 3D printing with a Creality K2.
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]] — An architecture proposal (2026-08-24) for weekly GitHub Actions selection of one Sentry issue, human approval in a GitHub Issue, then a bounded Copilot draft PR.
 - [[posts/coding-agent-execution-boundaries]] — A follow-up to the worktree post (2026-08-15) arguing a safe agent task environment composes source, execution, machine, service, authority, and verification boundaries.
+- [[posts/how-codex-sandboxes-local-commands]] — An explainer (2026-11-23) on how Codex permission profiles, approval policies, and OS backends bound local commands, and which processes stay outside.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — An evidence review (2026-08-09) arguing companies unbundle AI coding subscriptions into internal agents, gateways, routing, and governance, owning control before frontier inference.
 - [[posts/how-early-bubble-warnings-ai-2026]] — An analysis (2026-09-10) comparing historical bubble-warning lead times with the AI investment boom, arguing a warning's mechanism matters more than its age.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — A research synthesis (2026-08-04) proposing a coding-agent harness architecture built on navigation maps, executable controls, independent oracles, telemetry, and longitudinal evaluation.
@@ -81,6 +82,8 @@ Catalog of every wiki page. Read this first.
 - [[concepts/maker-checker-verifier]] — Maker, checker, and verifier are three roles in an agent loop that keep the agent from grading its own work.
 - [[concepts/model-routing]] — Model routing sends each coding workload to a backend chosen by task, sensitivity, latency, and cost, with controlled frontier fallback.
 - [[concepts/parallel-agents]] — Several coding agents working on one repository at once, which needs separate mutable state and still converges at integration.
+- [[concepts/permission-profile]] — A Codex permission profile is the named set of filesystem and network allowances a launched process gets; separate from approval.
+- [[concepts/process-boundary-inheritance]] — A sandbox follows the launched process and its descendants, not the repository, so other processes and later executions sit outside it.
 - [[concepts/process-sandbox]] — A process sandbox restricts what an agent's commands can reach on the filesystem and the network.
 - [[concepts/progressive-rollout]] — Starting an agent automation in report-only mode and earning each permission through measured pilot exit gates.
 - [[concepts/prompt-injection]] — Prompt injection is an attack in which untrusted content steers an agent into actions its user did not intend.
@@ -99,6 +102,7 @@ Catalog of every wiki page. Read this first.
 
 ## Tools
 
+- [[tools/bubblewrap]] — Bubblewrap is an unprivileged Linux namespace and seccomp sandbox, Codex's Linux backend.
 - [[tools/chatgpt]] — ChatGPT is OpenAI's chat product, cited as the starting point of the AI-bubble discussion timeline.
 - [[tools/claude-code]] — Claude Code is Anthropic's coding agent, cited for goal mode, hooks, sandboxing, and worktree-isolated parallel sessions.
 - [[tools/claude-mythos-preview]] — Claude Mythos Preview is an Anthropic model that Mozilla used to identify Firefox security bugs.
@@ -125,16 +129,20 @@ Catalog of every wiki page. Read this first.
 - [[tools/github-actions]] — GitHub Actions is GitHub's workflow service, used as the deterministic, versioned control plane for weekly Sentry triage.
 - [[tools/github-copilot]] — GitHub Copilot is GitHub's coding assistant, studied in cited research and offering working-tree, local, and cloud agent sessions.
 - [[tools/gitlab-duo-self-hosted]] — GitLab Duo Self-Hosted lets customers run the AI Gateway and models themselves, with paid add-on billing.
+- [[tools/gvisor]] — gVisor adds a userspace kernel (the Sentry) between an app and the host; mentioned as a contrast to Bubblewrap.
 - [[tools/jscpd]] — jscpd is a copy/paste detector; the clone-review post froze one jscpd command to measure a monorepo's production duplication.
 - [[tools/k2-3d-printing-skill]] — The author's Agent Skill for the Creality K2 family, Creality Print, filaments, slicing, troubleshooting, and maintenance.
 - [[tools/mellum]] — Mellum is JetBrains' small code-completion model trained from scratch for low-latency completion.
+- [[tools/microsoft-execution-container]] — Microsoft eXecution Container (MXC) is native Windows process isolation that Codex is transitioning to.
 - [[tools/mistral-code]] — Mistral Code is Mistral AI's enterprise coding product with a Continue-derived agent, four model classes, and private or cloud inference.
+- [[tools/model-context-protocol]] — MCP connects agents to tool servers; local stdio MCP servers run outside Codex's shell sandbox.
 - [[tools/ollama]] — Ollama is a local model runner used in the blog's shared-server and laptop examples.
 - [[tools/opencode]] — OpenCode is a model-neutral coding agent that Cloudflare and Infralovers used in front of controlled model endpoints.
 - [[tools/pnpm]] — pnpm is the package manager in the execution-boundaries post's examples and supply-chain example, and runs jscpd via `pnpm dlx` in the clone-review post.
 - [[tools/pydantic]] — Pydantic is the data validation and serialization library FastAPI uses.
 - [[tools/qoder]] — Qoder is Alibaba's agentic coding platform, reportedly replacing Claude Code for Alibaba employees.
 - [[tools/samsung-code-i]] — `code.i` is Samsung's internal coding assistant powered by the Gauss and Gauss2 model family.
+- [[tools/seatbelt]] — Seatbelt is the macOS sandbox policy Codex applies through sandbox-exec.
 - [[tools/sentry]] — Sentry is an error monitoring service whose REST API feeds the triage selector and whose beta MCP server gives an approved agent read-only context.
 - [[tools/sglang]] — SGLang is an inference server cited for the batch size, KV-cache, and memory tradeoff.
 - [[tools/skills-cli]] — The skills CLI installs Agent Skills with `npx skills add <owner>/<repo>`.
@@ -168,6 +176,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/bis-annual-economic-report-2026]] — BIS 2026 Annual Economic Report, cited for the debt-financed AI build-out and hyperscaler capex.
 - [[sources/bis-bulletin-130-ai-global-economy]] — BIS Bulletin on AI and the global economy, listed in References with no mapped claim.
 - [[sources/bis-caruana-spanish-parliament]] — BIS page for Caruana's 2017 Spanish Parliament intervention, cited for Banco de España's 2003 warning.
+- [[sources/bolin-inside-the-codex-sandbox]] — Michael Bolin's OpenAI engineering article (November 18, 2026) on the Codex sandbox.
 - [[sources/business-insider-walmart-code-puppy]] — Business Insider Japan's June 2026 article on Walmart and Code Puppy.
 - [[sources/chen-agent-generated-tests]] — Chen et al.'s 2026 arXiv preprint (v2) on the value of agent-generated tests.
 - [[sources/chen-human-oversight-computer-use-agents]] — Chaoran Chen et al.'s 2026 arXiv preprint (v2) comparing four oversight strategies for computer-use agents.
@@ -184,6 +193,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/cloudflare-internal-ai-engineering-stack]] — Cloudflare's April 20, 2026 post on its internal AI engineering stack.
 - [[sources/code-puppy-repository]] — The public GitHub repository for Code Puppy.
 - [[sources/codefuse-13b-paper]] — Ant Group's CodeFuse-13B arXiv paper (v2).
+- [[sources/codex-cli-release-0-171-0]] — Codex CLI release notes for version 0.171.0 (November 20, 2026).
 - [[sources/coreweave-10q-q2-2026]] — CoreWeave's Form 10-Q for the quarter ended June 30, 2026, cited for its debt structure.
 - [[sources/creality-cloud]] — Creality Cloud, a 3D model platform cited as a model source.
 - [[sources/creality-support-wiki]] — Creality's support wiki, listed in the 3D printing post's References.
@@ -299,6 +309,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/openai-codex-follow-a-goal]] — OpenAI Codex documentation page on following a goal.
 - [[sources/openai-codex-git-worktrees]] — OpenAI Codex documentation on Git worktrees.
 - [[sources/openai-codex-hooks]] — OpenAI Codex documentation page on hooks.
+- [[sources/openai-codex-permissions]] — OpenAI ChatGPT Learn documentation on Codex permissions (accessed November 23, 2026).
 - [[sources/openai-codex-prompting-and-goal-mode]] — OpenAI Codex documentation page on prompting and Goal mode.
 - [[sources/openai-codex-sandbox]] — OpenAI Codex documentation page on sandboxing.
 - [[sources/openai-introducing-chatgpt]] — OpenAI's "Introducing ChatGPT" page, cited for the November 30, 2022 release.

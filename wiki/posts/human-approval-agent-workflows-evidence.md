@@ -54,5 +54,6 @@ Counting how often a system asks a person for approval says nothing about whethe
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — proposes risk-based human review as one verification layer; this post finds no evidence yet that risk-based escalation is better than per-action approval. (maintainer link; neither post links the other)
 - [[posts/your-code-looks-professional-can-you-explain-it]] — automation bias and lower scrutiny of polished output, close to this post's habituation finding. (maintainer link; neither post links the other)
 - [[posts/intention-is-all-you-need]] — a later evidence-careful essay that also separates what studies measure from what they are cited for. (maintainer link; neither post links the other)
+- [[posts/how-codex-sandboxes-local-commands]] — separates Codex's approval policy from the permission profile that limits what a process can do. (maintainer link; neither post links the other)
 
 > Maintainer note: the post refers to "the previous article" describing architecture documentation and specifications. That is probably the code-review post, not an ingested one; the link to [[concepts/spec-driven-development]] would be my inference, so I did not add it.

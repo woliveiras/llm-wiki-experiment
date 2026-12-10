@@ -11,6 +11,7 @@ The post's example project runs `pnpm install`, `pnpm dev`, `pnpm db:migrate`, a
 - Installation is both a state-management operation and a software-trust decision. ([[posts/coding-agent-execution-boundaries]])
 - Shared writable package caches trade warm-start speed for a larger trust boundary and cross-task state. ([[posts/coding-agent-execution-boundaries]])
 - The clone-review post runs jscpd through `pnpm dlx jscpd@5` and checks the resolved version with `pnpm dlx jscpd@5 --version` before analysis. See [[tools/jscpd]]. ([[posts/turning-unknown-duplication-into-solid-architecture]])
+- Used as an example of process inheritance: if `pnpm test` starts a test runner that starts another executable, the child normally inherits Codex's sandbox restrictions. ([[posts/how-codex-sandboxes-local-commands]])
 
 ## Version-specific claims
 
@@ -28,3 +29,4 @@ The post's example project runs `pnpm install`, `pnpm dev`, `pnpm db:migrate`, a
 - [[tools/jscpd]]
 - [[sources/pnpm-dlx-docs]]
 - [[posts/turning-unknown-duplication-into-solid-architecture]]
+- [[posts/how-codex-sandboxes-local-commands]]

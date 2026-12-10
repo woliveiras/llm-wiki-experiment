@@ -64,3 +64,4 @@ The environment around an agent in a real project: repo instructions, coding con
 - [[posts/coding-agent-execution-boundaries]]
 - [[concepts/agent-skill]]
 - [[posts/ai-agent-3d-printing-creality-k2]]
+- [[tools/model-context-protocol]]
