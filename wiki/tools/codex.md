@@ -14,9 +14,12 @@ Codex is an agent product whose local commands run in a sandbox, made of a permi
 - Local `stdio` MCP servers configured in `config.toml` start as separate processes outside the shell sandbox ([[posts/how-codex-sandboxes-local-commands]]).
 - The post cites the Codex CLI 0.171.0 release notes (November 20, 2026) and the OpenAI Permissions and approvals docs (accessed November 23, 2026) ([[posts/how-codex-sandboxes-local-commands]]).
 - An earlier companion post in the blog runs `cat` and a network probe under different profiles to show how one filesystem or network rule changes what the process can reach ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]). That companion post is this one ([[posts/how-codex-sandboxes-local-commands]]).
+- Per the post, Codex Plus costs US$ 20, Pro is priced at US$ 100, US$ 200, or US$ 500 by usage route, and Business starts at US$ 25 per seat (Standard) or US$ 125 (Premium), with annual equivalents ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
+- The post lists Codex's CLI, IDE, app, cloud worktrees, sandboxing, skills, MCP, and subagents, and says the cloud worktree and review handoff give a clear artifact for review. API usage is billed separately ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 
 ## Version-specific claims
 
+- Plan prices are stated as of November 25, 2026, from OpenAI's pricing and ChatGPT help pages ([[sources/openai-pricing-docs]], [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]).
 - The post gives no version for the `:workspace` profile, the `sandbox_mode` compatibility path, or the Linux and macOS backends ([[posts/how-codex-sandboxes-local-commands]]).
 - The Windows transition from the earlier sandbox implementation to MXC is described without a date or version ([[posts/how-codex-sandboxes-local-commands]]).
 - Release 0.171.0 (November 20, 2026) is cited without a claim tied to it ([[sources/openai-codex-release-0-171-0]]).
@@ -33,3 +36,5 @@ Codex is an agent product whose local commands run in a sandbox, made of a permi
 - [[tools/seatbelt]]
 - [[posts/how-codex-sandboxes-local-commands]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[concepts/cost-per-accepted-task]]

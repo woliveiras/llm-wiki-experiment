@@ -23,3 +23,4 @@ The point that an approval records a decision but not what the approver checked 
 - [[concepts/review-habituation]]
 - [[concepts/developer-intervention-points]]
 - [[concepts/automated-review]]
+- [[concepts/cost-per-accepted-task]]. Maintainer note: my synthesis. The cost post defines an accepted task as one that remains maintainable, which depends on the evidence behind each acceptance.

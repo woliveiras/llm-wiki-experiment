@@ -27,4 +27,5 @@ The post groups possible developer decisions by stage ([[posts/human-approval-ag
 
 - [[concepts/execution-authority-accountability]]
 - [[concepts/approval-evidence]]
+- [[concepts/cost-per-accepted-task]]. Maintainer note: my synthesis. The cost post counts the same review and rework time, per accepted task, as part of a tool's cost.
 - [[sources/park-2026-the-work-behind-delegation]]
