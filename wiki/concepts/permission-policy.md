@@ -17,6 +17,9 @@ A policy can allow an action, block it, or ask for confirmation; on its own it d
 
 ## Related
 
+> Maintainer note: [[concepts/process-sandbox]] uses "policy" for OS-level rules the kernel enforces on a process ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]). That is a lower layer than the agent-level allow/block/ask rules here; the blog has not yet connected the two.
+
+- [[concepts/process-sandbox]]
 - [[concepts/risk-based-escalation]]
 - [[concepts/per-action-approval]]
 - [[concepts/human-oversight-of-agents]]
