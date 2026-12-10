@@ -11,7 +11,8 @@ OpenAI documentation on agent approvals and security, listed by the post among i
 ## Cited by
 
 - [[posts/coding-agent-execution-boundaries]] (References section)
+- [[posts/how-codex-sandboxes-local-commands]] (References section; no inline link in the body)
 
 ## Used to support
 
-- Listed only.
+- Listed only. Neither post links this page inline, so no claim is attributed to it. The sandbox post's approval-policy description may draw on it, but the post does not say so.

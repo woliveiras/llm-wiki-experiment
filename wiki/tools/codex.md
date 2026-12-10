@@ -15,13 +15,20 @@ OpenAI's coding agent, named by the post in two interfaces: Codex in the ChatGPT
 
 - Codex local tasks run commands locally under platform-specific OS sandbox controls, with a separate approval policy. The post says both can be configured or deliberately bypassed, and that a local sandbox is not a container or VM. ([[posts/coding-agent-execution-boundaries]], [[sources/openai-codex-sandboxing]])
 - Codex cloud runs in an OpenAI-managed isolated container with setup, network, secret, and caching policies. Setup and agent phases have different access. ([[posts/coding-agent-execution-boundaries]], [[sources/openai-codex-cloud-environments]])
+- Local commands run under a permission profile, an approval policy, and a platform backend. The profile limits what the process can access, and the approval policy decides whether an action is authorized. ([[posts/how-codex-sandboxes-local-commands]], [[concepts/permission-profile]])
+- On macOS, Codex turns the profile into a Seatbelt policy and runs the command through `sandbox-exec`. On Linux, it uses Bubblewrap, and on Windows it describes a move to Microsoft eXecution Container (MXC) on compatible devices. ([[posts/how-codex-sandboxes-local-commands]], [[tools/bubblewrap]])
+- The sandbox applies to the launched process and its descendants. Editors, terminals, long-running services, and local `stdio` MCP servers run outside the shell sandbox unless they are launched inside it. ([[posts/how-codex-sandboxes-local-commands]], [[concepts/process-scoped-sandbox]])
+- `default_permissions` selects a profile, and `[permissions]` defines custom profiles. `CODEX_HOME` defines the configuration directory. ([[posts/how-codex-sandboxes-local-commands]])
 
 ## Version-specific claims
 
 - The execution-model bullets above are the post's reading of OpenAI's documentation as checked on August 15, 2026. The post gives no product version.
 - The worktree and cloud-container behavior above is as the post documented it on August 16, 2026. The post gives no product version. Product behavior may have changed since.
+- The Seatbelt, Bubblewrap, MXC, and config-precedence claims above come from the sandbox post dated 2026-11-23. It cites Codex CLI release `rust-v0.171.0` (November 20, 2026) in its References, but ties no body claim to that release, and it gives no product version. ([[posts/how-codex-sandboxes-local-commands]], [[sources/openai-codex-release-0-171-0]])
 
 > Maintainer note: This wiki also holds OpenAI's sandbox documentation ([[sources/openai-codex-sandboxing]]). The worktree post does not discuss the sandbox, and it does not say whether a worktree-managed chat runs in that sandbox. That is not determined.
+
+> Maintainer note: The sandbox post ([[posts/how-codex-sandboxes-local-commands]]) also leaves this open. It covers local commands only and does not discuss Codex cloud or worktree-managed chats.
 
 ## Related
 
@@ -32,6 +39,10 @@ OpenAI's coding agent, named by the post in two interfaces: Codex in the ChatGPT
 - [[tools/git]]
 - [[concepts/isolation-boundaries]]
 - [[sources/openai-codex-sandboxing]]
+- [[posts/how-codex-sandboxes-local-commands]]
+- [[concepts/permission-profile]]
+- [[concepts/process-scoped-sandbox]]
+- [[tools/bubblewrap]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
 - [[posts/ai-agent-3d-printing-creality-k2]]
 - [[tools/k2-3d-printing-skill]]

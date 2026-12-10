@@ -6,6 +6,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/ai-agent-3d-printing-creality-k2]] — Describes an Agent Skill the author built for his Creality K2 workflow, and why it stops short of replacing test prints.
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]] — Argues weekly Sentry selection should use fixed rules and one human approval before GitHub Copilot gets a bounded, read-only investigation task.
 - [[posts/coding-agent-execution-boundaries]] — A post arguing that a Git worktree is only one layer of a coding agent's execution boundary.
+- [[posts/how-codex-sandboxes-local-commands]] — Explains how Codex's permission profile, approval policy, and platform backend bound a local command, and which processes stay outside the sandbox.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — Argues companies unbundle AI coding subscriptions, moving control in-house first and adding private inference only where internal evaluations justify it.
 - [[posts/how-early-bubble-warnings-ai-2026]] — Argues the age of an AI bubble warning is weak evidence, and that its mechanism and explicit endpoint decide its value.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — Argues a reliable coding-agent harness must make the repository navigable for agents and move verification into executable, independent, measurable checks.
@@ -62,8 +63,10 @@ Catalog of every wiki page. Read this first.
 - [[concepts/maker-checker-verifier]] — Role split for changing, judging, and objectively checking agent output.
 - [[concepts/model-routing]] — Choosing a model backend per request by task class, sensitivity, latency, and cost.
 - [[concepts/mutation-testing]] — Deliberate code alterations used to check whether a test suite rejects them; surviving alterations show suite gaps.
+- [[concepts/permission-profile]] — A named set of filesystem and network rules that the host backend enforces on a launched process, separate from the approval policy.
 - [[concepts/permission-versus-sandbox]] — A permission decides whether an operation needs consent.
 - [[concepts/private-inference]] — Model endpoints run inside an approved data boundary: on-premises, a private cloud account, or dedicated capacity.
+- [[concepts/process-scoped-sandbox]] — A sandbox that applies to one launched process and its inherited descendants, leaving editors, servers, and MCP servers with their own access.
 - [[concepts/proportional-verification]] — Matching verification depth to a change's risk, so routine and critical changes get different gates.
 - [[concepts/return-calculation-chain]] — The chain of costs and payments from a chip sale to the end customer, where each layer must earn enough to pay upstream.
 - [[concepts/risk-based-escalation]] — The agent continues within set boundaries and calls a person only when a mechanism flags a risky or out-of-scope action.
@@ -80,6 +83,7 @@ Catalog of every wiki page. Read this first.
 
 
 ## Tools
+- [[tools/bubblewrap]] — Linux sandboxing utility that Codex's Linux backend uses for mount, network, and seccomp controls, as the post describes it.
 - [[tools/chatgpt]] — OpenAI's chat product, whose public release starts the post's AI-bubble timeline.
 - [[tools/claude-code]] — Anthropic's coding agent, named as the environment for two cited studies.
 - [[tools/code-puppy]] — Walmart's open-source, MIT-licensed coding agent with multiple providers and local endpoints.
@@ -261,10 +265,13 @@ Catalog of every wiki page. Read this first.
 - [[sources/openai-codex-cloud-environments]] — OpenAI, Codex cloud environments (date not listed).
 - [[sources/openai-codex-follow-goals]] — OpenAI Codex docs on following a goal.
 - [[sources/openai-codex-hooks]] — OpenAI Codex docs on hooks.
+- [[sources/openai-codex-permissions]] — OpenAI Codex permissions documentation, listed by the sandbox post and not linked inline.
 - [[sources/openai-codex-prompting]] — OpenAI Codex docs on prompting and goal mode.
+- [[sources/openai-codex-release-0-171-0]] — Codex CLI release 0.171.0 (November 20, 2026), listed by the sandbox post and not tied to a claim.
 - [[sources/openai-codex-sandboxing]] — OpenAI Codex docs on the sandbox.
 - [[sources/openai-codex-skills]] — OpenAI Codex docs on Agent Skills.
 - [[sources/openai-codex-worktrees]] — OpenAI, _Git worktrees in Codex_ (date not listed).
+- [[sources/openai-inside-the-codex-sandbox]] — OpenAI engineering article "Inside the Codex sandbox" (November 18, 2026), listed by the sandbox post and not linked inline.
 - [[sources/openai-introducing-chatgpt]] — OpenAI, _Introducing ChatGPT_, cited for the November 30, 2022 public release.
 - [[sources/orlanski-slopcodebench-2026]] — Orlanski et al., _SlopCodeBench_ (arXiv 2603.24755, version 2, 2026, as listed).
 - [[sources/owasp-top-10-agentic-applications-2026]] — OWASP Top 10 for Agentic Applications for 2026 (December 2025, as listed).
