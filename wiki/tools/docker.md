@@ -16,6 +16,10 @@ A container runtime with a daemon, a CLI, a Desktop distribution for macOS and W
 - On Docker Desktop for macOS, Linux containers share one lightweight Linux VM. A task-specific VM is a different architecture. ([[posts/coding-agent-execution-boundaries]])
 - Compose `down` removes service containers and ordinary networks and keeps named volumes. `down --volumes` also removes named volumes. External networks and volumes are not removed. ([[posts/coding-agent-execution-boundaries]])
 - A Compose project name is a lifecycle and naming boundary, not authorization. ([[posts/coding-agent-execution-boundaries]])
+- A Linux container shares the runtime host's kernel. Namespaces, mounts, seccomp filters, and cgroups shape the process's view and its limits. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- Inside a container, `127.0.0.1` is the container's own loopback interface. A host service is reachable only through an explicit route, port, or forwarding rule. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- A host directory mounted into a container is host-backed. A write through the mount reaches the host directory, and a read-only mount or a copy limits that. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- On macOS, Docker Desktop's Linux containers share the Linux VM's kernel, not the macOS kernel. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 
 ## Version-specific claims
 
@@ -30,3 +34,6 @@ A container runtime with a daemon, a CLI, a Desktop distribution for macOS and W
 - [[concepts/task-service-resources]]
 - [[concepts/isolation-boundaries]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[tools/gvisor]]
+- [[concepts/kernel-boundary]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

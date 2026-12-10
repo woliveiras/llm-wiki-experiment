@@ -15,6 +15,7 @@ Permission and sandbox are separate controls. The post uses the distinction to e
 - Cursor's "Run Everything" mode auto-runs tool calls without the run-mode sandbox or classifier. The post says separate browser, deletion, and external-file protections may still intervene. ([[posts/coding-agent-execution-boundaries]])
 - GitHub Copilot's CLI runs commands on the host as the user unless a sandbox is enabled, and local sandboxing is off by default. ([[posts/coding-agent-execution-boundaries]])
 - The official documentation does not give a comparable escape-resistance benchmark, so the post says its product table cannot support a security ranking. ([[posts/coding-agent-execution-boundaries]])
+- A sandbox is a policy attached to a process that narrows its operations in the environment it runs in. It is not a separate machine. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 
 ## Tensions and open questions
 
@@ -36,3 +37,4 @@ Permission and sandbox are separate controls. The post uses the distinction to e
 - [[tools/cursor]]
 - [[tools/github-copilot]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

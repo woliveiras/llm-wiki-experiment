@@ -45,6 +45,7 @@ The body links none of these inline. They come from the post's References list.
 
 - [[posts/coding-agent-execution-boundaries]]. Builds the wider layer model for coding-agent execution. This post goes one level down into how Codex's profile, approval, and backend work together for a local command.
 - [[posts/why-git-worktrees-matter-coding-agents]]. Establishes that a worktree isolates source state, not processes. This post explains where the process-level sandbox does and does not reach.
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]. Explains the general layers (host sandbox, container, gVisor, microVM) that this post applies to one local command. The Codex post links to it.
 
 > Maintainer note: The frontmatter pubDate is 2026-11-23 and `published` is true. The references are dated November 18, 20, and 23, 2026, and the post says the Codex documentation was accessed on November 23. Recorded as the post states them.
 

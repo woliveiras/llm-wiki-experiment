@@ -15,6 +15,7 @@ The sandbox is attached to the process Codex launches, not to the repository as 
 - A development server started outside the sandbox keeps running after Codex finishes. Connecting to it can reach a service the sandbox never controlled. ([[posts/how-codex-sandboxes-local-commands]])
 - Codex normally starts a local MCP server configured in `config.toml` as a separate process outside the shell sandbox. The server may read or write host resources according to its own process permissions. ([[posts/how-codex-sandboxes-local-commands]])
 - The fact that every process uses the same repository does not place every process in the same sandbox. The post advises tracking which process holds a capability, what it can reach, and when it consumes the resource. ([[posts/how-codex-sandboxes-local-commands]])
+- A host sandbox narrows what a process can reach in the environment it already runs in. It does not create a second kernel or a copy of the host. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 
 ## Tensions and open questions
 
@@ -23,6 +24,8 @@ The sandbox is attached to the process Codex launches, not to the repository as 
 > Maintainer note: The node_modules and formatter example is an illustration. The post does not report running it.
 
 > Maintainer note: [[concepts/isolation-boundaries]] and [[posts/coding-agent-execution-boundaries]] already say a worktree does not isolate processes, ports, or services. This post adds the mechanism for a Codex command: the sandbox follows the launched process tree, so processes outside that tree keep host access.
+
+> Maintainer note: The general post says a host sandbox policy "can also apply" to subprocesses. It does not name a backend, so it does not test the Codex post's backend hedge. Both views are kept on this page. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 
 ## Related
 
@@ -33,3 +36,5 @@ The sandbox is attached to the process Codex launches, not to the repository as 
 - [[concepts/safe-execution]]
 - [[tools/codex]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[concepts/kernel-boundary]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

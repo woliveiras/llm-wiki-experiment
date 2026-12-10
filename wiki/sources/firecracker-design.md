@@ -11,6 +11,7 @@ Firecracker design document, cited by the post for its Linux/KVM design and Linu
 ## Cited by
 
 - [[posts/coding-agent-execution-boundaries]] (References section; the body describes Firecracker as a Linux/KVM implementation for Linux guests without linking inline)
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] (References section; the body does not link it)
 
 ## Used to support
 

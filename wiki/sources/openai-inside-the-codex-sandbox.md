@@ -11,6 +11,7 @@ OpenAI engineering article on the Codex sandbox, listed in the post's References
 ## Cited by
 
 - [[posts/how-codex-sandboxes-local-commands]] (References section only; no inline link in the body)
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] (References section; the body does not link it)
 
 ## Used to support
 

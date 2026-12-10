@@ -19,6 +19,7 @@ The layers that separate concurrent agent work, each controlling a different res
 - Process isolation does not separate mutable application state. A per-task container is not enough when a migration changes a shared database. The post's answer is task-specific service resources, such as a database or queue named for the task. ([[posts/coding-agent-execution-boundaries]], [[concepts/task-service-resources]])
 - A worktree isolates source, but a container with the Docker socket, a host home mount, or forwarded SSH agent still reaches the host. The post treats these as separate boundaries that each need their own control. ([[posts/coding-agent-execution-boundaries]], [[concepts/control-plane-access]], [[concepts/ambient-authority]])
 - For a Codex local command, the OS sandbox applies to the launched process and its descendants. Editors, terminals, long-running services, and local MCP servers sit outside that boundary. ([[posts/how-codex-sandboxes-local-commands]], [[concepts/process-scoped-sandbox]])
+- A process sandbox, a Linux container, gVisor, and a microVM place the boundary at different kernels: the host kernel, a namespaced view of it, a userspace kernel, or a guest kernel. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]], [[concepts/kernel-boundary]])
 
 ## Tensions and open questions
 
@@ -41,3 +42,7 @@ The layers that separate concurrent agent work, each controlling a different res
 - [[concepts/task-service-resources]]
 - [[concepts/process-scoped-sandbox]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[concepts/kernel-boundary]]
+- [[concepts/microvm]]
+- [[concepts/userspace-kernel]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

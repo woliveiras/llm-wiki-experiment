@@ -11,6 +11,7 @@ Docker Desktop documentation on networking and VM architecture, listed by the po
 ## Cited by
 
 - [[posts/coding-agent-execution-boundaries]] (References section)
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] (References section; the body does not link it)
 
 ## Used to support
 

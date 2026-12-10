@@ -120,6 +120,7 @@ Coding-agent execution models:
 - [[posts/hype-check-on-loop-engineering]]. Lists isolated worktrees as a safe-execution control. This post narrows that view.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]. Discusses ephemeral containers or microVMs with limited egress and credentials. This post gives the layer-by-layer reasoning behind those controls.
 - [[posts/how-codex-sandboxes-local-commands]]. Goes one level down on Codex's local sandbox: the permission profile, approval policy, and platform backend that bound one command. It covers the Codex row of this post's product table in more detail.
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]. Follows one file read through a host sandbox, a container, gVisor, and a microVM. It explains the kernel differences behind the layer model in this post.
 
 > Maintainer note: The post's frontmatter pubDate is 2026-08-15, and its product checks are dated August 15, 2026. The two dates agree. The wiki records both as the post states them.
 

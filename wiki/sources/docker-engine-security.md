@@ -11,6 +11,7 @@ Docker documentation on Engine security, listed by the post among its Docker ref
 ## Cited by
 
 - [[posts/coding-agent-execution-boundaries]] (References section)
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] (References section; the body does not link it)
 
 ## Used to support
 

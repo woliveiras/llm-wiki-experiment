@@ -40,6 +40,7 @@ OpenAI's coding agent, named by the post in two interfaces: Codex in the ChatGPT
 - [[concepts/isolation-boundaries]]
 - [[sources/openai-codex-sandboxing]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
 - [[concepts/permission-profile]]
 - [[concepts/process-scoped-sandbox]]
 - [[tools/bubblewrap]]

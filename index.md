@@ -9,6 +9,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/how-codex-sandboxes-local-commands]] — Explains how Codex's permission profile, approval policy, and platform backend bound a local command, and which processes stay outside the sandbox.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — Argues companies unbundle AI coding subscriptions, moving control in-house first and adding private inference only where internal evaluations justify it.
 - [[posts/how-early-bubble-warnings-ai-2026]] — Argues the age of an AI bubble warning is weak evidence, and that its mechanism and explicit endpoint decide its value.
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] — Follows one file read through a host sandbox, a Linux container, gVisor, and a microVM to show which component receives the system call and which kernel interprets it.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — Argues a reliable coding-agent harness must make the repository navigable for agents and move verification into executable, independent, measurable checks.
 - [[posts/human-approval-agent-workflows-evidence]] — Reviews studies on human approval for agent actions and pull requests, finds no direct evidence for a general oversight recipe, and proposes judging each decision by its evidence.
 - [[posts/hype-check-on-loop-engineering]] — Hype check arguing loop engineering is a real but narrower practice than its coverage suggests.
@@ -56,11 +57,13 @@ Catalog of every wiki page. Read this first.
 - [[concepts/intention-as-necessary-condition]] — Intention as a necessary, not sufficient, condition for good generative AI work, visible in choices made after disappointing output.
 - [[concepts/intentional-duplication]] — A clone group kept on purpose, with a recorded reason, because its copies serve different domains, roles, or control points.
 - [[concepts/isolation-boundaries]] — Layers (branch, worktree, container or VM, dedicated service resources) that each separate one kind of shared state, and none covers the others.
+- [[concepts/kernel-boundary]] — The point where a process's system call is received and interpreted, and which kernel (host, userspace, or guest) decides.
 - [[concepts/lifespan-events]] — Startup and shutdown hooks an ASGI app runs once per server process, re-run on every reload.
 - [[concepts/longitudinal-erosion]] — Gradual loss of code structure across a sequence of agent changes, measured as complexity, duplication, and verbosity.
 - [[concepts/loop-engineering]] — Designing the control system around a coding agent instead of prompting turn by turn.
 - [[concepts/loop-failure-modes]] — Recurring ways agent loops fail even when each step looks reasonable.
 - [[concepts/maker-checker-verifier]] — Role split for changing, judging, and objectively checking agent output.
+- [[concepts/microvm]] — A virtual machine with a narrow device model and its own guest kernel, contrasted with containers and gVisor.
 - [[concepts/model-routing]] — Choosing a model backend per request by task class, sensitivity, latency, and cost.
 - [[concepts/mutation-testing]] — Deliberate code alterations used to check whether a test suite rejects them; surviving alterations show suite gaps.
 - [[concepts/permission-profile]] — A named set of filesystem and network rules that the host backend enforces on a launched process, separate from the approval policy.
@@ -78,6 +81,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/task-service-resources]] — Task-specific service resources are databases, schemas, queues, buckets, tenants, storage prefixes, or ports allocated to one task, so that mutable application state from different tasks does not collide.
 - [[concepts/trajectory-telemetry]] — Recorded actions of an agent run (reads, tools, gates, permissions) kept as evidence beyond the final diff.
 - [[concepts/untrusted-observability-data]] — Telemetry text such as exception messages, URLs, and tags that can carry user-controlled content and must be treated as data, not instructions.
+- [[concepts/userspace-kernel]] — A kernel implementation running as an ordinary process that satisfies or forwards an application's system calls, as gVisor's Sentry does.
 - [[concepts/warning-indicators]] — Observable signals an AI investment cycle may be turning, such as capex outrunning revenue and persistent negative free cash flow.
 - [[concepts/warning-lead-time]] — Elapsed time from a public warning that named a mechanism to an explicit endpoint.
 
@@ -101,6 +105,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/git]] — Version-control system behind `git worktree`, with its shared and per-worktree state and version history.
 - [[tools/github-actions]] — GitHub's workflow runner, used in the post for the weekly schedule, selector, issue creation, Slack notice, and approval-label handling.
 - [[tools/github-copilot]] — GitHub's AI coding assistant, the subject of two studies cited by the code-understanding post.
+- [[tools/gvisor]] — Open-source userspace application kernel written in Go, used as a container execution layer, with the Sentry and Gofer.
 - [[tools/jetbrains-mellum]] — JetBrains' code-completion model under four billion parameters, with cloud, local, and enterprise options.
 - [[tools/jscpd]] — Copy-paste detector the post used to produce its clone report for a monorepo.
 - [[tools/k2-3d-printing-skill]] — GitHub repository for the author's Agent Skill for the Creality K2 family, with optional read-only file tools.
@@ -201,6 +206,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/federal-reserve-history-paul-warburg]] — Federal Reserve History page on Paul M. Warburg and his 1929 warning.
 - [[sources/ferdowsi-live-programming-2024]] — Ferdowsi et al., validating AI-generated code with live programming (CHI 2024).
 - [[sources/firecracker-design]] — Firecracker design document, cited by the post for its Linux/KVM design and Linux-guest scope.
+- [[sources/firecracker-nsdi-2020]] — NSDI '20 paper by Agache et al. introducing Firecracker, listed by the post as a published conference paper.
 - [[sources/firecracker-prod-host-setup]] — Firecracker production host setup guide, listed by the post.
 - [[sources/firecrawl-loop-engineering]] — Firecrawl article on prompting agents versus designing loops (June 2026, as listed).
 - [[sources/fowler-beck-refactoring-second-edition]] — Fowler's _Refactoring, Second Edition_, named in the duplication post as the source of its extract-first reflex.
@@ -228,6 +234,9 @@ Catalog of every wiki page. Read this first.
 - [[sources/github-ssh-agent-forwarding]] — GitHub documentation on SSH agent forwarding, listed by the post.
 - [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on self-hosted Duo models and the AI gateway.
 - [[sources/greenspan-challenge-central-banking-1996]] — Greenspan speech, December 5, 1996, with the "irrational exuberance" warning.
+- [[sources/gvisor-filesystem]] — gVisor user guide on the filesystem, listed by the post.
+- [[sources/gvisor-performance-guide]] — gVisor architecture guide on performance, listed by the post.
+- [[sources/gvisor-security-intro]] — gVisor architecture guide introducing its security model, listed by the post.
 - [[sources/infralovers-mac-mini-opencode-2026]] — Infralovers, Mac Mini and OpenCode proof of concept (March 3, 2026).
 - [[sources/jetbrains-mellum-training-2025]] — JetBrains, how Mellum was trained for code completion (April 2025).
 - [[sources/jscpd-documentation]] — jscpd project README, cited by the duplication post for the tool it ran.
@@ -240,6 +249,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/linux-capabilities-manual]] — Linux manual page for capabilities, listed by the post for splitting root privileges into narrower permissions.
 - [[sources/linux-cgroups-v2]] — Linux kernel documentation for control groups v2, listed by the post for CPU, memory, PID, and I/O accounting and limits.
 - [[sources/linux-namespaces-manual]] — Linux manual page for namespaces, listed by the post for the process, mount, network, and user isolation mechanisms behind containers.
+- [[sources/linux-seccomp-bpf]] — Linux kernel documentation on seccomp BPF filters, listed by the post.
 - [[sources/lossin-e-flux-unsupervised]] — R. H. Lossin's e-flux critique of *Unsupervised*.
 - [[sources/makerworld]] — MakerWorld model website, named as a place the author downloaded models.
 - [[sources/meta-codecompose-2023]] — Meta, _AI-assisted Code Authoring at Scale_ (2023, as listed; arXiv 2305.12050).
@@ -260,6 +270,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/nvidia-q2-fy2027-results]] — Nvidia second-quarter fiscal 2027 results release.
 - [[sources/oci-runtime-spec-config]] — Open Container Initiative runtime specification, configuration section, listed by the post as a general reference for container runtime settings.
 - [[sources/oci-runtime-spec-linux-config]] — OCI runtime specification page for Linux-specific configuration, which the post cites for how a runtime combines namespaces, mounts, devices, capabilities, and resource limits.
+- [[sources/oci-runtime-spec-v1-3-0-linux-config]] — OCI Runtime Specification 1.3.0 Linux configuration page, listed by the post; the wiki's other copy tracks the main branch.
 - [[sources/openai-agent-approvals-security]] — OpenAI documentation on agent approvals and security, listed by the post among its coding-agent execution references.
 - [[sources/openai-auto-review-2026]] — OpenAI Alignment Research Blog (April 2026) on automated review of agent actions without synchronous human oversight.
 - [[sources/openai-codex-cloud-environments]] — OpenAI, Codex cloud environments (date not listed).
