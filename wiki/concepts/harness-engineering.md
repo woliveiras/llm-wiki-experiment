@@ -16,6 +16,7 @@ The environment around an agent inside a real project: repository instructions, 
 - Harness reliability depends on navigation (the agent finds the full change surface), executable controls (mandatory steps are enforced, not requested), independent oracles, and observable trajectories. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - A worktree is one environment step in a task's lifecycle: choose the base revision, create a branch or worktree, provision dependencies, run the agent with scoped permissions, verify, review the diff, integrate or discard, and remove. ([[posts/why-git-worktrees-matter-coding-agents]])
 - Internal platforms described by the post share one set of layers around the model: client, identity, gateway, routing, inference, tools, sandbox, observability, and configuration. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- The execution-boundary post treats the container, VM, or sandbox as one part of the harness. It says "run the agent in Docker" is the wrong level of recommendation, because the harness still defines task, authority, service, verification, and cleanup policy. ([[posts/coding-agent-execution-boundaries]])
 
 ## Tensions and open questions
 
@@ -38,3 +39,4 @@ The environment around an agent inside a real project: repository instructions, 
 - [[concepts/isolation-boundaries]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[posts/coding-agent-execution-boundaries]]

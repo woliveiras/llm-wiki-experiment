@@ -15,6 +15,9 @@ The layers that separate concurrent agent work, each controlling a different res
 - Independent execution may need several layers together: a task branch, a worktree, a container or VM, an isolated database or schema, unique ports and service namespaces, and scoped credentials with a network policy. ([[posts/why-git-worktrees-matter-coding-agents]])
 - The post calls the shorthand "branch → history, worktree → directory, container → execution" useful but imprecise. ([[posts/why-git-worktrees-matter-coding-agents]])
 - Production access is an authority problem, not a Git-layout problem. ([[posts/why-git-worktrees-matter-coding-agents]])
+- The later post [[posts/coding-agent-execution-boundaries]] adds a six-part model: source, execution, machine, service, authority, and verification. Each part has a distinct limit, and the post calls the model "an engineering synthesis." ([[posts/coding-agent-execution-boundaries]])
+- Process isolation does not separate mutable application state. A per-task container is not enough when a migration changes a shared database. The post's answer is task-specific service resources, such as a database or queue named for the task. ([[posts/coding-agent-execution-boundaries]], [[concepts/task-service-resources]])
+- A worktree isolates source, but a container with the Docker socket, a host home mount, or forwarded SSH agent still reaches the host. The post treats these as separate boundaries that each need their own control. ([[posts/coding-agent-execution-boundaries]], [[concepts/control-plane-access]], [[concepts/ambient-authority]])
 
 ## Tensions and open questions
 
@@ -32,3 +35,6 @@ The layers that separate concurrent agent work, each controlling a different res
 - [[tools/codex]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
 - [[posts/hype-check-on-loop-engineering]]
+- [[posts/coding-agent-execution-boundaries]]
+- [[concepts/coordination-versus-containment]]
+- [[concepts/task-service-resources]]

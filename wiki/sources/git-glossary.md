@@ -11,6 +11,7 @@ Official Git glossary, cited by the post for the definitions of a branch and a w
 ## Cited by
 
 - [[posts/why-git-worktrees-matter-coding-agents]] (References section; the body cites it for the distinction between a branch and a working tree)
+- [[posts/coding-agent-execution-boundaries]] (References section)
 
 ## Used to support
 

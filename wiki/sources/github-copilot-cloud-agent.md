@@ -11,6 +11,7 @@ GitHub documentation on the Copilot cloud agent, cited by the post for branch wo
 ## Cited by
 
 - [[posts/why-git-worktrees-matter-coding-agents]] (References section; the body cites it for the ephemeral environment and task branch)
+- [[posts/coding-agent-execution-boundaries]] (inline, in the table of coding-agent execution models)
 
 ## Used to support
 

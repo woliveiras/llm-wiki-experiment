@@ -16,6 +16,10 @@ The version-control system that the post relies on. It names the features it use
 - Multiple checkout support is described as experimental, and submodule support as incomplete. ([[posts/why-git-worktrees-matter-coding-agents]], [[sources/git-worktree-docs]])
 - A second clone was the older alternative to worktrees. It has separate refs and configuration, but it is another repository to fetch and maintain. Local clone optimizations reduce copying. ([[posts/why-git-worktrees-matter-coding-agents]], [[sources/git-clone-docs]])
 
+- A linked worktree's `.git` is a file that points to metadata in the main repository's common Git directory, often by an absolute host path. A container that sees only the worktree may not resolve it, so `git status` and `git commit` can fail there while builds and tests still run. ([[posts/coding-agent-execution-boundaries]])
+- `git worktree remove` refuses tracked and untracked changes without `--force`, but ignored files can be deleted without it. The post checks ignored files with `git status --short --ignored` before removal. ([[posts/coding-agent-execution-boundaries]], [[sources/git-status-docs]])
+- A worktree is a coordination and inspectability mechanism, not an access-control boundary. A process that can read host paths can still reach the primary checkout, the common Git directory, or `~/.ssh`. ([[posts/coding-agent-execution-boundaries]])
+
 ## Version-specific claims
 
 - Git 2.5 (July 2015): worktrees shipped experimentally. ([[posts/why-git-worktrees-matter-coding-agents]], [[sources/git-2-5-release-notes]])
@@ -26,6 +30,7 @@ The version-control system that the post relies on. It names the features it use
 
 ## Related
 
+- [[posts/coding-agent-execution-boundaries]]
 - [[concepts/isolation-boundaries]]
 - [[concepts/safe-execution]]
 - [[tools/codex]]

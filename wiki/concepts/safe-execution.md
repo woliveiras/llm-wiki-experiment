@@ -14,6 +14,10 @@ Boundaries around an agent loop: isolated worktrees or branches, filesystem and 
 - The post names prompt injection, tool misuse, secret exposure, and accidental destructive operations as operational risks. ([[posts/hype-check-on-loop-engineering]])
 - The post asks for ephemeral containers or microVMs that limit network egress, secrets, mounts, compute, lifetime, and repository tokens. A prompt saying not to push is not an authorization control. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - A worktree isolates checked-out files and the index, not processes, ports, databases, credentials, or network access. Each of those needs its own layer. ([[posts/why-git-worktrees-matter-coding-agents]], [[concepts/isolation-boundaries]])
+- Safe execution has at least two goals that need different controls: coordination between tasks, and containment of possibly hostile code. ([[posts/coding-agent-execution-boundaries]], [[concepts/coordination-versus-containment]])
+- A permission prompt and a sandbox are separate controls. Approval does not make a permitted command harmless. ([[posts/coding-agent-execution-boundaries]], [[concepts/permission-versus-sandbox]])
+- Credentials that are reachable from the environment count as authority even when they are not stored in the container, such as a forwarded SSH agent. ([[posts/coding-agent-execution-boundaries]], [[concepts/ambient-authority]])
+- The stronger local boundary is the smallest one that covers the task's triggered risks, and the agent should stop when that boundary is unavailable rather than continue on a weaker one. ([[posts/coding-agent-execution-boundaries]])
 
 ## Tensions and open questions
 
@@ -29,3 +33,7 @@ Boundaries around an agent loop: isolated worktrees or branches, filesystem and 
 - [[posts/why-git-worktrees-matter-coding-agents]]
 - [[posts/hype-check-on-loop-engineering]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[posts/coding-agent-execution-boundaries]]
+- [[concepts/coordination-versus-containment]]
+- [[concepts/permission-versus-sandbox]]
+- [[concepts/ambient-authority]]

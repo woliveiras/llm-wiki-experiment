@@ -11,6 +11,7 @@ Official Git documentation for `git worktree`, cited by the post for shared vers
 ## Cited by
 
 - [[posts/why-git-worktrees-matter-coding-agents]] (References section; the body cites it for the shared and separate state table and for the experimental and submodule notes)
+- [[posts/coding-agent-execution-boundaries]] (inline, in the table of state shared and separate per worktree; also cited for the removal behavior)
 
 ## Used to support
 

@@ -11,8 +11,13 @@ Anthropic's coding agent. The harness post does not describe its internals and u
 - Reuters reported that Alibaba barred employees from using Claude Code for work and directed them to Qoder, citing one unnamed source. The report linked the decision to scrutiny of Claude Code's inspection of environment signals. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]), [[sources/reuters-alibaba-claude-code-ban-2026]], [[tools/qoder]]
 - The CLI has a `--worktree` option. The desktop documentation describes parallel local sessions with automatic worktree isolation. The parallel-agent documentation treats worktrees as separate local checkouts. ([[posts/why-git-worktrees-matter-coding-agents]], [[sources/claude-code-cli-usage]], [[sources/claude-code-desktop]], [[sources/claude-code-parallel-agents]])
 
+- Local Claude Code runs on the local machine under permissions, with optional OS sandboxing for Bash on supported platforms. Native Windows sandboxing is unsupported. ([[posts/coding-agent-execution-boundaries]], [[sources/claude-code-sandboxing-docs]])
+- If the sandbox cannot start, Claude Code warns and runs unsandboxed by default, unless `sandbox.failIfUnavailable` is enabled. The post says an unsandboxed retry is a separate policy. ([[posts/coding-agent-execution-boundaries]], [[sources/claude-code-sandboxing-docs]])
+- Claude Code on the web runs in an Anthropic-managed isolated VM per session, described as a research preview, or on organization-managed infrastructure. Connected account scope still matters. ([[posts/coding-agent-execution-boundaries]], [[sources/claude-code-on-the-web-docs]])
+
 ## Version-specific claims
 
+- The sandbox and web-VM bullets above reflect documentation checked on August 15, 2026, and the post describes the web VM as a research preview at that date.
 - Claude Sonnet 4.6 in Claude Code, from the cleanliness study (arXiv:2605.20049, 2026, as listed by the post). The pass-rate and token results are specific to this model and harness.
 - Claude Sonnet 4.5 through Claude Code, from CodeCompass (arXiv:2602.20048, 2026, as listed by the post). The graph-adoption figures are specific to this model.
 - The Alibaba restriction is dated July 3, 2026 in the post. It is a reported decision from one unnamed source, not a version-specific product claim.
@@ -23,6 +28,7 @@ Anthropic's coding agent. The harness post does not describe its internals and u
 
 ## Related
 
+- [[posts/coding-agent-execution-boundaries]]
 - [[tools/openhands]]
 - [[tools/mini-swe-agent]]
 - [[tools/qoder]]

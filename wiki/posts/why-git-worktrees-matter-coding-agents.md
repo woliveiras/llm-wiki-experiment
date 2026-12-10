@@ -58,6 +58,7 @@ Git worktrees give concurrent workers separate files, indexes, and `HEAD`s insid
 
 - [[posts/hype-check-on-loop-engineering]]. Lists isolated worktrees as a safe-execution control. This post narrows that claim: a worktree isolates files and the index, not the process or the services the agent can reach.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]. Covers the harness around the model. This post places the worktree inside that harness as one environment step.
+- [[posts/coding-agent-execution-boundaries]]. Builds on this post. A worktree is one layer of execution isolation; the later post lists the others and the configurations that reopen them.
 
 > Maintainer note: The post's frontmatter pubDate is 2026-08-14, but the body says the product documentation was checked on August 16, 2026. The wiki records both dates as the post states them. Which one is correct is not determined.
 

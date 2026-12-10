@@ -63,3 +63,4 @@ Loop engineering names a real shift: engineers design the system around a coding
 - The post links to `/posts/code-review-in-the-ai-era-we-need-to-change/`, which is not in the wiki and was not ingested.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]. Both treat the environment around the agent as the control system, and both give verification a central role. This post's evidence is about navigation, tests, and oracles; it does not discuss the six loop metrics.
 - [[posts/why-git-worktrees-matter-coding-agents]]. Covers worktrees as a source-state boundary. This page lists isolated worktrees as a safe-execution control. The worktree post says a worktree isolates files and the index, not processes or the services an agent can reach.
+- [[posts/coding-agent-execution-boundaries]]. Narrows the "isolated worktrees" control: a worktree isolates source, and the later post lists the layers that cover processes, services, and credentials.

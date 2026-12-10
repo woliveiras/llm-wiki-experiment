@@ -4,6 +4,7 @@ Catalog of every wiki page. Read this first.
 
 ## Posts
 
+- [[posts/coding-agent-execution-boundaries]] — A post arguing that a Git worktree is only one layer of a coding agent's execution boundary.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — Argues companies unbundle AI coding subscriptions, moving control in-house first and adding private inference only where internal evaluations justify it.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — Argues a reliable coding-agent harness must make the repository navigable for agents and move verification into executable, independent, measurable checks.
 - [[posts/hype-check-on-loop-engineering]] — Hype check arguing loop engineering is a real but narrower practice than its coverage suggests.
@@ -18,13 +19,16 @@ Catalog of every wiki page. Read this first.
 - [[concepts/agent-navigation]] — How a coding agent finds the full set of files and dependencies a change touches, shaped by repository structure and names.
 - [[concepts/agentic-loop]] — A repeated act, observe, and decide cycle that drives an agent toward a goal.
 - [[concepts/ai-gateway]] — One model-neutral endpoint that centralizes credentials, policy, metadata, routing, and cost attribution between tools and model backends.
+- [[concepts/ambient-authority]] — Ambient authority is what an agent can use simply because its environment holds it: inherited credentials, agent sockets, cloud CLI profiles, credential helpers, and production variables.
 - [[concepts/asgi]] — Contract between an ASGI server and a Python web app: an async callable taking scope, receive, and send.
 - [[concepts/auto-reload]] — Dev-server cycle that restarts the whole server process when a watched file changes.
 - [[concepts/automation-bias]] — Tendency to lower scrutiny of polished automated output.
 - [[concepts/capacity-pool-economics]] — Compares per-seat subscriptions with shared internal capacity, whose cost depends on utilization, staff, and fallback.
 - [[concepts/closed-and-open-loops]] — Constrained loops versus exploratory loops, distinguished by verifiability.
 - [[concepts/comprehension-debt]] — Gap between what a team knows about its codebase and what it needs to maintain it.
+- [[concepts/control-plane-access]] — Control-plane access is authority to direct a runtime, such as a container daemon's API, rather than to run code inside one container.
 - [[concepts/control-plane-replacement]] — Replacing a per-seat client with a centrally governed agent or gateway, while model inference may stay external.
+- [[concepts/coordination-versus-containment]] — Coordination keeps one task's source, processes, and mutable services from colliding with another's.
 - [[concepts/dev-server-vs-production]] — Why a dev server optimized for fast feedback is not a production setup.
 - [[concepts/executable-controls]] — Workflow requirements enforced by gates or state transitions, as opposed to instructions the model is asked to follow.
 - [[concepts/harness-engineering]] — The operating environment that makes a coding agent useful, at project level or as the execution and verification system around the model.
@@ -39,6 +43,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/maker-checker-verifier]] — Role split for changing, judging, and objectively checking agent output.
 - [[concepts/model-routing]] — Choosing a model backend per request by task class, sensitivity, latency, and cost.
 - [[concepts/mutation-testing]] — Deliberate code alterations used to check whether a test suite rejects them; surviving alterations show suite gaps.
+- [[concepts/permission-versus-sandbox]] — A permission decides whether an operation needs consent.
 - [[concepts/private-inference]] — Model endpoints run inside an approved data boundary: on-premises, a private cloud account, or dedicated capacity.
 - [[concepts/proportional-verification]] — Matching verification depth to a change's risk, so routine and critical changes get different gates.
 - [[concepts/run-variance]] — Spread in cost and outcome across repeated runs of the same agent task.
@@ -46,6 +51,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/scale-of-command]] — Seven-level scale from running code to reconstructing it from requirements.
 - [[concepts/stop-conditions]] — Checkable rules that end an agent loop: success, failure, budget, or unclear progress.
 - [[concepts/subagents]] — A specialized agent for a narrow role, treated as an optional loop component.
+- [[concepts/task-service-resources]] — Task-specific service resources are databases, schemas, queues, buckets, tenants, storage prefixes, or ports allocated to one task, so that mutable application state from different tasks does not collide.
 - [[concepts/trajectory-telemetry]] — Recorded actions of an agent run (reads, tools, gates, permissions) kept as evidence beyond the final diff.
 
 ## Tools
@@ -56,7 +62,9 @@ Catalog of every wiki page. Read this first.
 - [[tools/codefuse]] — Ant Group's CodeFuse program, including the 13-billion-parameter CodeFuse-13B model and IDE integrations.
 - [[tools/codex]] — OpenAI's coding agent, cited for managed worktree chats in the desktop app and a container-based cloud product.
 - [[tools/cursor]] — Coding-agent product cited for local worktree agents and cloud background agents in isolated remote machines.
+- [[tools/docker]] — Docker is the container engine and CLI that the post uses for its practical examples.
 - [[tools/fastapi]] — Python web framework built on Starlette and Pydantic, with the `fastapi` CLI used for dev and run.
+- [[tools/firecracker]] — Firecracker is a Linux/KVM microVM implementation.
 - [[tools/geremmyas]] — The author's GitHub repository named as the planned home for example loops.
 - [[tools/git]] — Version-control system behind `git worktree`, with its shared and per-worktree state and version history.
 - [[tools/github-copilot]] — GitHub's AI coding assistant, the subject of two studies cited by the code-understanding post.
@@ -66,6 +74,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/ollama]] — Local model runtime used in Infralovers' shared Mac Mini test and for local Mellum.
 - [[tools/opencode]] — Coding-agent client that Cloudflare distributed internally and Infralovers used on a shared endpoint.
 - [[tools/openhands]] — Agent framework named for a SWE-bench token-consumption study.
+- [[tools/pnpm]] — pnpm is a JavaScript package manager.
 - [[tools/pydantic]] — Data validation and serialization library used by FastAPI.
 - [[tools/qoder]] — Alibaba's agentic coding platform, reported as the replacement for Claude Code.
 - [[tools/sonarqube]] — Code-quality analysis platform whose violation counts served as clean-code proxies in one study.
@@ -93,18 +102,49 @@ Catalog of every wiki page. Read this first.
 - [[sources/chen-agent-generated-tests-2026]] — Chen et al., _Rethinking the Value of Agent-Generated Tests_ (arXiv 2602.07900, 2026, as listed).
 - [[sources/claude-code-cli-usage]] — Anthropic, Claude Code CLI reference (date not listed).
 - [[sources/claude-code-desktop]] — Anthropic, Claude Code desktop documentation (date not listed).
+- [[sources/claude-code-devcontainer-docs]] — Anthropic documentation on running Claude Code in Dev Containers, listed by the post.
+- [[sources/claude-code-on-the-web-docs]] — Anthropic documentation on Claude Code on the web, cited by the post for its Anthropic-managed isolated VM per session.
 - [[sources/claude-code-parallel-agents]] — Anthropic, _Run agents in parallel_ (date not listed).
+- [[sources/claude-code-permissions-docs]] — Anthropic documentation on Claude Code permissions, listed by the post.
+- [[sources/claude-code-sandboxing-docs]] — Anthropic documentation on Claude Code sandboxing, cited by the post for local Bash sandboxing, platform support, and the unsandboxed fallback.
 - [[sources/cloudflare-internal-ai-engineering-stack-2026]] — Cloudflare, _The AI engineering stack we built internally_ (April 20, 2026, as listed).
 - [[sources/code-puppy-repository]] — Public GitHub repository for Code Puppy.
+- [[sources/compose-down]] — Docker Compose CLI reference for `down`, cited by the post for which resources teardown removes and which it keeps.
+- [[sources/compose-network-reference]] — Docker Compose file reference for networks, listed by the post for the rule that custom global names and external networks are not isolated by project name.
+- [[sources/compose-networking]] — Docker Compose documentation on networking, listed by the post.
+- [[sources/compose-project-names]] — Docker Compose documentation on project names, cited by the post for concurrent feature branches and CI runs as use cases.
+- [[sources/compose-ps]] — Docker Compose CLI reference for `ps`, listed by the post for inspecting a project before cleanup.
+- [[sources/compose-service-reference]] — Docker Compose file reference for services, listed by the post for `container_name`, ports, and volume behavior.
+- [[sources/compose-volume-reference]] — Docker Compose file reference for volumes, listed by the post for the rule that custom global names and `external: true` volumes escape project naming.
 - [[sources/cursor-3-changelog]] — Cursor, _Cursor 3: New Cursor Interface_ (date not listed).
 - [[sources/cursor-background-agents]] — Cursor, background agents documentation (date not listed).
+- [[sources/cursor-cloud-agent-security]] — Cursor documentation on Cloud Agent security, cited by the post for its dedicated managed Firecracker microVM.
+- [[sources/cursor-run-modes-docs]] — Cursor documentation on local Agent run modes, cited by the post for approvals, optional OS sandboxing, and the "Run Everything" mode.
+- [[sources/devcontainers-spec]] — Development Containers specification, cited by the post as a format that can define either a bind-mounted or an in-environment clone workflow.
 - [[sources/dipongkor-agentic-pr-coverage-2026]] — Dipongkor et al., _Test Coverage Analysis of Agentic Pull Requests_ (arXiv 2607.18057; to appear at ICSME 2026, as listed).
+- [[sources/docker-bind-mounts]] — Docker documentation on bind mounts, listed by the post.
+- [[sources/docker-build-secrets]] — Docker documentation on build secrets, listed by the post.
+- [[sources/docker-container-run-cli]] — Docker CLI reference for `docker container run`, cited by the post for the privileged-mode and run-option behavior it describes.
+- [[sources/docker-desktop-linux]] — Docker Desktop for Linux installation page, listed by the post.
+- [[sources/docker-desktop-networking]] — Docker Desktop documentation on networking and VM architecture, listed by the post.
+- [[sources/docker-desktop-vmm-macos]] — Docker Desktop documentation on virtual machine managers on macOS, listed by the post.
+- [[sources/docker-desktop-wsl2]] — Docker Desktop documentation on the WSL 2 backend, listed by the post.
+- [[sources/docker-engine-security]] — Docker documentation on Engine security, listed by the post among its Docker references.
+- [[sources/docker-host-network]] — Docker documentation on the host network driver, listed by the post.
+- [[sources/docker-port-publishing]] — Docker documentation on port publishing and mapping, listed by the post.
+- [[sources/docker-resource-constraints]] — Docker documentation on resource constraints, listed by the post.
+- [[sources/docker-rootless]] — Docker documentation on rootless mode, listed by the post.
+- [[sources/docker-run-containers]] — Docker documentation on running containers, listed by the post; the body's privileged-mode description is attributed to Docker's run documentation.
+- [[sources/docker-userns-remap]] — Docker documentation on user-namespace remapping, listed by the post.
+- [[sources/docker-volumes]] — Docker documentation on volumes, listed by the post.
 - [[sources/fastapi-async-docs]] — FastAPI docs on concurrency and async/await.
 - [[sources/fastapi-cli-docs]] — FastAPI docs on the FastAPI CLI, `fastapi dev`, and `fastapi run`.
 - [[sources/fastapi-deployment-docs]] — FastAPI docs on deployment.
 - [[sources/fastapi-lifespan-events]] — FastAPI docs on lifespan startup and shutdown events.
 - [[sources/fastapi-source-applications]] — FastAPI source file `applications.py` on GitHub (master branch, as listed).
 - [[sources/ferdowsi-live-programming-2024]] — Ferdowsi et al., validating AI-generated code with live programming (CHI 2024).
+- [[sources/firecracker-design]] — Firecracker design document, cited by the post for its Linux/KVM design and Linux-guest scope.
+- [[sources/firecracker-prod-host-setup]] — Firecracker production host setup guide, listed by the post.
 - [[sources/firecrawl-loop-engineering]] — Firecrawl article on prompting agents versus designing loops (June 2026, as listed).
 - [[sources/git-2-23-release-notes]] — Git project, Git 2.23 release notes (2019, as listed).
 - [[sources/git-2-5-release-notes]] — Git project, Git 2.5 release notes (July 2015, as listed).
@@ -112,10 +152,15 @@ Catalog of every wiki page. Read this first.
 - [[sources/git-glossary]] — Git project, Git glossary (date not listed).
 - [[sources/git-repository-layout-docs]] — Git project, Git repository layout documentation (date not listed).
 - [[sources/git-rev-news-2015-07]] — Git Rev News, Edition 5 (July 8, 2015).
+- [[sources/git-status-docs]] — Official Git documentation for `git status`, listed by the post for the inventory commands it runs before removing a worktree.
 - [[sources/git-worktree-docs]] — Git project, `git worktree` documentation (date not listed).
 - [[sources/github-blog-git-2-5-worktrees]] — Haggerty, _Git 2.5, including multiple worktrees and triangular workflows_ (GitHub Blog, 2015).
 - [[sources/github-copilot-app-sessions]] — GitHub, agent sessions in the GitHub Copilot app (date not listed).
 - [[sources/github-copilot-cloud-agent]] — GitHub, _About GitHub Copilot cloud agent_ (date not listed).
+- [[sources/github-copilot-cloud-agent-firewall]] — GitHub documentation on customizing the Copilot cloud agent firewall, listed by the post.
+- [[sources/github-copilot-cloud-agent-risks]] — GitHub documentation on risks and mitigations for the Copilot cloud agent, listed by the post.
+- [[sources/github-copilot-cloud-and-local-sandboxes]] — GitHub documentation on Copilot cloud and local sandboxes, cited by the post for the CLI's host execution default and opt-in sandbox modes.
+- [[sources/github-ssh-agent-forwarding]] — GitHub documentation on SSH agent forwarding, listed by the post.
 - [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on self-hosted Duo models and the AI gateway.
 - [[sources/infralovers-mac-mini-opencode-2026]] — Infralovers, Mac Mini and OpenCode proof of concept (March 3, 2026).
 - [[sources/jetbrains-mellum-training-2025]] — JetBrains, how Mellum was trained for code completion (April 2025).
@@ -124,9 +169,18 @@ Catalog of every wiki page. Read this first.
 - [[sources/kruchten-technical-debt-2012]] — Kruchten et al., _Technical Debt: From Metaphor to Theory and Practice_ (IEEE Software 2012).
 - [[sources/le-when-names-disappear-2025]] — Le et al., _When Names Disappear_ (arXiv 2510.03178, 2025, as listed).
 - [[sources/li-regression-suite-mutation-2026]] — Li et al., _Are Benchmark Tests Strong Enough?_ (arXiv 2604.01518, 2026, as listed; the post calls it STING).
+- [[sources/linux-capabilities-manual]] — Linux manual page for capabilities, listed by the post for splitting root privileges into narrower permissions.
+- [[sources/linux-cgroups-v2]] — Linux kernel documentation for control groups v2, listed by the post for CPU, memory, PID, and I/O accounting and limits.
+- [[sources/linux-namespaces-manual]] — Linux manual page for namespaces, listed by the post for the process, mount, network, and user isolation mechanisms behind containers.
 - [[sources/meta-codecompose-2023]] — Meta, _AI-assisted Code Authoring at Scale_ (2023, as listed; arXiv 2305.12050).
+- [[sources/microsoft-containers-vs-vms]] — Microsoft documentation comparing containers and virtual machines, listed by the post.
+- [[sources/microsoft-windows-container-security]] — Microsoft documentation on Windows container security boundaries, listed by the post.
+- [[sources/microsoft-windows-hyperv-containers]] — Microsoft documentation on Windows container isolation modes, listed by the post for process-isolated and Hyper-V-isolated containers.
 - [[sources/mindstudio-what-is-loop-engineering]] — MindStudio article on loop engineering for AI coding agents (June 2026, as listed).
 - [[sources/mistral-introducing-mistral-code]] — Mistral AI, _Introducing Mistral Code_ (June 4, 2025, as listed).
+- [[sources/oci-runtime-spec-config]] — Open Container Initiative runtime specification, configuration section, listed by the post as a general reference for container runtime settings.
+- [[sources/oci-runtime-spec-linux-config]] — OCI runtime specification page for Linux-specific configuration, which the post cites for how a runtime combines namespaces, mounts, devices, capabilities, and resource limits.
+- [[sources/openai-agent-approvals-security]] — OpenAI documentation on agent approvals and security, listed by the post among its coding-agent execution references.
 - [[sources/openai-codex-cloud-environments]] — OpenAI, Codex cloud environments (date not listed).
 - [[sources/openai-codex-follow-goals]] — OpenAI Codex docs on following a goal.
 - [[sources/openai-codex-hooks]] — OpenAI Codex docs on hooks.
@@ -139,6 +193,10 @@ Catalog of every wiki page. Read this first.
 - [[sources/owasp-top-10-llm-applications]] — OWASP Top 10 for Large Language Model Applications.
 - [[sources/paipuru-codecompass-2026]] — Paipuru, _CodeCompass_ (arXiv 2602.20048, 2026, as listed).
 - [[sources/perry-insecure-code-ai-assistants-2023]] — Perry et al., _Do Users Write More Insecure Code with AI Assistants?_ (CCS 2023).
+- [[sources/pnpm-build-settings]] — pnpm documentation on dependency build settings, listed by the post for controls over which dependency builds run.
+- [[sources/pnpm-git-worktrees]] — pnpm documentation on Git worktrees and shared-store trust, listed by the post.
+- [[sources/pnpm-supply-chain-security]] — pnpm documentation on supply-chain security, cited by the post as a reminder that installing packages is both state management and a software-trust decision.
+- [[sources/postgres-docker-image-pgdata]] — PostgreSQL Docker Official Image documentation on `PGDATA` and volume paths, listed by the post for its Compose database example.
 - [[sources/pydantic-docs]] — Pydantic documentation for data validation and serialization.
 - [[sources/qiao-genai-code-comprehension-review-2025]] — Qiao et al., systematic review of GenAI assistants for code comprehension (TOCE 2025).
 - [[sources/reuters-alibaba-claude-code-ban-2026]] — Reuters, via Investing.com, on Alibaba's Claude Code decision (July 3, 2026, as listed).
@@ -160,6 +218,10 @@ Catalog of every wiki page. Read this first.
 - [[sources/uvicorn-docs]] — Uvicorn documentation.
 - [[sources/vaithilingam-expectation-vs-experience-2022]] — Vaithilingam et al., usability of LLM code generation tools (CHI EA 2022).
 - [[sources/vllm-automatic-prefix-caching-docs]] — vLLM documentation on automatic prefix caching.
+- [[sources/vscode-agent-approvals]] — Visual Studio Code documentation on agent approvals, cited by the post for how Copilot agent mode runs commands on the host.
+- [[sources/vscode-devcontainers-containers]] — Visual Studio Code documentation on developing inside a container, cited by the post for local mounts and container-volume clones.
+- [[sources/vscode-nonroot-devcontainers]] — Visual Studio Code documentation on non-root users in Dev Containers, listed by the post.
+- [[sources/vscode-sharing-git-credentials]] — Visual Studio Code documentation on sharing Git credentials with a container, listed by the post.
 - [[sources/watchfiles-docs]] — watchfiles project documentation.
 - [[sources/yao-react-2022]] — Yao et al., ReAct (arXiv 2210.03629, 2022).
 - [[sources/zhou-lats-2023]] — Zhou et al., Language Agent Tree Search (arXiv 2310.04406, 2023).
