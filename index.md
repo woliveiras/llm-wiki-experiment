@@ -10,6 +10,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/how-codex-sandboxes-local-commands]] — An explainer (2026-11-23) on how Codex permission profiles, approval policies, and OS backends bound local commands, and which processes stay outside.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — An evidence review (2026-08-09) arguing companies unbundle AI coding subscriptions into internal agents, gateways, routing, and governance, owning control before frontier inference.
 - [[posts/how-early-bubble-warnings-ai-2026]] — An analysis (2026-09-10) comparing historical bubble-warning lead times with the AI investment boom, arguing a warning's mechanism matters more than its age.
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] — An explainer (2026-11-23) following one file read through a host sandbox, Linux container, gVisor, and microVM to show which kernel mediates it and what the setup exposes.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — A research synthesis (2026-08-04) proposing a coding-agent harness architecture built on navigation maps, executable controls, independent oracles, telemetry, and longitudinal evaluation.
 - [[posts/human-approval-agent-workflows-evidence]] — An evidence review (2026-10-22) of studies on per-action approval, risk-based escalation, and reviewer habituation, arguing oversight should start from the decision and its evidence.
 - [[posts/hype-check-on-loop-engineering]] — A hype check (2026-06-14) that treats loop engineering as a real but evolutionary shift toward designing control systems around coding agents.
@@ -94,10 +95,12 @@ Catalog of every wiki page. Read this first.
 - [[concepts/spec-driven-development]] — Spec Driven Development is the spec-first workflow from the author's book Hands-on Coding Assistants.
 - [[concepts/structural-erosion]] — Structural erosion is complexity accumulating in already-complex code across successive agent patches.
 - [[concepts/subagent]] — A subagent is a specialized agent used for a narrow role inside a larger task.
+- [[concepts/system-call-mediation]] — Which component first receives and interprets a process's system calls: host kernel, gVisor Sentry, or guest kernel.
 - [[concepts/task-environment-lifecycle]] — How an agent task environment is provisioned, observed, verified, retained, and cleaned up.
 - [[concepts/task-specific-service-resources]] — Per-task databases, schemas, queues, buckets, prefixes, or ports that keep stateful agent work off shared application state.
 - [[concepts/trajectory-observability]] — Trajectory observability records what an agent did during a run so failures can be attributed.
 - [[concepts/virtual-environment]] — A virtual environment gives each Python project its own isolated set of packages.
+- [[concepts/virtual-machine-boundary]] — A VM gives a guest kernel and virtual hardware; it is stronger than a container only when shares, ports, and credentials are removed.
 - [[concepts/worktree-isolation]] — Worktree isolation gives each agent task its own Git working tree: separate source state, not a sandbox.
 
 ## Tools
@@ -121,7 +124,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/docker-compose]] — Docker Compose's project name gives each agent task its own resource names, a naming boundary rather than authorization.
 - [[tools/fastapi]] — FastAPI is a Python web framework built on Starlette and Pydantic.
 - [[tools/fastapi-cli]] — The FastAPI CLI provides `fastapi dev` and `fastapi run`, discovering the app and starting Uvicorn.
-- [[tools/firecracker]] — Firecracker is a Linux/KVM microVM implementation, cited as the runtime of Cursor's Cloud Agent.
+- [[tools/firecracker]] — Firecracker is a Linux/KVM microVM with a minimal device model, cited as the runtime of Cursor's Cloud Agent.
 - [[tools/firefox]] — Firefox is Mozilla's web browser, cited for a release that fixed 271 security bugs found with a Claude model.
 - [[tools/funsearch]] — FunSearch is a research system that pairs an LLM generating programs with an automated evaluator, published in Nature.
 - [[tools/geremmyas]] — Geremmyas is the author's GitHub repository where the post says its example loops will be published.
@@ -129,7 +132,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/github-actions]] — GitHub Actions is GitHub's workflow service, used as the deterministic, versioned control plane for weekly Sentry triage.
 - [[tools/github-copilot]] — GitHub Copilot is GitHub's coding assistant, studied in cited research and offering working-tree, local, and cloud agent sessions.
 - [[tools/gitlab-duo-self-hosted]] — GitLab Duo Self-Hosted lets customers run the AI Gateway and models themselves, with paid add-on billing.
-- [[tools/gvisor]] — gVisor adds a userspace kernel (the Sentry) between an app and the host; mentioned as a contrast to Bubblewrap.
+- [[tools/gvisor]] — gVisor is a userspace application kernel whose Sentry intercepts a container's system calls, with a Gofer for host-backed files.
 - [[tools/jscpd]] — jscpd is a copy/paste detector; the clone-review post froze one jscpd command to measure a monorepo's production duplication.
 - [[tools/k2-3d-printing-skill]] — The author's Agent Skill for the Creality K2 family, Creality Print, filaments, slicing, troubleshooting, and maintenance.
 - [[tools/mellum]] — Mellum is JetBrains' small code-completion model trained from scratch for low-latency completion.
@@ -160,6 +163,7 @@ Catalog of every wiki page. Read this first.
 
 ## Sources
 
+- [[sources/agache-firecracker-nsdi20]] — Agache et al., Firecracker paper, NSDI '20 (February 2020).
 - [[sources/ahmad-comprehension-debt]] — Ahmad's 2026 arXiv paper on comprehension debt in GenAI-assisted software projects.
 - [[sources/al-madi-readability-copilot]] — Al Madi's 2022 ASE paper on readability and visual inspection of Copilot code.
 - [[sources/alibaba-cloud-qoder-docs]] — Alibaba Cloud Model Studio documentation page on the Qoder agent.
@@ -265,6 +269,9 @@ Catalog of every wiki page. Read this first.
 - [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on GitLab Duo Self-Hosted models.
 - [[sources/gitlab-vllm-gpt-oss-120b-reference]] — GitLab's vLLM reference page for serving gpt-oss-120b.
 - [[sources/greenspan-irrational-exuberance-speech]] — Greenspan's December 5, 1996 Federal Reserve speech on "irrational exuberance."
+- [[sources/gvisor-filesystem-guide]] — gVisor user guide page on the filesystem (Gofer, Directfs).
+- [[sources/gvisor-performance-guide]] — gVisor architecture guide page on performance.
+- [[sources/gvisor-security-intro]] — gVisor architecture guide introduction to its security model.
 - [[sources/haggerty-git-2-5-worktrees]] — Haggerty's 2015 GitHub Blog post on Git 2.5 and multiple worktrees.
 - [[sources/infralovers-mac-mini-opencode]] — Infralovers' March 3, 2026 evaluation of a shared Mac Mini with Ollama, Headscale, and OpenCode.
 - [[sources/jetbrains-ide-services-mellum-docs]] — JetBrains IDE Services documentation on deploying Mellum on-premises.
@@ -282,6 +289,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/linux-capabilities-manual]] — The Linux `capabilities(7)` manual page.
 - [[sources/linux-cgroup-v2-docs]] — The Linux kernel documentation on control groups v2.
 - [[sources/linux-namespaces-manual]] — The Linux `namespaces(7)` manual page.
+- [[sources/linux-seccomp-filter-docs]] — Linux kernel documentation on seccomp BPF system call filtering.
 - [[sources/lossin-eflux-unsupervised]] — R. H. Lossin's criticism of Refik Anadol's Unsupervised in e-flux.
 - [[sources/makerworld]] — MakerWorld, a 3D model repository cited as a model source.
 - [[sources/meta-codecompose-paper]] — Meta's 2023 arXiv paper on CodeCompose, AI-assisted code authoring at scale.

@@ -15,6 +15,9 @@ The post uses Docker and Compose for practical examples and says the model also 
 - The Docker socket, `--privileged`, and `--network host` reopen boundaries; see [[concepts/boundary-collapse]]. ([[posts/coding-agent-execution-boundaries]])
 - An agent with access to the same daemon can inspect or manipulate other Compose projects. ([[posts/coding-agent-execution-boundaries]])
 - Kernel topology differs by platform; see [[concepts/container-boundary]]. ([[posts/coding-agent-execution-boundaries]])
+- Re-uses the `/workspace` mount: a test opening a fixture there reads host-backed storage, so writes reach the host checkout after exit; a read-only mount or copy prevents that. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- Inside a container, `127.0.0.1` is the container's loopback; a host service needs an explicit route, port, or forwarding rule. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- Docker Desktop on a Mac runs Linux containers in a Linux VM whose kernel they share (not the macOS kernel) and can expose macOS directories and ports across it; check which machine runs the runtime. See [[concepts/container-boundary]]. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 
 ## Version-specific claims
 
@@ -46,3 +49,4 @@ The post uses Docker and Compose for practical examples and says the model also 
 - [[sources/docker-desktop-wsl2]]
 - [[sources/docker-desktop-linux]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

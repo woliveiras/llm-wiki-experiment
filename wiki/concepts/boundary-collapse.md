@@ -16,6 +16,7 @@ The execution-boundaries post lists configurations that "collapse the intended b
 - Mounting `~/.ssh` exposes keys; SSH-agent forwarding lets code authenticate as the user while forwarding is active; Dev Container tooling can reuse Git credential helpers. "The secret may not be stored inside the container, yet the authority is available there." ([[posts/coding-agent-execution-boundaries]])
 - A container that cannot write `/etc` but can delete a production bucket is not low-privilege for that task. ([[posts/coding-agent-execution-boundaries]])
 - The worktree post makes the same point more briefly: a container is not safe if mounted secrets and privileges are broad. ([[posts/why-git-worktrees-matter-coding-agents]])
+- In a VM, a writable host share, a forwarded port, or a mounted credential reopens paths to the host. See [[concepts/virtual-machine-boundary]]. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 
 ## Tensions and open questions
 
@@ -37,3 +38,4 @@ The execution-boundaries post lists configurations that "collapse the intended b
 - [[sources/github-ssh-agent-forwarding]]
 - [[posts/coding-agent-execution-boundaries]]
 - [[concepts/process-boundary-inheritance]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

@@ -59,3 +59,4 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - [[sources/openai-codex-permissions]]
 - [[sources/codex-cli-release-0-171-0]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

@@ -22,3 +22,4 @@ A "lightweight, unprivileged sandboxing utility for Linux" that uses kernel name
 - [[concepts/process-sandbox]]
 - [[concepts/container-boundary]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

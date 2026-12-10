@@ -11,6 +11,7 @@ The sandbox "is attached to the process Codex launches," not to the repository a
 - Example: a sandboxed install script modifies `node_modules` in the checkout; a formatter the editor starts next runs with the editor's host permissions, and Git may show no change if `node_modules` is ignored. ([[posts/how-codex-sandboxes-local-commands]])
 - Outside the Codex command sandbox: the editor and its terminal (formatters, language servers, debuggers), long-running services started outside it, and local `stdio` MCP servers. ([[posts/how-codex-sandboxes-local-commands]])
 - "The fact that every process uses the same repository does not place every process in the same sandbox." Track which process holds a capability, what it reaches, and when resources are consumed. ([[posts/how-codex-sandboxes-local-commands]])
+- Process groups and sessions associate related processes but "do not automatically imply isolation": processes in one tree can have different credentials or policies, and a parent can usually control a child unless a boundary restricts it. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 
 ## Tensions and open questions
 
@@ -26,3 +27,4 @@ The sandbox "is attached to the process Codex launches," not to the repository a
 - [[tools/model-context-protocol]]
 - [[tools/codex]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

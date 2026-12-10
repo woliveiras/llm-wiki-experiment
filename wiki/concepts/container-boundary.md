@@ -15,6 +15,11 @@ The execution-boundaries post uses the OCI Linux runtime configuration as its mo
 - Non-root users, dropped capabilities, retained seccomp, read-only root filesystems, network limits, and resource limits each answer a specific failure mode; resource limits are availability controls, not confidentiality controls. ([[posts/coding-agent-execution-boundaries]])
 - The worktree post lists the container as giving configurable filesystem, process, dependency, user, and network boundaries, and warns it is not safe with broad mounted secrets. ([[posts/why-git-worktrees-matter-coding-agents]])
 - Bubblewrap uses mount and network namespaces like a conventional Linux container, and both leave system calls to the host kernel; gVisor's Sentry or a microVM's guest kernel handle them instead. See [[tools/bubblewrap]], [[tools/gvisor]]. ([[posts/how-codex-sandboxes-local-commands]])
+- In a conventional Linux container, system calls go to the same kernel as the runtime; namespaces give a different mount table, process list, and network interfaces, configured at setup, with seccomp and cgroups added. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- A bind-mounted fixture is host-backed, so a write reaches the host directory; a read-only mount or copy prevents that, but each setup exposes a different part of the environment. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- Because the container has its own network namespace, `127.0.0.1` is the container's loopback; a host service needs an explicit route, port, or forwarding rule. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- On a Mac, Docker Desktop containers share a Linux VM's kernel, not the macOS kernel. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- The isolation post treats VMs separately; see [[concepts/virtual-machine-boundary]]. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 
 ## Tensions and open questions
 
@@ -40,3 +45,7 @@ The execution-boundaries post uses the OCI Linux runtime configuration as its mo
 - [[tools/bubblewrap]]
 - [[tools/gvisor]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[concepts/system-call-mediation]]
+- [[concepts/virtual-machine-boundary]]
+- [[sources/linux-seccomp-filter-docs]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

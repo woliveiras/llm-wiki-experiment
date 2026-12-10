@@ -30,3 +30,4 @@ The post's example project runs `pnpm install`, `pnpm dev`, `pnpm db:migrate`, a
 - [[sources/pnpm-dlx-docs]]
 - [[posts/turning-unknown-duplication-into-solid-architecture]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

@@ -22,6 +22,8 @@ OS-level restriction of a coding agent's shell, so a misled or compromised proce
 - What a Codex sandbox permits comes from a [[concepts/permission-profile]]; the default `:workspace` profile restricts writes and network but may still allow reads the host account can make. ([[posts/how-codex-sandboxes-local-commands]])
 - A process can be isolated from a directory yet still reach a database or send a request, or be cut off from the network while keeping local file access; network is a separate decision. ([[posts/how-codex-sandboxes-local-commands]])
 - The sandbox is attached to the launched process, not the repository: editors, terminals, long-running services, and local MCP servers sit outside it, and repository state can carry effects to them. See [[concepts/process-boundary-inheritance]]. ([[posts/how-codex-sandboxes-local-commands]])
+- A host sandbox is "a set of rules attached to a process": it does not move the process to another machine or replace its OS, keeps the host shell, compilers, and SDKs available, can allow reads outside the project while limiting writes, and creates no second kernel or fresh copy of the host. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
+- Denied operations fail while the process keeps running on the host; the policy can also apply to subprocesses. A container or microVM reverses the model: the environment brings its own tools, and the host exposes only what the setup needs. See [[concepts/system-call-mediation]]. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 
 ## Tensions and open questions
 
@@ -58,3 +60,5 @@ OS-level restriction of a coding agent's shell, so a misled or compromised proce
 - [[tools/seatbelt]]
 - [[tools/microsoft-execution-container]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[concepts/system-call-mediation]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

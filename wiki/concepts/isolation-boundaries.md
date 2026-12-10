@@ -27,6 +27,7 @@ The worktree post replaces the shorthand "branch = history isolation, worktree =
 - The model is "an engineering synthesis, not a standardized stack"; its purpose is to find which boundary is missing or deliberately reopened. ([[posts/coding-agent-execution-boundaries]])
 - Decision matrix: short supervised edit, current checkout; asynchronous source change, worktree; conflicting dependencies or processes, worktree plus task container; stateful tests or migrations, add task-specific services; unfamiliar or hostile code, task VM, microVM, or remote sandbox; sensitive external systems, add scoped credentials and approval gates. ([[posts/coding-agent-execution-boundaries]])
 - When several risks apply, use the strongest boundary; if the required boundary is unavailable, stop and report instead of silently continuing. ([[posts/coding-agent-execution-boundaries]])
+- The isolation post compares the execution and machine layers by which kernel receives a call and which host resources stay exposed; every resource should be allowed, mounted, copied, or denied on purpose. See [[concepts/system-call-mediation]]. ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]])
 
 ## Tensions and open questions
 
@@ -52,3 +53,5 @@ The worktree post replaces the shorthand "branch = history isolation, worktree =
 - [[posts/coding-agent-execution-boundaries]]
 - [[concepts/process-boundary-inheritance]]
 - [[posts/how-codex-sandboxes-local-commands]]
+- [[concepts/virtual-machine-boundary]]
+- [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
