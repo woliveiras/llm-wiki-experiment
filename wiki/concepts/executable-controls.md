@@ -13,6 +13,7 @@ The post's principle: "a prompt can describe a workflow; it cannot prove that th
 - "The more important the constraint, the less enforcement should depend on model memory." ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Operational reliability metrics include skipped mandatory steps, ignored tools, bypassed gates, and protected artifacts modified. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - "A prompt saying 'do not push' is not an authorization control"; execution sandboxes should constrain egress, secrets, and repository tokens instead. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- The execution-boundaries post's `AGENTS.md` isolation policy "can require the decision and make the agent stop," while the harness or runtime still has to provision and enforce the selected boundaries. ([[posts/coding-agent-execution-boundaries]])
 
 ## Tensions and open questions
 
@@ -32,3 +33,5 @@ The post's principle: "a prompt can describe a workflow; it cannot prove that th
 - [[sources/openai-codex-hooks]]
 - [[concepts/hidden-dependency]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[concepts/approval-policy]]
+- [[posts/coding-agent-execution-boundaries]]

@@ -73,3 +73,4 @@ Loop engineering is a new name for a practice that matured through agentic loops
 - Not ingested: the post links to code-review-in-the-ai-era-we-need-to-change (on review becoming the bottleneck) and to the Hands-on Coding Assistants book chapter on the spec-first workflow. ([[posts/hype-check-on-loop-engineering]])
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — shares the sandbox and scoped-credential boundaries. (maintainer link; neither post links the other)
 - [[posts/why-git-worktrees-matter-coding-agents]] — narrows this post's worktree boundary: a worktree isolates source state, not execution, and a branch alone is not a separate directory. (maintainer link; neither post links the other)
+- [[posts/coding-agent-execution-boundaries]] — splits this post's three safety boundaries into six and separates coordination from containment. (maintainer link; neither post links the other)

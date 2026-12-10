@@ -20,6 +20,9 @@ The environment around an agent in a real project: repo instructions, coding con
 - A companion post covers the code side of the harness: rules in AGENTS.md for naming, boundaries, and wiring, plus a navigability review pass. It says harness-level impact analysis and code-level searchable wiring are both needed. ([[posts/writing-code-coding-agents-can-navigate]])
 - The platform post says its ten recurring layers (client, identity, gateway, router, inference, fallback, tools, sandbox, observability, versioned configuration) together form the coding-agent harness, with its diagram focused on who operates each layer. See [[concepts/internal-coding-agent-platform]]. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - The worktree post uses harness for the operational system around the model (instructions, task decomposition, tools, permissions, environment setup, verification, stopping conditions) and places a worktree inside it as an environment primitive. The harness must still choose the base commit, provision ignored files, scope commands, define checks, and control integration. ([[posts/why-git-worktrees-matter-coding-agents]])
+- The execution-boundaries post adds isolation to the harness: instructions, repository context, source boundary, execution environment, permissions, task-specific services, verification, evidence, and cleanup policy. Docker may implement part of the execution boundary; the harness defines task, authority, service, verification, and lifecycle policy. ([[posts/coding-agent-execution-boundaries]])
+- "Run the agent in Docker" is the wrong level of recommendation, because a container does not decide task specification, approvals, evidence, migration compatibility, or merging. ([[posts/coding-agent-execution-boundaries]])
+- A harness can preserve control-plane separation by provisioning the container before the agent starts and withholding daemon access. ([[posts/coding-agent-execution-boundaries]])
 
 ## Tensions and open questions
 
@@ -30,6 +33,8 @@ The environment around an agent in a real project: repo instructions, coding con
 > Maintainer note: the platform post adds a third framing: the harness as company-operated infrastructure (identity, gateways, routing, inference). It links the harness post for verification and does not engage the hype check's definition.
 
 > Maintainer note: the worktree post's harness list combines the hype check's operating context with the harness post's verification and stopping responsibilities, and links the harness post for detail. It is closest to [[posts/how-to-build-a-reliable-coding-agent-harness]].
+
+> Maintainer note: the execution-boundaries post gives a fifth harness list. It links the harness post and is closest to it and to the worktree post, adding services, evidence, and cleanup policy as named components.
 
 ## Related
 
@@ -54,3 +59,5 @@ The environment around an agent in a real project: repo instructions, coding con
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
 - [[concepts/worktree-isolation]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
+- [[concepts/task-environment-lifecycle]]
+- [[posts/coding-agent-execution-boundaries]]

@@ -24,6 +24,8 @@ Coding agents created a strong use case for an old Git abstraction: worktrees gi
 
 > Maintainer note: the post's pubDate is 2026-08-14, but it says the author checked the tool documentation "on August 16, 2026," two days after publication. Either the post was revised after publication without a date change, or one date is a typo. Worth a human look.
 
+> Maintainer note: [[posts/coding-agent-execution-boundaries]] (pubDate 2026-08-15) calls this post its "previous investigation" and says it checked product documentation on August 15, 2026, a day before this post's stated check date. That makes a typo in this post's "August 16" more likely, though still unconfirmed.
+
 > Maintainer note: this post directly refines [[posts/hype-check-on-loop-engineering]], which calls worktrees the first practical safety boundary and defines worktree isolation as "its own branch or Git worktree." This post separates branch from worktree and says a worktree is not a security sandbox. See [[concepts/worktree-isolation]].
 
 ## Concepts and tools
@@ -71,3 +73,4 @@ Coding agents created a strong use case for an old Git abstraction: worktrees gi
 - [[posts/hype-check-on-loop-engineering]] — treats worktrees as the first of three loop safety boundaries; this post narrows that claim. (maintainer link; neither post links the other)
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — also recommends ephemeral containers or microVMs for autonomous agents. (maintainer link; neither post links the other)
 - Not ingested: how-experienced-developers-actually-use-ai-agents-in-their-daily-work (constrain, inspect, keep human judgment); code-review-in-the-ai-era-we-need-to-change (the review problem); the Hands-on Coding Assistants chapter building-your-harness. ([[posts/why-git-worktrees-matter-coding-agents]])
+- [[posts/coding-agent-execution-boundaries]] — the follow-up: links this post as its "previous investigation" and quotes its boundary sentence, then refines the layered model into six boundaries; this post does not link forward. ([[posts/coding-agent-execution-boundaries]])

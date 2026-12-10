@@ -12,11 +12,14 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - In the ChatGPT desktop app, parallel Codex chats can run in managed worktrees, start in detached `HEAD` by default under `$CODEX_HOME/worktrees`, and can later create a branch or hand work back to the local checkout. ([[posts/why-git-worktrees-matter-coding-agents]])
 - Codex cloud instead creates a container, checks out the selected revision, runs setup, and executes the agent there, so one product uses different boundaries across interfaces. ([[posts/why-git-worktrees-matter-coding-agents]])
 - Codex documentation warns that per-checkout dependencies and caches can consume substantial disk space. ([[posts/why-git-worktrees-matter-coding-agents]])
+- Codex local tasks run commands locally by default under platform-specific OS sandbox controls, with a separate approval policy; both are configurable and can be deliberately bypassed, and a local sandbox is not a container or VM. ([[posts/coding-agent-execution-boundaries]])
+- Codex cloud uses an OpenAI-managed isolated container with setup, network, secret, and caching policies; setup and agent phases have different access, and "container does not mean absolute containment." ([[posts/coding-agent-execution-boundaries]])
 
 ## Version-specific claims
 
 - The post gives no Codex version or documentation dates. The feature set it cites (goal mode, skills, hooks, sandbox) reflects the docs as of the post's June 2026 date. ([[posts/hype-check-on-loop-engineering]])
 - Worktree and cloud behavior as documented when the post's author checked on August 16, 2026. ([[posts/why-git-worktrees-matter-coding-agents]])
+- Local sandbox and cloud container behavior as documented on August 15, 2026. The post links Codex docs on learn.chatgpt.com, while earlier posts linked developers.openai.com. ([[posts/coding-agent-execution-boundaries]])
 
 ## Related
 
@@ -34,3 +37,6 @@ The post does not describe Codex directly. It cites OpenAI documentation pages o
 - [[sources/openai-codex-git-worktrees]]
 - [[sources/openai-codex-cloud-environments]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
+- [[concepts/approval-policy]]
+- [[sources/openai-agent-approvals-security]]
+- [[posts/coding-agent-execution-boundaries]]

@@ -14,6 +14,9 @@ At a simplified level, Git has an object database (commits, trees, blobs, tags),
 - `prune` cleans metadata for missing directories and does not remove a live worktree; `repair` reconnects paths after a move. ([[posts/why-git-worktrees-matter-coding-agents]])
 - Worktree-specific configuration exists but must be enabled explicitly. ([[posts/why-git-worktrees-matter-coding-agents]])
 - A second clone has its own refs, index, config, and remote-tracking state but is another repository to fetch, maintain, and delete; local clone optimizations reduce copying but not drift. ([[posts/why-git-worktrees-matter-coding-agents]])
+- A branch is a movable ref naming a line of development, and a worktree is another checked-out view of the same repository; "neither creates another machine." ([[posts/coding-agent-execution-boundaries]])
+- A linked worktree's top-level `.git` is usually a file pointing to the common Git directory, often through an absolute host path that may not exist inside a container. ([[posts/coding-agent-execution-boundaries]])
+- `git worktree remove` normally refuses tracked changes or untracked files without force, but ignored files do not make a worktree dirty and can be deleted; run removal from outside the linked worktree. ([[posts/coding-agent-execution-boundaries]])
 
 ## Version-specific claims
 
@@ -36,3 +39,6 @@ At a simplified level, Git has an object database (commits, trees, blobs, tags),
 - [[sources/git-rev-news-edition-5]]
 - [[sources/haggerty-git-2-5-worktrees]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
+- [[concepts/task-environment-lifecycle]]
+- [[sources/git-status-docs]]
+- [[posts/coding-agent-execution-boundaries]]

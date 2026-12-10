@@ -16,6 +16,8 @@ The post does not describe Claude Code directly. It cites Anthropic documentatio
 - Reuters reported (one unnamed source) that Alibaba prohibited Claude Code for work in favor of [[tools/qoder]], citing scrutiny of mechanisms that inspected China-linked environment signals. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - Infralovers configured Claude Sonnet 4.5 (Anthropic API) as fallback behind a shared local server. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - The CLI provides `--worktree`; desktop documentation describes parallel local sessions with automatic worktree isolation, and the parallel-agent docs treat worktrees as separate local checkouts. ([[posts/why-git-worktrees-matter-coding-agents]])
+- Claude Code local runs on the machine with permissions and optional OS sandboxing for Bash on supported platforms. Native Windows sandboxing is unsupported; if the sandbox fails to start, it warns and runs unsandboxed by default unless `sandbox.failIfUnavailable` is enabled; unsandboxed retry is separate policy. ([[posts/coding-agent-execution-boundaries]])
+- Claude Code on the web is a research preview running an Anthropic-managed isolated VM per session, or organization-managed infrastructure whose isolation is the organization's responsibility; connected account scope still matters. ([[posts/coding-agent-execution-boundaries]])
 
 ## Version-specific claims
 
@@ -25,6 +27,7 @@ The post does not describe Claude Code directly. It cites Anthropic documentatio
 - `--worktree` and desktop worktree isolation as documented on August 16, 2026, when the worktree post's author checked. ([[posts/why-git-worktrees-matter-coding-agents]])
 
 > Maintainer note: the post writes "Claude," not "Claude Code," in that list, so it may mean the model rather than this tool.
+- Local sandboxing defaults, the `sandbox.failIfUnavailable` setting, and the web research-preview status as documented on August 15, 2026. ([[posts/coding-agent-execution-boundaries]])
 
 ## Related
 
@@ -47,3 +50,9 @@ The post does not describe Claude Code directly. It cites Anthropic documentatio
 - [[sources/claude-code-run-agents-in-parallel]]
 - [[sources/claude-code-desktop]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
+- [[concepts/approval-policy]]
+- [[sources/claude-code-sandboxing-docs]]
+- [[sources/claude-code-permissions]]
+- [[sources/claude-code-devcontainer]]
+- [[sources/claude-code-on-the-web]]
+- [[posts/coding-agent-execution-boundaries]]

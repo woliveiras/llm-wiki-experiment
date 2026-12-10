@@ -100,3 +100,4 @@ Replacing an AI coding subscription does not require replacing every proprietary
 - [[posts/hype-check-on-loop-engineering]] — shares the sandbox and scoped-credential boundaries. (maintainer link; neither post links the other)
 - Not ingested: run-copilot-style-assistant-locally-llm-vs-code, linked as the individual-workstation guide using Continue and a local model. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - [[posts/why-git-worktrees-matter-coding-agents]] — also recommends containers or VMs beyond worktrees and names Cursor's local and cloud agents. (maintainer link; neither post links the other)
+- [[posts/coding-agent-execution-boundaries]] — details which container and microVM configurations keep the sandbox layer meaningful. (maintainer link; neither post links the other)

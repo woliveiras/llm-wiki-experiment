@@ -19,6 +19,10 @@ A worktree gives a task separate checked-out files, `HEAD`, index, and directory
 - A worktree is one isolation strategy; cloud agents often use clones or checkouts inside containers, VMs, or ephemeral CI environments instead. See [[concepts/isolation-boundaries]]. ([[posts/why-git-worktrees-matter-coding-agents]])
 - Inside a harness, the worktree lifecycle runs: choose base revision, create branch or detached worktree, provision, run with scoped permissions, verify, review the diff, integrate or discard, remove. ([[posts/why-git-worktrees-matter-coding-agents]])
 - The author also records task identifier, base commit, path, branch or detached commit, owner, required checks, and cleanup status per agent worktree. ([[posts/why-git-worktrees-matter-coding-agents]])
+- A worktree is "a coordination and inspectability mechanism, not an access-control boundary": a process that can read other host paths can still reach the primary checkout, the common Git directory, `~/.ssh`, or cloud CLI configuration. ([[posts/coding-agent-execution-boundaries]])
+- "Give every agent a worktree" is a source-management policy, not a complete execution architecture; two worktrees can still collide on ports, databases, caches, or the Docker daemon. ([[posts/coding-agent-execution-boundaries]])
+- When a worktree is bind-mounted into a container, its `.git` file may point to a host path that does not exist inside, so Git commands can fail; the author keeps Git on the host for cooperative work. ([[posts/coding-agent-execution-boundaries]])
+- Ignored files do not make a worktree dirty for `git worktree remove`, so inventory them with `git status --ignored` first. ([[posts/coding-agent-execution-boundaries]])
 
 ## Tensions and open questions
 
@@ -44,3 +48,6 @@ A worktree gives a task separate checked-out files, `HEAD`, index, and directory
 - [[sources/openai-codex-git-worktrees]]
 - [[posts/hype-check-on-loop-engineering]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
+- [[concepts/coordination-vs-containment]]
+- [[concepts/task-environment-lifecycle]]
+- [[posts/coding-agent-execution-boundaries]]

@@ -14,6 +14,10 @@ Scoping tokens and accounts to the minimum repositories, actions, and budgets a 
 - Cloudflare keeps provider API keys off developer machines: a proxy injects a server-side credential after validating a short-lived employee token. See [[concepts/internal-ai-gateway]]. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - Worktrees do not isolate credentials; scoped credentials and network policy are a separate layer, and "production access is an authority problem, not a Git-layout problem." ([[posts/why-git-worktrees-matter-coding-agents]])
 - Copying ignored `.env` files into worktrees (for example via `.worktreeinclude`) "is not a security control"; prefer generated non-production config, short-lived credentials, and explicit setup scripts. ([[posts/why-git-worktrees-matter-coding-agents]])
+- Authority control is one of four safety goals: local isolation should not be bypassed by broad credentials or control-plane access. If two agents share cloud credentials, "even perfect local process isolation" does not separate their authority. ([[posts/coding-agent-execution-boundaries]])
+- Forwarded credentials are still authority: `~/.ssh` mounts expose keys, SSH-agent forwarding lets code authenticate as the user, and Dev Container tooling can reuse Git credential helpers. See [[concepts/boundary-collapse]]. ([[posts/coding-agent-execution-boundaries]])
+- Prefer short-lived, task-scoped development credentials, do not load production authority into a local agent environment by default, and require approval for destructive or externally visible actions. ([[posts/coding-agent-execution-boundaries]])
+- "External authority can bypass every local filesystem boundary"; stronger local isolation does not authorize broader external access. ([[posts/coding-agent-execution-boundaries]])
 
 ## Tensions and open questions
 
@@ -29,3 +33,8 @@ Scoping tokens and accounts to the minimum repositories, actions, and budgets a 
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
 - [[concepts/isolation-boundaries]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
+- [[concepts/boundary-collapse]]
+- [[concepts/approval-policy]]
+- [[concepts/task-specific-service-resources]]
+- [[sources/github-ssh-agent-forwarding]]
+- [[posts/coding-agent-execution-boundaries]]

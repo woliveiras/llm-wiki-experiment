@@ -14,6 +14,10 @@ A topology shift from "one developer, one mutable checkout, several tasks over t
 - More isolated streams produce more output to understand and combine, which moves pressure onto review. ([[posts/why-git-worktrees-matter-coding-agents]])
 - A 2026 preprint (CAID) combining dependency-aware delegation, isolated workspaces, branches, merges, and executable tests reports gains over single-agent baselines on two long-horizon benchmarks; the post says this supports one orchestration design, not that every task needs multiple agents or that worktrees caused the gains. ([[posts/why-git-worktrees-matter-coding-agents]])
 - Parallel agent work without isolated workspaces leads to merge conflicts, hidden state, and hard-to-debug behavior. ([[posts/hype-check-on-loop-engineering]])
+- Two tasks can have separate worktrees, containers, ports, databases, passing tests, and clean diffs and still be incompatible: the same API contract changed twice, migrations that fail in sequence, duplicated abstractions, or combined resource use over a real limit. ([[posts/coding-agent-execution-boundaries]])
+- "A collection of individually green environments is evidence about the tasks, not proof about the combined system." ([[posts/coding-agent-execution-boundaries]])
+- For several trusted agents in a large monorepo, the post suggests worktrees, warm images, unique ports, and carefully shared immutable caches. ([[posts/coding-agent-execution-boundaries]])
+- Concurrent agents turn local runtime state from an informal convention into an architectural coordination concern; the post labels this an engineering interpretation. ([[posts/coding-agent-execution-boundaries]])
 
 ## Tensions and open questions
 
@@ -29,3 +33,6 @@ A topology shift from "one developer, one mutable checkout, several tasks over t
 - [[concepts/agent-harness]]
 - [[sources/geng-asynchronous-swe-agents]]
 - [[posts/why-git-worktrees-matter-coding-agents]]
+- [[concepts/task-specific-service-resources]]
+- [[concepts/coordination-vs-containment]]
+- [[posts/coding-agent-execution-boundaries]]
