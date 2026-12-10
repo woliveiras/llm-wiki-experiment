@@ -11,6 +11,11 @@ For each resource a workload needs, the question is whether it is allowed direct
 - A writable host share, a forwarded port, or a mounted credential can let a workload reach beyond a VM ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - To find where a path or connection leads in Docker Desktop, check which machine runs the runtime and what Docker exposes to it ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 
+- In Codex, \`:workspace\` does not deny reads of SDKs, shell configuration, or project credentials the host account can read unless a rule says so ([[posts/how-codex-sandboxes-local-commands]]).
+- A test suite that writes reports, reads a shared SDK cache, and connects to a local database has three separate requirements; broad host access would grant all three to every command using that profile ([[posts/how-codex-sandboxes-local-commands]]).
+- The writable workspace itself is shared across time: a sandboxed process can modify \`node_modules\` that an unsandboxed formatter later loads ([[posts/how-codex-sandboxes-local-commands]]).
+- A development server started outside the sandbox can expose a service the sandbox policy never controlled ([[posts/how-codex-sandboxes-local-commands]]).
+
 > Maintainer note: This page names the post's central practical lesson; the post itself does not use the phrase "shared host resources".
 
 ## Tensions and open questions
@@ -20,6 +25,9 @@ For each resource a workload needs, the question is whether it is allowed direct
 ## Related
 
 - [[concepts/process-sandbox]]
+- [[concepts/permission-profile]]
+- [[concepts/execution-boundary]]
 - [[concepts/linux-container]]
 - [[concepts/virtual-machine-isolation]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[posts/how-codex-sandboxes-local-commands]]

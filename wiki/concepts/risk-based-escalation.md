@@ -22,6 +22,7 @@ The agent continues within defined boundaries; a mechanism must call in a person
 
 - [[concepts/per-action-approval]]
 - [[concepts/permission-policy]]
+- [[concepts/approval-policy]]
 - [[concepts/human-oversight-of-agents]]
 - [[sources/chen-2026-comparing-human-oversight-strategies]]
 - [[sources/yan-2026-user-authored-permission-policies]]

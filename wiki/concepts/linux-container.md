@@ -11,6 +11,7 @@ In a conventional Linux container, the process makes system calls to the same ke
 - A fixture in a host directory mounted at `/workspace` is host-backed storage; a write can reach the host, while a read-only mount or a copy prevents that ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - In its own network namespace, `127.0.0.1` is the container's loopback, not the host's; a host service needs an explicit route, port, or forwarding rule ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - On macOS, Docker Desktop runs Linux containers inside a Linux VM, so they share that VM's kernel, not the macOS kernel ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
+- Bubblewrap, Codex's Linux backend, uses mount and network namespaces like a conventional container; both rely on the host kernel for system calls ([[posts/how-codex-sandboxes-local-commands]]).
 - A container runtime can swap in gVisor as another execution layer while keeping the same image and OCI-style setup ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 
 ## Tensions and open questions
@@ -24,8 +25,10 @@ In a conventional Linux container, the process makes system calls to the same ke
 - [[concepts/shared-host-resources]]
 - [[concepts/system-call-mediation]]
 - [[tools/docker-desktop]]
+- [[tools/bubblewrap]]
 - [[tools/gvisor]]
 - [[sources/oci-runtime-spec-linux-config-v1-3-0]]
 - [[sources/linux-kernel-seccomp-bpf]]
 - [[sources/docker-engine-security]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[posts/how-codex-sandboxes-local-commands]]

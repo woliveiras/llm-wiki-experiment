@@ -21,6 +21,7 @@ With approval for every action, the agent waits for a person's decision before e
 
 - [[concepts/risk-based-escalation]]
 - [[concepts/permission-policy]]
+- [[concepts/approval-policy]]
 - [[concepts/review-habituation]]
 - [[concepts/human-oversight-of-agents]]
 - [[sources/chen-2026-comparing-human-oversight-strategies]]

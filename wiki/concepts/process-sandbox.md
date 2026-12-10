@@ -11,6 +11,8 @@ A sandbox does not move the process to another machine or replace its operating 
 - It keeps the laptop's shell, compilers, and SDKs available, and can allow reads outside the project while limiting writes to a few directories ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - It does not by itself create a second kernel or a fresh copy of the host ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - The host of a host sandbox is the laptop running the command ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
+- Codex runs sandboxed commands by default in a host process sandbox, with Seatbelt on macOS, Bubblewrap on Linux, and MXC on compatible Windows devices ([[posts/how-codex-sandboxes-local-commands]]).
+- A sandbox is attached to a launched process and its inheriting descendants, not to the repository; sibling processes such as the editor stay outside ([[posts/how-codex-sandboxes-local-commands]]).
 - A host can also restrict the Firecracker process itself, combining host sandbox controls with a guest kernel boundary ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 
 ## Tensions and open questions
@@ -19,11 +21,20 @@ A sandbox does not move the process to another machine or replace its operating 
 
 > Maintainer note: "Policy" here is an OS-level rule set enforced by the kernel. It is related to, but not the same as, the agent-level [[concepts/permission-policy]] (allow, block, or ask on agent actions) from [[posts/human-approval-agent-workflows-evidence]]. An agent permission policy may be implemented on top of a process sandbox; the blog has not said so yet.
 
+> Maintainer note: [[posts/how-codex-sandboxes-local-commands]] now separates the two layers explicitly for Codex: a [[concepts/permission-profile]] is enforced as the OS sandbox, while an [[concepts/approval-policy]] only decides authorization and does not change the sandbox ([[posts/how-codex-sandboxes-local-commands]]).
+
 ## Related
 
 - [[concepts/system-call-mediation]]
 - [[concepts/shared-host-resources]]
 - [[concepts/linux-container]]
 - [[concepts/permission-policy]]
+- [[concepts/permission-profile]]
+- [[concepts/approval-policy]]
+- [[concepts/execution-boundary]]
 - [[tools/codex]]
+- [[tools/seatbelt]]
+- [[tools/bubblewrap]]
+- [[tools/microsoft-execution-container]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[posts/how-codex-sandboxes-local-commands]]

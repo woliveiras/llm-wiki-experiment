@@ -20,7 +20,7 @@ Isolation is not determined only by the technology wrapping a process. It depend
 - Practical advice: list resources (SDK, checkout, fixture, package registry, credential) and decide whether each is allowed, mounted, copied, or denied ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - Includes a Mermaid diagram of the four file-read paths ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 
-> Maintainer note: The intro says the comparison will be used "to explain how Codex sandboxes local commands", but the body only points to a separate post for that. Codex details are not in this post.
+> Maintainer note: The intro says the comparison will be used "to explain how Codex sandboxes local commands", but the body only points to a separate post for that. Codex details are not in this post; see [[posts/how-codex-sandboxes-local-commands]].
 
 ## Concepts and tools
 
@@ -33,6 +33,8 @@ Isolation is not determined only by the technology wrapping a process. It depend
 - [[tools/firecracker]]
 - [[tools/docker-desktop]]
 - [[tools/codex]]
+- [[tools/bubblewrap]]
+- [[concepts/execution-boundary]]
 
 ## External sources cited
 
@@ -54,4 +56,4 @@ Isolation is not determined only by the technology wrapping a process. It depend
 - [[posts/coding-agent-execution-boundaries]] — earlier post this one continues; it covered what stays shared when an agent runs from its own Git worktree ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - [[posts/how-codex-sandboxes-local-commands]] — follow-up that runs `cat` and a network probe under different Codex profiles ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 
-> Maintainer note: Neither related post has been ingested yet; both links are dangling on purpose. Their descriptions come only from this post.
+> Maintainer note: [[posts/how-codex-sandboxes-local-commands]] is now ingested; [[posts/coding-agent-execution-boundaries]] is still dangling. The description above (running `cat` and a network probe under different profiles) does not match the ingested post, which has no such experiment. Kept as this post states it.

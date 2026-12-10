@@ -14,6 +14,7 @@ An open-source application kernel written in Go that runs in user space to isola
 - The host kernel still protects host resources but sees a more restricted client ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - Runtimes can use it with the same container image and OCI-style setup ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 - Some syscalls, arguments, features, or filesystem operations may not have identical semantics; check compatibility and measure filesystem access, thread creation, and network calls ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
+- Used as a comparison point for Codex's Bubblewrap backend: in gVisor the Sentry, not the host kernel, handles the test's system calls ([[posts/how-codex-sandboxes-local-commands]]).
 
 ## Version-specific claims
 
@@ -27,3 +28,4 @@ An open-source application kernel written in Go that runs in user space to isola
 - [[sources/gvisor-filesystem]]
 - [[sources/gvisor-performance-guide]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
+- [[posts/how-codex-sandboxes-local-commands]]

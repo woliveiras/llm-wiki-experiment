@@ -1,22 +1,41 @@
-Coding agent whose sandbox for local commands the blog treats in a separate post.
+OpenAI coding agent that runs local commands inside a host process sandbox shaped by permission profiles, approval policies, and per-OS backends.
 
 ## What it is
 
-A coding agent that sandboxes the local commands it runs ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
+A coding agent that sandboxes the local commands it runs ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]). By default it runs sandboxed commands in a host process sandbox: the command keeps the host OS, which applies filesystem and network policy to it and its descendants ([[posts/how-codex-sandboxes-local-commands]]).
 
-> Maintainer note: The post does not describe what Codex is beyond sandboxing local commands; "coding agent from OpenAI" is inferred from the cited OpenAI article title and the series context.
+> Maintainer note: "From OpenAI" is supported by the post's statement that OpenAI describes the Windows transition and by the OpenAI-authored references ([[posts/how-codex-sandboxes-local-commands]]).
 
 ## What the blog says
 
-- Presented as one concrete example of the host-sandbox model; details are deferred to [[posts/how-codex-sandboxes-local-commands]] ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
-- That follow-up runs `cat` and a network probe under different profiles to show one rule change deciding access ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
+- Presented as one concrete example of the host-sandbox model ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
+- Three settings decide a command's boundary: permission profile, approval policy, host backend ([[posts/how-codex-sandboxes-local-commands]]).
+- Backends: [[tools/seatbelt]] on macOS, [[tools/bubblewrap]] on Linux, [[tools/microsoft-execution-container]] on compatible Windows devices ([[posts/how-codex-sandboxes-local-commands]]).
+- The sandbox covers the launched command and inheriting descendants, not the editor, its terminal, long-running services, or local `stdio` MCP servers ([[posts/how-codex-sandboxes-local-commands]]).
+- Codex normally starts a configured MCP server as a separate process outside the shell sandbox; `codex sandbox` can launch it under an explicit profile ([[posts/how-codex-sandboxes-local-commands]]).
+- To debug, inspect the configuration Codex actually loaded ([[posts/how-codex-sandboxes-local-commands]]).
 
 ## Version-specific claims
 
-- None in this post.
+- Built-in `:workspace` profile: workspace and system temp writes, `.git` and `.codex` protected, network off by default (post dated 2026-11-23) ([[posts/how-codex-sandboxes-local-commands]]).
+- `default_permissions` selects a profile and `[permissions]` defines custom ones; `sandbox_mode` and `sandbox_workspace_write` follow a compatibility path, and a loaded `sandbox_mode` can take precedence (2026-11-23) ([[posts/how-codex-sandboxes-local-commands]]).
+- Managed requirements can limit which profiles a session may use (2026-11-23) ([[posts/how-codex-sandboxes-local-commands]]).
+- Linux backend can route traffic through the Codex proxy and sets `no_new_privs` (2026-11-23) ([[posts/how-codex-sandboxes-local-commands]]).
+- Windows is transitioning from an earlier implementation to MXC on compatible devices (2026-11-23) ([[posts/how-codex-sandboxes-local-commands]]).
+- The post cites Codex CLI release 0.171.0 (2026-11-20) but ties no specific claim to it ([[posts/how-codex-sandboxes-local-commands]]).
 
 ## Related
 
 - [[concepts/process-sandbox]]
+- [[concepts/permission-profile]]
+- [[concepts/approval-policy]]
+- [[concepts/execution-boundary]]
+- [[tools/seatbelt]]
+- [[tools/bubblewrap]]
+- [[tools/microsoft-execution-container]]
 - [[sources/bolin-2026-inside-the-codex-sandbox]]
+- [[sources/openai-codex-permissions-docs]]
+- [[sources/openai-agent-approvals-security-docs]]
+- [[sources/openai-codex-cli-release-0-171-0]]
+- [[posts/how-codex-sandboxes-local-commands]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]

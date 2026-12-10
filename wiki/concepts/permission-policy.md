@@ -17,9 +17,13 @@ A policy can allow an action, block it, or ask for confirmation; on its own it d
 
 ## Related
 
-> Maintainer note: [[concepts/process-sandbox]] uses "policy" for OS-level rules the kernel enforces on a process ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]). That is a lower layer than the agent-level allow/block/ask rules here; the blog has not yet connected the two.
+> Maintainer note: Codex splits these layers: an [[concepts/approval-policy]] decides whether an action is authorized now, and a [[concepts/permission-profile]] decides what the OS sandbox permits ([[posts/how-codex-sandboxes-local-commands]]). Codex's approval policy is closer to this page's allow/ask idea; whether Codex also has rule-level "block" outcomes is not stated.
+
+> Maintainer note: [[concepts/process-sandbox]] uses "policy" for OS-level rules the kernel enforces on a process ([[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]). That is a lower layer than the agent-level allow/block/ask rules here; the Codex post connects them for one product (see note above).
 
 - [[concepts/process-sandbox]]
+- [[concepts/approval-policy]]
+- [[concepts/permission-profile]]
 - [[concepts/risk-based-escalation]]
 - [[concepts/per-action-approval]]
 - [[concepts/human-oversight-of-agents]]

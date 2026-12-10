@@ -4,15 +4,19 @@ Catalog of every wiki page. Read this first.
 
 ## Posts
 
+- [[posts/how-codex-sandboxes-local-commands]] — Codex profiles, approval policies, and OS backends bound a launched process and its descendants, not the workspace
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]] — follows a file read and network call through host sandbox, container, gVisor, and microVM; isolation depends on what stays shared
 - [[posts/human-approval-agent-workflows-evidence]] — studies on human approval in agent workflows; argues for decision-first oversight over counting approvals
 
 ## Concepts
 
+- [[concepts/approval-policy]] — Codex setting deciding whether an action is authorized now, separate from what the sandbox permits
 - [[concepts/execution-authority-accountability]] — split of responsibility into who performs, who decides, and who answers for outcomes
+- [[concepts/execution-boundary]] — restrictions applied to a launched process and inheriting descendants, not to every process sharing the repo
 - [[concepts/human-oversight-of-agents]] — where and how people take part in agent workflows, from before implementation to after release
 - [[concepts/linux-container]] — process on the runtime's kernel with a namespaced, mounted view of the host
 - [[concepts/per-action-approval]] — agent waits for a human decision before every covered action
+- [[concepts/permission-profile]] — Codex's named filesystem and network rules enforced on a launched command
 - [[concepts/permission-policy]] — rules that allow, block, or ask on agent actions
 - [[concepts/plan-approval]] — person approves the agent's proposed plan before it starts
 - [[concepts/process-sandbox]] — OS-enforced rules restricting a process where it already runs, on the host kernel
@@ -24,10 +28,13 @@ Catalog of every wiki page. Read this first.
 
 ## Tools
 
-- [[tools/codex]] — coding agent that sandboxes local commands (details in a separate post)
+- [[tools/bubblewrap]] — unprivileged Linux sandbox using namespaces and seccomp; Codex's Linux backend
+- [[tools/codex]] — OpenAI coding agent that runs local commands in a host process sandbox
 - [[tools/docker-desktop]] — runs Linux containers inside a Linux VM on macOS
 - [[tools/firecracker]] — KVM-based microVM with a minimal VMM
 - [[tools/gvisor]] — userspace application kernel (Sentry and Gofer) between containers and the host kernel
+- [[tools/microsoft-execution-container]] — MXC, native Windows process isolation Codex is moving to
+- [[tools/seatbelt]] — macOS sandbox Codex invokes through sandbox-exec
 
 ## Sources
 
@@ -43,6 +50,9 @@ Catalog of every wiki page. Read this first.
 - [[sources/gvisor-performance-guide]] — gVisor architecture guide, performance
 - [[sources/linux-kernel-seccomp-bpf]] — Linux kernel docs, seccomp BPF
 - [[sources/oci-runtime-spec-linux-config-v1-3-0]] — OCI Runtime Spec Linux configuration, v1.3.0 (2025-11-04)
+- [[sources/openai-agent-approvals-security-docs]] — OpenAI, Agent approvals & security (product docs, accessed 2026-11-23)
+- [[sources/openai-codex-cli-release-0-171-0]] — OpenAI, Codex CLI release 0.171.0 notes (2026-11-20)
+- [[sources/openai-codex-permissions-docs]] — OpenAI, Permissions (product docs, accessed 2026-11-23)
 - [[sources/openai-2026-auto-review-agent-actions]] — OpenAI auto-review of agent actions (industry research, 2026-04-30)
 - [[sources/park-2026-work-behind-delegation]] — Park et al., framework for supervising coding agents (arXiv, under review)
 - [[sources/yan-2026-user-authored-permission-policies]] — Yan, user-authored permission policies vs. agent overreach (arXiv preprint v1)
