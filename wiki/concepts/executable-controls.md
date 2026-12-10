@@ -14,6 +14,8 @@ The post's principle: "a prompt can describe a workflow; it cannot prove that th
 - Operational reliability metrics include skipped mandatory steps, ignored tools, bypassed gates, and protected artifacts modified. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - "A prompt saying 'do not push' is not an authorization control"; execution sandboxes should constrain egress, secrets, and repository tokens instead. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - The execution-boundaries post's `AGENTS.md` isolation policy "can require the decision and make the agent stop," while the harness or runtime still has to provision and enforce the selected boundaries. ([[posts/coding-agent-execution-boundaries]])
+- "Instructions do not enforce permissions": Copilot repository instructions describe the remediation rules, but read-only credentials, protected branches, limited tools, and human review do the enforcing. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- Selection policy is code with tests that the workflow runs before selecting, so eligibility and budgets are reviewable like any other change. See [[concepts/deterministic-selection]]. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 
 ## Tensions and open questions
 
@@ -35,3 +37,5 @@ The post's principle: "a prompt can describe a workflow; it cannot prove that th
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
 - [[concepts/approval-policy]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[concepts/deterministic-selection]]
+- [[posts/automating-weekly-sentry-triage-github-actions-copilot]]

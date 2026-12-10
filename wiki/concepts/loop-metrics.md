@@ -11,6 +11,9 @@ The post proposes six metrics: completion rate, halt quality, cost per completed
 - Cost per completed task includes tokens, CI minutes, external API calls, and human review time. A loop that saves coding time but doubles review time has moved the bottleneck. ([[posts/hype-check-on-loop-engineering]])
 - Review burden counts comments, correction rounds, and human commits after the loop finishes. ([[posts/hype-check-on-loop-engineering]])
 - See [[concepts/comprehension-debt]]. Repeated identical failures point to the harness, task boundary, verifier, or stop condition. ([[posts/hype-check-on-loop-engineering]])
+- The Sentry triage pilot targets selection precision of at least 70%, useful investigations of at least 60%, draft PR CI pass of at least 60% within one iteration, review time no worse than a manual fix, 14-day recurrence below 20%, zero duplicates and leaks, and a cost baseline per approved candidate. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- Human judgments (candidate valid, investigation useful, recurrence) are recorded as labels and combined with PR, checks, and Sentry data in a monthly report, without a dashboard or database. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- "The number of agent pull requests is not a success metric"; draft PR creation rate is observed, not optimized in isolation. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 
 ## Tensions and open questions
 
@@ -25,3 +28,5 @@ The post proposes six metrics: completion rate, halt quality, cost per completed
 - [[concepts/loop-stop-conditions]]
 - [[concepts/loop-failure-modes]]
 - [[concepts/harness-evaluation]]
+- [[concepts/progressive-rollout]]
+- [[posts/automating-weekly-sentry-triage-github-actions-copilot]]

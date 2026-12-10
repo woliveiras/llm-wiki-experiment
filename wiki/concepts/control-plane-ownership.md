@@ -17,6 +17,8 @@ The post's level-1 replacement: own the agent and control plane, centralize auth
 
 - Cloudflare's numbers show control-plane replacement preceding inference replacement, but the post presents this as a pattern in selective public evidence, not a rule. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
+> Maintainer note: [[posts/automating-weekly-sentry-triage-github-actions-copilot]] uses "control plane" for a repository-local, deterministic selection workflow, a much narrower scope than this concept. See [[concepts/control-and-execution-planes]].
+
 ## Related
 
 - [[concepts/replacement-levels]]
@@ -28,3 +30,4 @@ The post's level-1 replacement: own the agent and control plane, centralize auth
 - [[tools/code-puppy]]
 - [[tools/zup-codegen]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[concepts/control-and-execution-planes]]

@@ -9,6 +9,7 @@ The smallest coherent change puts all required behavior behind the right existin
 - It avoids two navigation regressions: opportunistic refactoring that changes unrelated names and locations, and speculative layers that add files and indirection before a stable concept exists. ([[posts/writing-code-coding-agents-can-navigate]])
 - When the current boundary cannot express the behavior safely, the change may include a refactor. The agent should explain which responsibility moves, what contract appears, and how the new name improves discovery; "the function was long" is not enough. ([[posts/writing-code-coding-agents-can-navigate]])
 - The post's sample AGENTS.md rules include making the smallest coherent change and keeping one behavior's change surface cohesive. ([[posts/writing-code-coding-agents-can-navigate]])
+- The Sentry triage post's Copilot instructions ask for "the smallest repository-local change" that addresses the root cause, plus a regression test that fails without the fix. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 
 ## Tensions and open questions
 
@@ -16,9 +17,12 @@ The smallest coherent change puts all required behavior behind the right existin
 
 > Maintainer note: this is close to the "scope creep by iteration" failure mode in [[concepts/loop-failure-modes]] and to the checker's job of flagging scope expansion in [[concepts/maker-checker-verifier]]. The posts do not connect them.
 
+> Maintainer note: the Sentry post says "smallest" without the "coherent" qualifier; it does not address the fewest-lines misreading this concept warns about.
+
 ## Related
 
 - [[concepts/discoverable-boundary]]
 - [[concepts/loop-failure-modes]]
 - [[concepts/maker-checker-verifier]]
 - [[concepts/structural-erosion]]
+- [[posts/automating-weekly-sentry-triage-github-actions-copilot]]

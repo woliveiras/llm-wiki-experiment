@@ -14,6 +14,12 @@ The post does not describe the product. It appears as the subject of cited resea
 - Copilot agent mode in VS Code runs edits and commands in the local VS Code environment under approvals and optional terminal sandboxing; the preview sandbox is off by default and covers shell subprocesses, while built-in file tools use permissions. ([[posts/coding-agent-execution-boundaries]])
 - Copilot CLI runs commands on the host as the user without sandboxing; experimental local OS sandboxing and a separate experimental hosted sandbox are opt-in public previews. Local sandboxing leaves network and Git/GitHub credentials available by default, and built-in file-tool policy is best effort. ([[posts/coding-agent-execution-boundaries]])
 - The Copilot cloud agent is a GitHub Actions-powered ephemeral environment working on a branch, distinct from VS Code agent mode and the CLI cloud sandbox; its firewall and credential controls have documented limits. ([[posts/coding-agent-execution-boundaries]])
+- In the Sentry triage design, the Copilot coding agent is assigned a human-approved GitHub Issue, investigates one repository with read-only allowlisted Sentry MCP tools, adds a regression test, runs existing checks, and opens one draft pull request. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- One Copilot task should not modify several repositories; cross-repository incidents return to human planning. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- Its MCP token lives as a Copilot Agents secret (`COPILOT_MCP_SENTRY_ACCESS_TOKEN`), separate from the Actions secret; keep Copilot's network firewall enabled. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- Repository instructions in `.github/copilot-instructions.md` tell it to treat Sentry content as untrusted, avoid workflows, secrets, CODEOWNERS, and deployment files, and stop when evidence is insufficient; the post adds that instructions do not enforce permissions. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- A private Copilot Automation can connect an agent to Sentry MCP quickly, but its configuration is private to its creator, unversioned, and prompt-based, so it fits personal experiments rather than team policy. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- The pilot assigns the approved issue manually instead of maintaining a user-to-server token; programmatic assignment or the Copilot Agent Tasks API can be evaluated later. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 
 ## Version-specific claims
 
@@ -22,6 +28,9 @@ The post does not describe the product. It appears as the subject of cited resea
 
 > Maintainer note: the staleness caveat is my inference; the post does not raise it.
 - VS Code, CLI, and cloud-agent behavior as documented on August 15, 2026, including the preview and experimental status of the sandboxes. ([[posts/coding-agent-execution-boundaries]])
+- Coding agent, MCP extension, and repository settings UI as checked in August 2026, with MCP described as beta and Agentic Workflows as preview. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+
+> Maintainer note: [[posts/automating-weekly-sentry-triage-github-actions-copilot]] says "Copilot coding agent" and cites a `coding-agent` docs URL, while the worktree and execution-boundaries posts say "cloud agent" with a different URL. Both describe a GitHub-hosted agent that works on a branch; whether they are the same product under two names is not stated.
 
 ## Related
 
@@ -41,3 +50,9 @@ The post does not describe the product. It appears as the subject of cited resea
 - [[sources/github-copilot-cloud-agent-risks]]
 - [[sources/github-copilot-cloud-agent-firewall]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[sources/github-copilot-coding-agent]]
+- [[sources/github-copilot-coding-agent-mcp]]
+- [[sources/sentry-mcp-docs]]
+- [[tools/sentry]]
+- [[tools/github-actions]]
+- [[posts/automating-weekly-sentry-triage-github-actions-copilot]]

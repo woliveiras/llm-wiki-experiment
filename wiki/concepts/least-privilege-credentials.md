@@ -18,6 +18,9 @@ Scoping tokens and accounts to the minimum repositories, actions, and budgets a 
 - Forwarded credentials are still authority: `~/.ssh` mounts expose keys, SSH-agent forwarding lets code authenticate as the user, and Dev Container tooling can reuse Git credential helpers. See [[concepts/boundary-collapse]]. ([[posts/coding-agent-execution-boundaries]])
 - Prefer short-lived, task-scoped development credentials, do not load production authority into a local agent environment by default, and require approval for destructive or externally visible actions. ([[posts/coding-agent-execution-boundaries]])
 - "External authority can bypass every local filesystem boundary"; stronger local isolation does not authorize broader external access. ([[posts/coding-agent-execution-boundaries]])
+- Separate credentials by consumer: one Sentry Organization Token with `event:read` for the Actions selector and another for Copilot's MCP server, so either can be rotated or revoked without disrupting the other. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- Do not use a personal token for a scheduled job, which should "survive personnel and access changes"; do not add write scopes to get past setup; do not reuse package-publication, release, or deployment tokens. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
+- Prefer one human click (manual assignment to Copilot) over maintaining a broad personal access token to automate the handoff. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 
 ## Tensions and open questions
 
@@ -38,3 +41,5 @@ Scoping tokens and accounts to the minimum repositories, actions, and budgets a 
 - [[concepts/task-specific-service-resources]]
 - [[sources/github-ssh-agent-forwarding]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[tools/sentry]]
+- [[posts/automating-weekly-sentry-triage-github-actions-copilot]]

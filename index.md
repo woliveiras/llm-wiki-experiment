@@ -5,6 +5,7 @@ Catalog of every wiki page. Read this first.
 ## Posts
 
 - [[posts/ai-agent-3d-printing-creality-k2]] — A build story (2026-08-21) about turning Codex project memory into a portable Agent Skill for learning 3D printing with a Creality K2.
+- [[posts/automating-weekly-sentry-triage-github-actions-copilot]] — An architecture proposal (2026-08-24) for weekly GitHub Actions selection of one Sentry issue, human approval in a GitHub Issue, then a bounded Copilot draft PR.
 - [[posts/coding-agent-execution-boundaries]] — A follow-up to the worktree post (2026-08-15) arguing a safe agent task environment composes source, execution, machine, service, authority, and verification boundaries.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — An evidence review (2026-08-09) arguing companies unbundle AI coding subscriptions into internal agents, gateways, routing, and governance, owning control before frontier inference.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — A research synthesis (2026-08-04) proposing a coding-agent harness architecture built on navigation maps, executable controls, independent oracles, telemetry, and longitudinal evaluation.
@@ -32,8 +33,10 @@ Catalog of every wiki page. Read this first.
 - [[concepts/comprehension-test]] — The five-question check and seven-level scale of command for judging whether you understand a system.
 - [[concepts/container-boundary]] — A container boundary is the configured combination of namespaces, capabilities, cgroups, and seccomp, with platform-specific kernel topology.
 - [[concepts/context-engineering]] — Context engineering is choosing what information an agent receives on each step.
+- [[concepts/control-and-execution-planes]] — Splitting an automation into a deterministic control plane that selects work and an agentic execution plane that starts after human approval.
 - [[concepts/control-plane-ownership]] — Control-plane ownership means operating the client, identity, policy, tools, routing, and telemetry while inference may stay external.
 - [[concepts/coordination-vs-containment]] — Coordination prevents cooperative task collisions; containment limits hostile or mistaken code. Four goals define *safe*.
+- [[concepts/deterministic-selection]] — Choosing agent work through versioned hard gates, then an explainable score that orders but never authorizes, with idempotency keys.
 - [[concepts/development-vs-production-server]] — The dev server optimizes for fast feedback; production optimizes for stability and predictable operation.
 - [[concepts/diagnosis-first-experimentation]] — Diagnose likely causes before changing anything, then change one factor at a time so each experiment teaches something.
 - [[concepts/diff-coverage]] — Diff coverage measures whether tests execute the lines a patch changed; it reveals unexercised changes but cannot judge assertions.
@@ -60,6 +63,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/model-routing]] — Model routing sends each coding workload to a backend chosen by task, sensitivity, latency, and cost, with controlled frontier fallback.
 - [[concepts/parallel-agents]] — Several coding agents working on one repository at once, which needs separate mutable state and still converges at integration.
 - [[concepts/process-sandbox]] — A process sandbox restricts what an agent's commands can reach on the filesystem and the network.
+- [[concepts/progressive-rollout]] — Starting an agent automation in report-only mode and earning each permission through measured pilot exit gates.
 - [[concepts/prompt-injection]] — Prompt injection is an attack in which untrusted content steers an agent into actions its user did not intend.
 - [[concepts/proportional-verification]] — Proportional verification scales verification layers to a change's risk.
 - [[concepts/replacement-levels]] — Three distinct ways to replace an AI coding subscription: client and control plane, private inference, or agent, model, and serving.
@@ -94,6 +98,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/firecracker]] — Firecracker is a Linux/KVM microVM implementation, cited as the runtime of Cursor's Cloud Agent.
 - [[tools/geremmyas]] — Geremmyas is the author's GitHub repository where the post says its example loops will be published.
 - [[tools/git]] — Git is the version control system whose `git worktree` command attaches several working trees to one repository.
+- [[tools/github-actions]] — GitHub Actions is GitHub's workflow service, used as the deterministic, versioned control plane for weekly Sentry triage.
 - [[tools/github-copilot]] — GitHub Copilot is GitHub's coding assistant, studied in cited research and offering working-tree, local, and cloud agent sessions.
 - [[tools/gitlab-duo-self-hosted]] — GitLab Duo Self-Hosted lets customers run the AI Gateway and models themselves, with paid add-on billing.
 - [[tools/k2-3d-printing-skill]] — The author's Agent Skill for the Creality K2 family, Creality Print, filaments, slicing, troubleshooting, and maintenance.
@@ -105,8 +110,10 @@ Catalog of every wiki page. Read this first.
 - [[tools/pydantic]] — Pydantic is the data validation and serialization library FastAPI uses.
 - [[tools/qoder]] — Qoder is Alibaba's agentic coding platform, reportedly replacing Claude Code for Alibaba employees.
 - [[tools/samsung-code-i]] — `code.i` is Samsung's internal coding assistant powered by the Gauss and Gauss2 model family.
+- [[tools/sentry]] — Sentry is an error monitoring service whose REST API feeds the triage selector and whose beta MCP server gives an approved agent read-only context.
 - [[tools/sglang]] — SGLang is an inference server cited for the batch size, KV-cache, and memory tradeoff.
 - [[tools/skills-cli]] — The skills CLI installs Agent Skills with `npx skills add <owner>/<repo>`.
+- [[tools/slack]] — Slack is a messaging product used in the Sentry triage design only to notify the team, never to record decisions.
 - [[tools/starlette]] — Starlette is the ASGI framework and toolkit FastAPI builds on for its web layer.
 - [[tools/swe-bench-verified]] — SWE-bench Verified is a 500-task benchmark used by three studies the harness post cites.
 - [[tools/uv]] — uv is a Python package and project manager that prepares the environment and runs commands in it.
@@ -187,11 +194,15 @@ Catalog of every wiki page. Read this first.
 - [[sources/git-rev-news-edition-5]] — Git Rev News edition 5 (July 8, 2015) on the early `git worktree` history.
 - [[sources/git-status-docs]] — The official `git status` documentation.
 - [[sources/git-worktree-docs]] — The official `git worktree` documentation.
+- [[sources/github-actions-environments]] — GitHub documentation on deployment environments and required reviewers.
+- [[sources/github-actions-schedule-event]] — GitHub reference for the `schedule` workflow trigger.
 - [[sources/github-copilot-app-agent-sessions]] — GitHub documentation on agent sessions in the GitHub Copilot app.
 - [[sources/github-copilot-cloud-agent]] — GitHub documentation about the Copilot cloud agent.
 - [[sources/github-copilot-cloud-agent-firewall]] — GitHub documentation on customizing the Copilot cloud-agent firewall.
 - [[sources/github-copilot-cloud-agent-risks]] — GitHub documentation on Copilot cloud-agent risks and mitigations.
 - [[sources/github-copilot-cloud-local-sandboxes]] — GitHub documentation on Copilot cloud and local sandboxes.
+- [[sources/github-copilot-coding-agent]] — GitHub concept documentation for the Copilot coding agent.
+- [[sources/github-copilot-coding-agent-mcp]] — GitHub documentation on extending the Copilot coding agent with MCP.
 - [[sources/github-ssh-agent-forwarding]] — GitHub documentation on using SSH-agent forwarding.
 - [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on GitLab Duo Self-Hosted models.
 - [[sources/gitlab-vllm-gpt-oss-120b-reference]] — GitLab's vLLM reference page for serving gpt-oss-120b.
@@ -248,10 +259,16 @@ Catalog of every wiki page. Read this first.
 - [[sources/rozenblit-illusion-of-explanatory-depth]] — Rozenblit and Keil's 2002 paper on the illusion of explanatory depth.
 - [[sources/samsung-ai-forum-2023]] — Samsung Newsroom article on Samsung AI Forum 2023, Gauss, and code.i.
 - [[sources/samsung-sdc-korea-2024-gauss2]] — Samsung Newsroom article on SDC Korea 2024 and Gauss2.
+- [[sources/sentry-api-authentication]] — Sentry documentation on API authentication.
+- [[sources/sentry-api-list-organization-issues]] — Sentry API reference for listing an organization's issues.
+- [[sources/sentry-api-permissions]] — Sentry documentation on API permissions and scopes.
+- [[sources/sentry-api-rate-limits]] — Sentry documentation on API rate limits.
+- [[sources/sentry-mcp-docs]] — Sentry product documentation for the beta Sentry MCP integration.
 - [[sources/sglang-hyperparameter-tuning-docs]] — SGLang documentation on serving hyperparameter tuning.
 - [[sources/shinn-reflexion]] — Reflexion paper by Shinn et al., listed as 2023, on language agents with verbal reinforcement learning.
 - [[sources/skills-cli-docs]] — Documentation for the skills CLI used to install Agent Skills.
 - [[sources/skitka-automation-bias]] — Skitka et al.'s 1999 paper on automation bias in decision-making.
+- [[sources/slack-incoming-webhooks]] — Slack developer documentation on Incoming Webhooks.
 - [[sources/starlette-docs]] — The Starlette documentation site.
 - [[sources/starlette-source-applications]] — Starlette source file `applications.py` on GitHub (master branch).
 - [[sources/tang-validating-llm-code-eye-tracking]] — Tang et al.'s 2024 VL/HCC eye-tracking study of validating LLM-generated code.

@@ -75,3 +75,4 @@ Loop engineering is a new name for a practice that matured through agentic loops
 - [[posts/why-git-worktrees-matter-coding-agents]] — narrows this post's worktree boundary: a worktree isolates source state, not execution, and a branch alone is not a separate directory. (maintainer link; neither post links the other)
 - [[posts/coding-agent-execution-boundaries]] — splits this post's three safety boundaries into six and separates coordination from containment. (maintainer link; neither post links the other)
 - [[posts/ai-agent-3d-printing-creality-k2]] — builds one Agent Skill end to end, for 3D printing rather than coding. (maintainer link; neither post links the other)
+- [[posts/automating-weekly-sentry-triage-github-actions-copilot]] — a worked pilot with closed scope, budgets, stop conditions, metrics, and scoped credentials, without using loop vocabulary. (maintainer link; neither post links the other)

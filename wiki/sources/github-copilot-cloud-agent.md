@@ -19,6 +19,8 @@ GitHub's documentation about the GitHub Copilot cloud agent.
 
 > Maintainer note: the two citing posts give different check dates for this same URL: August 16, 2026 (worktree post) and August 15, 2026 (execution-boundaries post).
 
+> Maintainer note: [[posts/automating-weekly-sentry-triage-github-actions-copilot]] cites a separately titled page, "GitHub Copilot coding agent" ([[sources/github-copilot-coding-agent]]), at a different URL. It may be the same documentation under an older or newer name; not confirmed.
+
 Related wiki pages:
 
 - [[tools/github-copilot]]
