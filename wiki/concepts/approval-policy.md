@@ -23,6 +23,8 @@ An approval policy decides which agent operations need human consent; it is a de
 - In Codex, an approval policy decides whether an action may run or retry without separate approval, and "does not weaken or strengthen the OS sandbox"; the [[concepts/permission-profile]] decides which operations are possible. An approved command can still fail on a profile denial. ([[posts/how-codex-sandboxes-local-commands]])
 - If an agent must send mail, the approval should show the recipient and attachment, not a request to approve finishing the task; sending results later is a separate permission decision. ([[posts/running-a-bot-without-access-to-personal-files]])
 - In the software factory, labels are authorization: `agent-ready` delegates an issue and `agent-repair` opts a PR into one repair, and the workflow checks that the labeler has write access. The maintainer still marks the draft ready and merges. ([[posts/software-factory-with-github-actions]])
+- Approval should show the concrete effect (for example, a refund amount, order, and payment method), be bound to that exact proposal, and be rechecked against current permissions and state when the run resumes. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
+- Place approval where someone holds information that could change the decision; routing every tool call to one reviewer spends time on reads that are easy to verify. See [[concepts/delegation-contract]]. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -56,3 +58,6 @@ An approval policy decides which agent operations need human consent; it is a de
 - [[posts/how-codex-sandboxes-local-commands]]
 - [[posts/running-a-bot-without-access-to-personal-files]]
 - [[posts/software-factory-with-github-actions]]
+- [[concepts/delegation-contract]]
+- [[concepts/agent-autonomy]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

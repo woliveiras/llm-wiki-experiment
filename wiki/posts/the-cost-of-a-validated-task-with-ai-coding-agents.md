@@ -82,3 +82,4 @@ A subscription's monthly price describes the purchase, not the value; the useful
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — independent oracles and repeated, cost-reported evaluation, close to this post's pilot design. (maintainer link; neither post links the other)
 - [[posts/intention-is-all-you-need]] — cites the same two METR documents with a different reading of the follow-up. (maintainer link; neither post links the other)
 - [[posts/why-git-worktrees-matter-coding-agents]] — parallel agents move pressure onto review, matching this post's "review capacity" measure for parallel delegation. (maintainer link; neither post links the other)
+- [[posts/how-much-autonomy-should-an-ai-agent-have]] — a later post whose cost per verified resolution parallels cost per accepted task. (maintainer link; neither post links the other)

@@ -16,6 +16,7 @@ Execution is who performs the task. Authority is who can decide, approve, interr
 > Maintainer note: the split is the author's framing; the post cites no source for it.
 
 > Maintainer note: [[posts/coding-agent-execution-boundaries]] uses "authority" for credentials and permissions an agent holds. This post uses it for a person's decision rights. Same word, different subject.
+> Maintainer note: [[posts/how-much-autonomy-should-an-ai-agent-have]] also uses "authority" for what the application and credentials permit, and adds "autonomy" for which decisions the agent makes without a person. See [[concepts/agent-autonomy]].
 
 ## Related
 
@@ -25,3 +26,5 @@ Execution is who performs the task. Authority is who can decide, approve, interr
 - [[posts/human-approval-agent-workflows-evidence]]
 - [[concepts/software-factory]]
 - [[posts/software-factory-with-github-actions]]
+- [[concepts/agent-autonomy]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

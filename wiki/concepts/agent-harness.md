@@ -26,6 +26,7 @@ The environment around an agent in a real project: repo instructions, coding con
 - A skill can also package domain knowledge outside coding: the K2 skill is a portable method for 3D printing questions, separate from project memory. See [[concepts/agent-skill]]. ([[posts/ai-agent-3d-printing-creality-k2]])
 - The buying guide separates four choices: the model generates and interprets text; the harness adds context, tools, permissions, retries, checkpoints, and recording; the execution environment supplies the runtime; the subscription is only the entitlement to a route. The same model name can therefore behave and cost differently across tools. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - It cites an Artificial Analysis estimate of US$ 0.11 to 0.62 per attempt for one model depending on harness, and RUNTA/Baseten's 27,280 runs showing model–harness–task interactions (neither in its References). ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- The autonomy post calls the runtime "sometimes called the agent harness": application code that assembles state, invokes the model, enforces budgets, executes permitted actions, and records results, with approval and completion as inspectable states. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -71,3 +72,5 @@ The environment around an agent in a real project: repo instructions, coding con
 - [[tools/model-context-protocol]]
 - [[concepts/cost-per-accepted-task]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[concepts/durable-run-state]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

@@ -14,6 +14,7 @@ Progressive rollout starts an agent automation in report-only mode and grants ea
 - If symbolication is broken, ownership is ambiguous, or no non-personal read-only credential exists, fix those foundations before adding an agent. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - When a fix is correct but a failure would affect many people, the human decision may be about a gradual rollout rather than the code; release conditions, rollout scope, rollback, and failure detection are a pre-release intervention point. See [[concepts/intervention-points]]. ([[posts/human-approval-agent-workflows-evidence]])
 - The software factory post advises starting with one bounded workflow on the existing CI and test suite, then expanding one adjacent stage at a time, adding cost and responsibility only after it shows what it automates and detects. ([[posts/software-factory-with-github-actions]])
+- The autonomy post's rollout: historical or synthetic cases, then running beside the live workflow with proposed actions recorded, then a small live share after checking outcomes, with an independent switch that disables only the newly granted action. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -32,3 +33,5 @@ Progressive rollout starts an agent automation in report-only mode and grants ea
 - [[posts/human-approval-agent-workflows-evidence]]
 - [[concepts/software-factory]]
 - [[posts/software-factory-with-github-actions]]
+- [[concepts/agent-autonomy]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

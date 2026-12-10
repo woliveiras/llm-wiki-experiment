@@ -12,6 +12,7 @@ Cost per accepted task divides everything spent on AI-assisted work, including h
 - In a hypothetical 40-attempt model, a US$ 100 plan came out cheapest per accepted task (US$ 22.50) because of higher acceptance and less human time, ahead of a US$ 20 plan (US$ 25.39) and a cheaper API route (US$ 28.67). The inputs are illustrative. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - Measuring it needs a pilot: fixed starting state and prompt, acceptance defined outside the implementation environment (hidden tests in a separate checkout or runner), logged tokens, retries, and human times, and a re-run with a new requirement to test maintainability. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
 - "The product with the lowest monthly price is rarely" the one with the lowest cost per accepted task. ([[posts/the-cost-of-a-validated-task-with-ai-coding-agents]])
+- The autonomy post's cost per verified resolution divides model, tool, retry, and human review costs for all evaluated cases (failures included) by cases independently verified as resolved; its example is USD 240 over 80 verified resolutions, USD 3 each. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -32,3 +33,4 @@ Cost per accepted task divides everything spent on AI-assisted work, including h
 - [[sources/metr-early-2025-developer-study]]
 - [[sources/cui-generative-ai-high-skilled-work]]
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

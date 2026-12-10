@@ -31,3 +31,4 @@ The selector scores an issue only after it passes every hard gate; the score sor
 - [[tools/github-actions]]
 - [[sources/sentry-api-list-organization-issues]]
 - [[posts/automating-weekly-sentry-triage-github-actions-copilot]]
+- [[concepts/durable-run-state]]

@@ -69,3 +69,4 @@ Manual Sentry triage mixes selection, diagnosis, implementation, and governance;
 - [[posts/software-factory-with-github-actions]] — a later GitHub Actions factory where the `agent-ready` label starts the agent directly and a GitHub App opens PRs, versus this post's manual Copilot handoff. (maintainer link; neither post links the other)
 
 > Maintainer note: this post links no earlier post. It never uses the words "loop" or "harness," so the connections above are my synthesis.
+- [[posts/how-much-autonomy-should-an-ai-agent-have]] — a later general guide to combining fixed workflows with bounded agent discretion. (maintainer link; neither post links the other)

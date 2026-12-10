@@ -13,6 +13,7 @@ With approval for every action, the agent waits for a decision before every acti
 - The author found no evidence that risk-based escalation solves the problem: its value depends on what identifies an exception. ([[posts/human-approval-agent-workflows-evidence]])
 - OpenAI's auto-review evaluation tests one model that decides when to escalate, in tests the company chose; it does not measure delivered software quality. ([[posts/human-approval-agent-workflows-evidence]])
 - "The number of requests shows how many times the system asks", not whether the person can find a problem or change the outcome. ([[posts/human-approval-agent-workflows-evidence]])
+- The autonomy post treats when to pause for confirmation as the autonomy setting itself, placed per decision rather than per tool call, and says to measure reviewer time against the mistakes review catches. See [[concepts/agent-autonomy]]. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -35,3 +36,5 @@ With approval for every action, the agent waits for a decision before every acti
 - [[sources/openai-auto-review-agent-actions]]
 - [[sources/anthropic-measuring-agent-autonomy]]
 - [[posts/human-approval-agent-workflows-evidence]]
+- [[concepts/agent-autonomy]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

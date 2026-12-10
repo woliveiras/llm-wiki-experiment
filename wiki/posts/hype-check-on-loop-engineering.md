@@ -81,3 +81,4 @@ Loop engineering is a new name for a practice that matured through agentic loops
 - [[posts/the-cost-of-a-validated-task-with-ai-coding-agents]] — turns this post's cost-per-completed-task idea into an explicit formula with human time and failed attempts. (maintainer link; neither post links the other)
 - [[posts/running-a-bot-without-access-to-personal-files]] — applies the shell-plus-network exfiltration warning to a personal agent and closes routes in a Lima VM. (maintainer link; neither post links the other)
 - [[posts/software-factory-with-github-actions]] — a worked GitHub Actions example with separate proposal, review, and verification roles and a one-attempt repair limit. (maintainer link; neither post links the other)
+- [[posts/how-much-autonomy-should-an-ai-agent-have]] — a later post that separates business limits from execution budgets in its stop conditions. (maintainer link; neither post links the other)

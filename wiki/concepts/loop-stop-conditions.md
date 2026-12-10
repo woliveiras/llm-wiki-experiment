@@ -16,6 +16,7 @@ The rules a loop evaluates each iteration to decide whether to continue. The pos
 - It fails closed: if Sentry, selection, authentication, or deduplication fails, no task is created and no agent starts. Its budgets include one run, one Copilot session, and one draft PR per repository per week, plus timeouts and cooldowns. ([[posts/automating-weekly-sentry-triage-github-actions-copilot]])
 - Proposed agent interrupt criteria: a change in scope, access to data outside the task, a request for more permission, or inability to verify an important condition; offered for teams to evaluate, not as a demonstrated checklist. See [[concepts/intervention-points]]. ([[posts/human-approval-agent-workflows-evidence]])
 - The software factory allows one automatic repair attempt per PR, only when the triggering evidence matches the current commit; a failed repair, no patch, or a mismatch leaves the decision with the maintainer. ([[posts/software-factory-with-github-actions]])
+- The autonomy post's stop conditions: finish with verified evidence, wait for a specific fact or approval, or close with a reason when the budget expires or the action is out of scope. It separates execution budgets (six tool calls, 30 seconds) from business limits and tracks the approval deadline separately. See [[concepts/delegation-contract]]. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -36,3 +37,6 @@ The rules a loop evaluates each iteration to decide whether to continue. The pos
 - [[posts/human-approval-agent-workflows-evidence]]
 - [[concepts/software-factory]]
 - [[posts/software-factory-with-github-actions]]
+- [[concepts/delegation-contract]]
+- [[concepts/durable-run-state]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

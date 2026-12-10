@@ -15,6 +15,7 @@ The final diff does not show why the agent chose its files, which tools it ignor
 - File revisitation is observable behavior, not a direct measure of confidence or confusion, but a useful proxy for an uncertain route. ([[posts/writing-code-coding-agents-can-navigate]])
 - Zup's CodeGen keeps a durable timeline of model responses, tool calls, and transitions for debugging and compliance. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 - Inspect autonomous trajectories when measuring outcomes: passing after unsafe commands, excessive retries, or accidental network access is not a clean success. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- The autonomy post uses traces (decisions, tool calls, approvals, handoffs) to explain how a result was reached, then verifies the result independently against the system of record. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Tensions and open questions
 
@@ -30,3 +31,5 @@ The final diff does not show why the agent chose its files, which tools it ignor
 - [[posts/writing-code-coding-agents-can-navigate]]
 - [[tools/zup-codegen]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]
+- [[sources/anthropic-demystifying-evals]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]

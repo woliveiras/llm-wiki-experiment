@@ -59,3 +59,4 @@ Counting how often a system asks a person for approval says nothing about whethe
 - [[posts/software-factory-with-github-actions]] — links this post for deciding what to inspect before approving an agent's change; this post does not link back. ([[posts/software-factory-with-github-actions]])
 
 > Maintainer note: the post refers to "the previous article" describing architecture documentation and specifications. That is probably the code-review post, not an ingested one; the link to [[concepts/spec-driven-development]] would be my inference, so I did not add it.
+- [[posts/how-much-autonomy-should-an-ai-agent-have]] — a later design guide that turns "start from the decision" into a delegation contract and runtime states. (maintainer link; neither post links the other)

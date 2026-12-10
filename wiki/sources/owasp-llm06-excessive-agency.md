@@ -10,14 +10,18 @@ OWASP's risk page LLM06:2025 Excessive Agency.
 ## Cited by
 
 - [[posts/running-a-bot-without-access-to-personal-files]] — listed under References only. ([[posts/running-a-bot-without-access-to-personal-files]])
+- [[posts/how-much-autonomy-should-an-ai-agent-have]] — listed under References only. ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 ## Used to support
 
 - Probably the framing that an agent's file, shell, browser, and account access should not exceed the task (mapping inferred). ([[posts/running-a-bot-without-access-to-personal-files]])
 
 > Maintainer note: the post never uses the phrase "excessive agency" in the body; the mapping is my inference.
+- Probably the separation of authority from autonomy and limiting each action's authority (mapping inferred). ([[posts/how-much-autonomy-should-an-ai-agent-have]])
 
 Related wiki pages:
 
 - [[sources/owasp-top-10-llm]]
 - [[concepts/least-privilege-credentials]]
+- [[concepts/agent-autonomy]]
+- [[posts/how-much-autonomy-should-an-ai-agent-have]]
