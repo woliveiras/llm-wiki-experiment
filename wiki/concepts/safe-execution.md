@@ -13,8 +13,11 @@ Boundaries around an agent loop: isolated worktrees or branches, filesystem and 
 - Agent autonomy should expand only after the environment is constrained. ([[posts/hype-check-on-loop-engineering]])
 - The post names prompt injection, tool misuse, secret exposure, and accidental destructive operations as operational risks. ([[posts/hype-check-on-loop-engineering]])
 - The post asks for ephemeral containers or microVMs that limit network egress, secrets, mounts, compute, lifetime, and repository tokens. A prompt saying not to push is not an authorization control. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
+- A worktree isolates checked-out files and the index, not processes, ports, databases, credentials, or network access. Each of those needs its own layer. ([[posts/why-git-worktrees-matter-coding-agents]], [[concepts/isolation-boundaries]])
 
 ## Tensions and open questions
+
+> Maintainer note: The hype check counts isolated worktrees as a safe-execution control ([[posts/hype-check-on-loop-engineering]]). The worktree post says a worktree bounds checked-out files only, so it limits what a loop can write in the repository, not what it can reach. Both views are kept; [[concepts/isolation-boundaries]] lists the layers.
 
 > Maintainer note: The post does not name a sandbox mechanism or product. Its references include vendor sandbox documentation (see [[sources/openai-codex-sandboxing]] and [[sources/anthropic-claude-code-sandboxing]]), but the body does not describe either.
 
@@ -22,5 +25,7 @@ Boundaries around an agent loop: isolated worktrees or branches, filesystem and 
 
 - [[concepts/loop-engineering]]
 - [[concepts/loop-failure-modes]]
+- [[concepts/isolation-boundaries]]
+- [[posts/why-git-worktrees-matter-coding-agents]]
 - [[posts/hype-check-on-loop-engineering]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]

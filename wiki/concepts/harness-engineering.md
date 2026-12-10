@@ -14,6 +14,7 @@ The environment around an agent inside a real project: repository instructions, 
 - A coding-agent harness is the execution and verification system around the model. It prepares the repository, builds context, provides navigation, manages permissions and workflow, runs checks, collects evidence, and decides completion. Prompts, instruction files, and test runners are parts of it, but none is the whole harness. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The harness determines what the model can see and do, and which evidence it must produce. The model is one component. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Harness reliability depends on navigation (the agent finds the full change surface), executable controls (mandatory steps are enforced, not requested), independent oracles, and observable trajectories. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- A worktree is one environment step in a task's lifecycle: choose the base revision, create a branch or worktree, provision dependencies, run the agent with scoped permissions, verify, review the diff, integrate or discard, and remove. ([[posts/why-git-worktrees-matter-coding-agents]])
 - Internal platforms described by the post share one set of layers around the model: client, identity, gateway, routing, inference, tools, sandbox, observability, and configuration. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 ## Tensions and open questions
@@ -34,4 +35,6 @@ The environment around an agent inside a real project: repository instructions, 
 - [[posts/hype-check-on-loop-engineering]]
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
 - [[concepts/control-plane-replacement]]
+- [[concepts/isolation-boundaries]]
+- [[posts/why-git-worktrees-matter-coding-agents]]
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]

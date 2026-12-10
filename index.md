@@ -8,6 +8,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — Argues a reliable coding-agent harness must make the repository navigable for agents and move verification into executable, independent, measurable checks.
 - [[posts/hype-check-on-loop-engineering]] — Hype check arguing loop engineering is a real but narrower practice than its coverage suggests.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — Walkthrough of what `uv run fastapi dev` starts, from environment setup through ASGI, auto-reload, and the limits of the dev server.
+- [[posts/why-git-worktrees-matter-coding-agents]] — Argues Git worktrees give concurrent agents separate checked-out files, but isolate source state only, not processes, services, or integration.
 - [[posts/writing-code-coding-agents-can-navigate]] — Argues navigable code cuts an agent's search and revisits without making it more correct, and turns naming, boundary, and dependency evidence into coding and review rules.
 - [[posts/your-code-looks-professional-can-you-explain-it]] — Argues AI-assisted code can look sophisticated while its author lacks understanding, with five questions to test it.
 
@@ -30,6 +31,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/hidden-dependencies]] — Structural dependencies, such as imports, inheritance, instantiation, and registration, that a change needs but text search for the task's words does not reveal.
 - [[concepts/illusion-of-explanatory-depth]] — Belief that one understands a mechanism better than one does, until asked to explain it.
 - [[concepts/independent-oracle]] — Tests or evaluators that can contradict an implementation because they carry information not drawn from it.
+- [[concepts/isolation-boundaries]] — Layers (branch, worktree, container or VM, dedicated service resources) that each separate one kind of shared state, and none covers the others.
 - [[concepts/lifespan-events]] — Startup and shutdown hooks an ASGI app runs once per server process, re-run on every reload.
 - [[concepts/longitudinal-erosion]] — Gradual loss of code structure across a sequence of agent changes, measured as complexity, duplication, and verbosity.
 - [[concepts/loop-engineering]] — Designing the control system around a coding agent instead of prompting turn by turn.
@@ -52,8 +54,11 @@ Catalog of every wiki page. Read this first.
 - [[tools/code-puppy]] — Walmart's open-source, MIT-licensed coding agent with multiple providers and local endpoints.
 - [[tools/codecompose]] — Meta's internal completion system on a fine-tuned InCoder model, with 2023 deployment figures.
 - [[tools/codefuse]] — Ant Group's CodeFuse program, including the 13-billion-parameter CodeFuse-13B model and IDE integrations.
+- [[tools/codex]] — OpenAI's coding agent, cited for managed worktree chats in the desktop app and a container-based cloud product.
+- [[tools/cursor]] — Coding-agent product cited for local worktree agents and cloud background agents in isolated remote machines.
 - [[tools/fastapi]] — Python web framework built on Starlette and Pydantic, with the `fastapi` CLI used for dev and run.
 - [[tools/geremmyas]] — The author's GitHub repository named as the planned home for example loops.
+- [[tools/git]] — Version-control system behind `git worktree`, with its shared and per-worktree state and version history.
 - [[tools/github-copilot]] — GitHub's AI coding assistant, the subject of two studies cited by the code-understanding post.
 - [[tools/jetbrains-mellum]] — JetBrains' code-completion model under four billion parameters, with cloud, local, and enterprise options.
 - [[tools/mini-swe-agent]] — Lightweight agent setup named for a SWE-bench agent-generated-tests study.
@@ -84,9 +89,15 @@ Catalog of every wiki page. Read this first.
 - [[sources/bai-token-consumption-agentic-coding-2026]] — Bai et al., _How Do AI Agents Spend Your Money?_ (arXiv 2604.22750, 2026, as listed).
 - [[sources/barke-grounded-copilot-2023]] — Barke et al., _Grounded Copilot_ (OOPSLA 2023).
 - [[sources/business-insider-japan-walmart-code-puppy-2026]] — Business Insider Japan, Code Puppy at Walmart (June 2026, as listed).
+- [[sources/caid-asynchronous-agents-2026]] — Geng and Neubig, _Effective Strategies for Asynchronous Software Engineering Agents_ (arXiv 2603.21489, version 2, 2026, preprint as listed).
 - [[sources/chen-agent-generated-tests-2026]] — Chen et al., _Rethinking the Value of Agent-Generated Tests_ (arXiv 2602.07900, 2026, as listed).
+- [[sources/claude-code-cli-usage]] — Anthropic, Claude Code CLI reference (date not listed).
+- [[sources/claude-code-desktop]] — Anthropic, Claude Code desktop documentation (date not listed).
+- [[sources/claude-code-parallel-agents]] — Anthropic, _Run agents in parallel_ (date not listed).
 - [[sources/cloudflare-internal-ai-engineering-stack-2026]] — Cloudflare, _The AI engineering stack we built internally_ (April 20, 2026, as listed).
 - [[sources/code-puppy-repository]] — Public GitHub repository for Code Puppy.
+- [[sources/cursor-3-changelog]] — Cursor, _Cursor 3: New Cursor Interface_ (date not listed).
+- [[sources/cursor-background-agents]] — Cursor, background agents documentation (date not listed).
 - [[sources/dipongkor-agentic-pr-coverage-2026]] — Dipongkor et al., _Test Coverage Analysis of Agentic Pull Requests_ (arXiv 2607.18057; to appear at ICSME 2026, as listed).
 - [[sources/fastapi-async-docs]] — FastAPI docs on concurrency and async/await.
 - [[sources/fastapi-cli-docs]] — FastAPI docs on the FastAPI CLI, `fastapi dev`, and `fastapi run`.
@@ -95,6 +106,16 @@ Catalog of every wiki page. Read this first.
 - [[sources/fastapi-source-applications]] — FastAPI source file `applications.py` on GitHub (master branch, as listed).
 - [[sources/ferdowsi-live-programming-2024]] — Ferdowsi et al., validating AI-generated code with live programming (CHI 2024).
 - [[sources/firecrawl-loop-engineering]] — Firecrawl article on prompting agents versus designing loops (June 2026, as listed).
+- [[sources/git-2-23-release-notes]] — Git project, Git 2.23 release notes (2019, as listed).
+- [[sources/git-2-5-release-notes]] — Git project, Git 2.5 release notes (July 2015, as listed).
+- [[sources/git-clone-docs]] — Git project, `git clone` documentation (date not listed).
+- [[sources/git-glossary]] — Git project, Git glossary (date not listed).
+- [[sources/git-repository-layout-docs]] — Git project, Git repository layout documentation (date not listed).
+- [[sources/git-rev-news-2015-07]] — Git Rev News, Edition 5 (July 8, 2015).
+- [[sources/git-worktree-docs]] — Git project, `git worktree` documentation (date not listed).
+- [[sources/github-blog-git-2-5-worktrees]] — Haggerty, _Git 2.5, including multiple worktrees and triangular workflows_ (GitHub Blog, 2015).
+- [[sources/github-copilot-app-sessions]] — GitHub, agent sessions in the GitHub Copilot app (date not listed).
+- [[sources/github-copilot-cloud-agent]] — GitHub, _About GitHub Copilot cloud agent_ (date not listed).
 - [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on self-hosted Duo models and the AI gateway.
 - [[sources/infralovers-mac-mini-opencode-2026]] — Infralovers, Mac Mini and OpenCode proof of concept (March 3, 2026).
 - [[sources/jetbrains-mellum-training-2025]] — JetBrains, how Mellum was trained for code completion (April 2025).
@@ -106,11 +127,13 @@ Catalog of every wiki page. Read this first.
 - [[sources/meta-codecompose-2023]] — Meta, _AI-assisted Code Authoring at Scale_ (2023, as listed; arXiv 2305.12050).
 - [[sources/mindstudio-what-is-loop-engineering]] — MindStudio article on loop engineering for AI coding agents (June 2026, as listed).
 - [[sources/mistral-introducing-mistral-code]] — Mistral AI, _Introducing Mistral Code_ (June 4, 2025, as listed).
+- [[sources/openai-codex-cloud-environments]] — OpenAI, Codex cloud environments (date not listed).
 - [[sources/openai-codex-follow-goals]] — OpenAI Codex docs on following a goal.
 - [[sources/openai-codex-hooks]] — OpenAI Codex docs on hooks.
 - [[sources/openai-codex-prompting]] — OpenAI Codex docs on prompting and goal mode.
 - [[sources/openai-codex-sandboxing]] — OpenAI Codex docs on the sandbox.
 - [[sources/openai-codex-skills]] — OpenAI Codex docs on Agent Skills.
+- [[sources/openai-codex-worktrees]] — OpenAI, _Git worktrees in Codex_ (date not listed).
 - [[sources/orlanski-slopcodebench-2026]] — Orlanski et al., _SlopCodeBench_ (arXiv 2603.24755, version 2, 2026, as listed).
 - [[sources/owasp-top-10-agentic-applications-2026]] — OWASP Top 10 for Agentic Applications for 2026 (December 2025, as listed).
 - [[sources/owasp-top-10-llm-applications]] — OWASP Top 10 for Large Language Model Applications.
@@ -129,6 +152,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/skitka-automation-bias-1999]] — Skitka et al., _Does Automation Bias Decision-Making?_ (IJHCS 1999).
 - [[sources/starlette-source-applications]] — Starlette source file `applications.py` on GitHub (master branch, as listed).
 - [[sources/starlette-website]] — Starlette project website.
+- [[sources/swe-agent-2024]] — Yang et al., _SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering_ (arXiv 2405.15793; post lists NeurIPS 2024).
 - [[sources/tang-eye-tracking-llm-code-2024]] — Tang et al., eye tracking of developers validating LLM-generated code (arXiv 2405.16081, 2024).
 - [[sources/trivedi-code-cleanliness-2026]] — Trivedi and Schmitt, _Does Code Cleanliness Affect Coding Agents?_ (arXiv 2605.20049, 2026, as listed).
 - [[sources/uv-projects-guide]] — uv guide on working on projects, `pyproject.toml`, and the lockfile.
