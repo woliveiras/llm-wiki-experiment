@@ -11,6 +11,7 @@ The post's observability requirement: record the normalized task, the versions i
 - Do not store or expose hidden chain-of-thought. Observable actions, artifacts, decisions, commands, and outcomes are enough to diagnose most failures. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - Without this record, the harness cannot tell a weak graph from one never called, a weak oracle from one that missed the changed path, or a failed gate from a bypassed one. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
 - The evidence manifest should state what changed, what ran, what passed or failed, what did not apply, remaining uncertainty, approvals, and artifact and tool versions. ([[posts/how-to-build-a-reliable-coding-agent-harness]])
+- The platform case in the post records cost, latency, route selection, tool failures, sandbox violations, developer acceptance, retries, and fallback rate, and says the metrics must match the workload. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 ## Tensions and open questions
 
@@ -25,3 +26,4 @@ The post's observability requirement: record the normalized task, the versions i
 - [[concepts/run-variance]]
 - [[concepts/harness-engineering]]
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]

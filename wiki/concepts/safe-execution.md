@@ -12,6 +12,7 @@ Boundaries around an agent loop: isolated worktrees or branches, filesystem and 
 - Permissions should match the task. A documentation freshness loop does not need production database access. ([[posts/hype-check-on-loop-engineering]])
 - Agent autonomy should expand only after the environment is constrained. ([[posts/hype-check-on-loop-engineering]])
 - The post names prompt injection, tool misuse, secret exposure, and accidental destructive operations as operational risks. ([[posts/hype-check-on-loop-engineering]])
+- The post asks for ephemeral containers or microVMs that limit network egress, secrets, mounts, compute, lifetime, and repository tokens. A prompt saying not to push is not an authorization control. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 ## Tensions and open questions
 
@@ -22,3 +23,4 @@ Boundaries around an agent loop: isolated worktrees or branches, filesystem and 
 - [[concepts/loop-engineering]]
 - [[concepts/loop-failure-modes]]
 - [[posts/hype-check-on-loop-engineering]]
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]

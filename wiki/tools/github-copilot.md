@@ -8,6 +8,7 @@ An AI coding assistant from GitHub. The post names it only as the tool studied i
 
 - Research on GitHub Copilot found that developers liked the tool but struggled to understand, edit, and debug its output. ([[posts/your-code-looks-professional-can-you-explain-it]])
 - Eye-tracking experiments found that model-generated code was rated about as readable as human-written code but received less visual attention. ([[posts/your-code-looks-professional-can-you-explain-it]])
+- The post lists GitHub Copilot among subscriptions that public implementations do not show being canceled in favor of an open model. ([[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]])
 
 ## Version-specific claims
 
@@ -20,3 +21,4 @@ An AI coding assistant from GitHub. The post names it only as the tool studied i
 - [[concepts/comprehension-debt]]
 - [[concepts/acceleration-and-exploration]]
 - [[posts/your-code-looks-professional-can-you-explain-it]]
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]

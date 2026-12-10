@@ -55,6 +55,7 @@ A coding agent can find the right files, pass the build, and still leave a wrong
 - [[posts/hype-check-on-loop-engineering]]. Both treat the environment around the agent as the control system. The hype check focuses on loop design and six loop metrics; this post focuses on navigation and verification evidence.
 - [[posts/writing-code-coding-agents-can-navigate]]. The companion article on writing navigable code. This post covers the harness around the model; that one covers the code the agent navigates. Both cite the same cleanliness, identifier, CodeCompass, and SlopCodeBench evidence.
 - [[posts/your-code-looks-professional-can-you-explain-it]]. This post links to it for the gap between polished code and real understanding.
+- [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]. The platform view: who operates each harness layer, and why the control plane often comes first. This post covers the verification evidence inside that harness.
 - The post links to `/posts/code-review-in-the-ai-era-we-need-to-change/`, which is not in the wiki and was not ingested.
 
 > Maintainer note: The reference architecture, the routine, significant, and critical tiers, and the proposed evaluation metrics are the post's own synthesis. The post says no cited study evaluated them.
