@@ -9,6 +9,7 @@ The difference between what a team knows about its codebase and what it needs to
 - AI-generated modules and architecture can exist before anyone forms a mental model of them, which is how the gap opens. ([[posts/your-code-looks-professional-can-you-explain-it]])
 - "Comprehension debt trades future understanding for present speed." The post asks authors to evaluate both the artifact and their command of it. ([[posts/your-code-looks-professional-can-you-explain-it]])
 - The post lists comprehension debt as one of six metrics for loops, with no measured values. ([[posts/hype-check-on-loop-engineering]])
+- In a duplication cleanup, the post says teams "can produce code faster than we can understand it." It answers with a written decision for each clone group, so the reason for each choice is recorded. ([[posts/turning-unknown-duplication-into-solid-architecture]])
 
 ## Tensions and open questions
 

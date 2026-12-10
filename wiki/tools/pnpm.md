@@ -10,6 +10,7 @@ A Node.js package manager. The post cites its supply-chain security, build-setti
 - A package installation does not universally run every dependency lifecycle script. pnpm's build behavior depends on its version and configuration. ([[posts/coding-agent-execution-boundaries]])
 - Project hooks and explicitly approved builds can still run during install, and later build or test commands run downloaded third-party code. ([[posts/coding-agent-execution-boundaries]])
 - Installation is both a state-management operation and a software-trust decision. ([[posts/coding-agent-execution-boundaries]])
+- The duplication post runs a dependency one-off with `pnpm dlx jscpd@5` and checks which version resolves before reporting results. ([[posts/turning-unknown-duplication-into-solid-architecture]])
 
 ## Version-specific claims
 
@@ -20,3 +21,5 @@ A Node.js package manager. The post cites its supply-chain security, build-setti
 - [[concepts/coordination-versus-containment]]
 - [[tools/docker]]
 - [[posts/coding-agent-execution-boundaries]]
+- [[tools/jscpd]]
+- [[posts/turning-unknown-duplication-into-solid-architecture]]

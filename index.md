@@ -9,6 +9,7 @@ Catalog of every wiki page. Read this first.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]] — Argues companies unbundle AI coding subscriptions, moving control in-house first and adding private inference only where internal evaluations justify it.
 - [[posts/how-to-build-a-reliable-coding-agent-harness]] — Argues a reliable coding-agent harness must make the repository navigable for agents and move verification into executable, independent, measurable checks.
 - [[posts/hype-check-on-loop-engineering]] — Hype check arguing loop engineering is a real but narrower practice than its coverage suggests.
+- [[posts/turning-unknown-duplication-into-solid-architecture]] — Reviews a 636-clone monorepo duplication report group by group, giving each clone one canonical owner or a recorded reason to stay duplicated.
 - [[posts/what-happens-when-you-run-uv-run-fastapi-dev]] — Walkthrough of what `uv run fastapi dev` starts, from environment setup through ASGI, auto-reload, and the limits of the dev server.
 - [[posts/why-git-worktrees-matter-coding-agents]] — Argues Git worktrees give concurrent agents separate checked-out files, but isolate source state only, not processes, services, or integration.
 - [[posts/writing-code-coding-agents-can-navigate]] — Argues navigable code cuts an agent's search and revisits without making it more correct, and turns naming, boundary, and dependency evidence into coding and review rules.
@@ -25,6 +26,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/asgi]] — Contract between an ASGI server and a Python web app: an async callable taking scope, receive, and send.
 - [[concepts/auto-reload]] — Dev-server cycle that restarts the whole server process when a watched file changes.
 - [[concepts/automation-bias]] — Tendency to lower scrutiny of polished automated output.
+- [[concepts/canonical-owner]] — The single module that holds a shared rule, so changes to that rule happen in one place.
 - [[concepts/capacity-pool-economics]] — Compares per-seat subscriptions with shared internal capacity, whose cost depends on utilization, staff, and fallback.
 - [[concepts/closed-and-open-loops]] — Constrained loops versus exploratory loops, distinguished by verifiability.
 - [[concepts/comprehension-debt]] — Gap between what a team knows about its codebase and what it needs to maintain it.
@@ -40,6 +42,7 @@ Catalog of every wiki page. Read this first.
 - [[concepts/idempotent-task-creation]] — Property that a rerun or retry produces the same task rather than a duplicate, built from stable keys, markers, and a search before creation.
 - [[concepts/illusion-of-explanatory-depth]] — Belief that one understands a mechanism better than one does, until asked to explain it.
 - [[concepts/independent-oracle]] — Tests or evaluators that can contradict an implementation because they carry information not drawn from it.
+- [[concepts/intentional-duplication]] — A clone group kept on purpose, with a recorded reason, because its copies serve different domains, roles, or control points.
 - [[concepts/isolation-boundaries]] — Layers (branch, worktree, container or VM, dedicated service resources) that each separate one kind of shared state, and none covers the others.
 - [[concepts/lifespan-events]] — Startup and shutdown hooks an ASGI app runs once per server process, re-run on every reload.
 - [[concepts/longitudinal-erosion]] — Gradual loss of code structure across a sequence of agent changes, measured as complexity, duplication, and verbosity.
@@ -78,6 +81,7 @@ Catalog of every wiki page. Read this first.
 - [[tools/github-actions]] — GitHub's workflow runner, used in the post for the weekly schedule, selector, issue creation, Slack notice, and approval-label handling.
 - [[tools/github-copilot]] — GitHub's AI coding assistant, the subject of two studies cited by the code-understanding post.
 - [[tools/jetbrains-mellum]] — JetBrains' code-completion model under four billion parameters, with cloud, local, and enterprise options.
+- [[tools/jscpd]] — Copy-paste detector the post used to produce its clone report for a monorepo.
 - [[tools/k2-3d-printing-skill]] — GitHub repository for the author's Agent Skill for the Creality K2 family, with optional read-only file tools.
 - [[tools/mini-swe-agent]] — Lightweight agent setup named for a SWE-bench agent-generated-tests study.
 - [[tools/mistral-code]] — Mistral's enterprise coding product with four model classes and private deployment options.
@@ -161,6 +165,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/firecracker-design]] — Firecracker design document, cited by the post for its Linux/KVM design and Linux-guest scope.
 - [[sources/firecracker-prod-host-setup]] — Firecracker production host setup guide, listed by the post.
 - [[sources/firecrawl-loop-engineering]] — Firecrawl article on prompting agents versus designing loops (June 2026, as listed).
+- [[sources/fowler-beck-refactoring-second-edition]] — Fowler's _Refactoring, Second Edition_, named in the duplication post as the source of its extract-first reflex.
 - [[sources/git-2-23-release-notes]] — Git project, Git 2.23 release notes (2019, as listed).
 - [[sources/git-2-5-release-notes]] — Git project, Git 2.5 release notes (July 2015, as listed).
 - [[sources/git-clone-docs]] — Git project, `git clone` documentation (date not listed).
@@ -183,6 +188,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/gitlab-duo-self-hosted-docs]] — GitLab documentation on self-hosted Duo models and the AI gateway.
 - [[sources/infralovers-mac-mini-opencode-2026]] — Infralovers, Mac Mini and OpenCode proof of concept (March 3, 2026).
 - [[sources/jetbrains-mellum-training-2025]] — JetBrains, how Mellum was trained for code completion (April 2025).
+- [[sources/jscpd-documentation]] — jscpd project README, cited by the duplication post for the tool it ran.
 - [[sources/k2-3d-printing-skill-repository]] — GitHub repository for the K2 3D Printing Agent Skill, cited for its contents and install command.
 - [[sources/kilo-what-is-loop-engineering]] — Kilo article on loop engineering and AI feedback loops (June 2026, as listed).
 - [[sources/konstantinou-coding-before-testing-2026]] — Konstantinou et al., _On the Risk of Coding Before Testing_ (arXiv 2607.05139, 2026, as listed).
@@ -215,6 +221,7 @@ Catalog of every wiki page. Read this first.
 - [[sources/paipuru-codecompass-2026]] — Paipuru, _CodeCompass_ (arXiv 2602.20048, 2026, as listed).
 - [[sources/perry-insecure-code-ai-assistants-2023]] — Perry et al., _Do Users Write More Insecure Code with AI Assistants?_ (CCS 2023).
 - [[sources/pnpm-build-settings]] — pnpm documentation on dependency build settings, listed by the post for controls over which dependency builds run.
+- [[sources/pnpm-dlx-docs]] — pnpm documentation on `pnpm dlx`, cited by the duplication post for running jscpd without a project install.
 - [[sources/pnpm-git-worktrees]] — pnpm documentation on Git worktrees and shared-store trust, listed by the post.
 - [[sources/pnpm-supply-chain-security]] — pnpm documentation on supply-chain security, cited by the post as a reminder that installing packages is both state management and a software-trust decision.
 - [[sources/postgres-docker-image-pgdata]] — PostgreSQL Docker Official Image documentation on `PGDATA` and volume paths, listed by the post for its Compose database example.

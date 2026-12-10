@@ -22,6 +22,8 @@ The post's argument that a one-shot benchmark misses whether a passing patch mak
 
 > Maintainer note: "Quality velocity" is the source's term. This wiki uses it as the post reports it and does not define it further.
 
+> Maintainer note: A separate post reads a duplication percentage as a locator, not a cost estimate, and says removing duplication can add coupling. It reports a 10.95% production baseline and 636 clones for one monorepo, with no trend over time. That is a single snapshot, not the repeated-checkpoint measure above. See [[concepts/intentional-duplication]]. ([[posts/turning-unknown-duplication-into-solid-architecture]])
+
 ## Related
 
 - [[concepts/agent-navigation]]

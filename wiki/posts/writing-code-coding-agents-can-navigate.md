@@ -46,6 +46,7 @@ Navigable code does not make coding agents more correct, but clear names, meanin
 ## Related posts
 
 - [[posts/how-to-build-a-reliable-coding-agent-harness]]. The companion article. That post covers the harness around the model; this one covers the code the agent navigates. The two share the cleanliness, identifier, CodeCompass, and SlopCodeBench evidence.
+- [[posts/turning-unknown-duplication-into-solid-architecture]]. Applies the same boundary question to a duplication report: which clones share one responsibility and need one canonical owner, and which stay duplicated on purpose.
 
 > Maintainer note: The twenty-file example, the `normalizeSearchQuery` and `xfmQ2` pair, the `BaseRepository` logger example, and the AGENTS.md and review-prompt blocks are the post's own illustrations or proposals. None is a measured result.
 

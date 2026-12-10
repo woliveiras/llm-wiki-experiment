@@ -57,6 +57,7 @@ A coding agent can find the right files, pass the build, and still leave a wrong
 - [[posts/your-code-looks-professional-can-you-explain-it]]. This post links to it for the gap between polished code and real understanding.
 - [[posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms]]. The platform view: who operates each harness layer, and why the control plane often comes first. This post covers the verification evidence inside that harness.
 - The post links to `/posts/code-review-in-the-ai-era-we-need-to-change/`, which is not in the wiki and was not ingested.
+- [[posts/turning-unknown-duplication-into-solid-architecture]]. A maintainer-side account of a duplication report, with per-group decisions and the tests that decided which copy was correct. It is not a harness study, and it does not measure agent behavior.
 - [[posts/coding-agent-execution-boundaries]]. Expands the harness's execution layer: which boundary a task needs, and when the agent should stop rather than run on a weaker one.
 
 > Maintainer note: The reference architecture, the routine, significant, and critical tiers, and the proposed evaluation metrics are the post's own synthesis. The post says no cited study evaluated them.
