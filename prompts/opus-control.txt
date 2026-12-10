@@ -1,0 +1,27 @@
+Answer a question using ONLY these twenty blog posts (read them directly; there is no other index):
+<RUNS>/pilot20-opus/src/content/blog/hype-check-on-loop-engineering.mdx
+<RUNS>/pilot20-opus/src/content/blog/your-code-looks-professional-can-you-explain-it.mdx
+<RUNS>/pilot20-opus/src/content/blog/what-happens-when-you-run-uv-run-fastapi-dev.mdx
+<RUNS>/pilot20-opus/src/content/blog/how-to-build-a-reliable-coding-agent-harness.mdx
+<RUNS>/pilot20-opus/src/content/blog/writing-code-coding-agents-can-navigate.mdx
+<RUNS>/pilot20-opus/src/content/blog/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms.mdx
+<RUNS>/pilot20-opus/src/content/blog/why-git-worktrees-matter-coding-agents.mdx
+<RUNS>/pilot20-opus/src/content/blog/coding-agent-execution-boundaries.mdx
+<RUNS>/pilot20-opus/src/content/blog/ai-agent-3d-printing-creality-k2.mdx
+<RUNS>/pilot20-opus/src/content/blog/automating-weekly-sentry-triage-github-actions-copilot.mdx
+<RUNS>/pilot20-opus/src/content/blog/turning-unknown-duplication-into-solid-architecture.mdx
+<RUNS>/pilot20-opus/src/content/blog/how-early-bubble-warnings-ai-2026.mdx
+<RUNS>/pilot20-opus/src/content/blog/human-approval-agent-workflows-evidence.mdx
+<RUNS>/pilot20-opus/src/content/blog/intention-is-all-you-need.mdx
+<RUNS>/pilot20-opus/src/content/blog/how-codex-sandboxes-local-commands.mdx
+<RUNS>/pilot20-opus/src/content/blog/how-process-sandboxes-containers-and-microvms-isolate-code.mdx
+<RUNS>/pilot20-opus/src/content/blog/the-cost-of-a-validated-task-with-ai-coding-agents.mdx
+<RUNS>/pilot20-opus/src/content/blog/running-a-bot-without-access-to-personal-files.mdx
+<RUNS>/pilot20-opus/src/content/blog/software-factory-with-github-actions.mdx
+<RUNS>/pilot20-opus/src/content/blog/how-much-autonomy-should-an-ai-agent-have.mdx
+
+Do not open any other file, do not open the llm-wiki folder, and do not fetch the web. Do not edit anything.
+
+Question: "Across my blog, how do approvals and sandboxes relate? Where do my posts agree, and where do they disagree or leave a gap?"
+
+Reply with your answer citing the post slug for each claim, under 400 words, then the list of files you opened.

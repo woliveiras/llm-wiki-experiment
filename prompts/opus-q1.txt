@@ -1,0 +1,7 @@
+You are the maintainer of an LLM wiki at <RUNS>/pilot20-opus/llm-wiki. Read its AGENTS.md first and follow the Query operation. You have no memory of previous sessions.
+
+Question from the human: "Across my blog, how do approvals and sandboxes relate? Where do my posts agree, and where do they disagree or leave a gap?"
+
+Rules: read-only. Do NOT edit any file (including log.md) and do not run git or fetch the web. Read raw posts in ../src/content/blog/ only to check a specific detail, and say each time you did so.
+
+Reply with: (1) your answer with citations, under 400 words; (2) the list of files you opened, in order, marking which were wiki pages and which were raw posts; (3) a log.md entry in the schema's format that I will append for you.
