@@ -45,9 +45,10 @@ Isolation depends on which component receives a system call, which kernel interp
 ## Related posts
 
 - [[posts/human-approval-agent-workflows-evidence]]. Both posts are about controls on what an agent can do. This post covers technical containment, and the other covers human review of actions.
-- The post also links to two blog posts that are not in the wiki: `/posts/coding-agent-execution-boundaries/` and `/posts/how-codex-sandboxes-local-commands/`.
+- [[posts/how-codex-sandboxes-local-commands]]. The companion post on Codex that this post's closing link points to. (Maintainer note: my synthesis. The link is the only connection the post makes to Codex.)
+- The post also links to a blog post that is not in the wiki: `/posts/coding-agent-execution-boundaries/`.
 
-> Maintainer note: The post says it will use Codex "as one concrete example of this model," but the body gives no Codex mechanism. The only Codex detail is the closing link to a companion post, which is not ingested. Codex claims in the wiki therefore rest on that link and on the intro.
+> Maintainer note: The post says it will use Codex "as one concrete example of this model," but the body gives no Codex mechanism. The companion post it links to is now ingested as [[posts/how-codex-sandboxes-local-commands]], so the Codex claims in the wiki no longer rest on the link alone.
 
 > Maintainer note: The post uses "host" for three different things: the laptop running a host sandbox, the Linux VM that Docker Desktop runs on macOS, and the physical machine under a hypervisor. The concept pages keep the post's usage and name which host they mean.
 

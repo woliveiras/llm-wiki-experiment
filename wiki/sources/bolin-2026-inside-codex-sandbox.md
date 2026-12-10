@@ -8,10 +8,12 @@ Bolin's OpenAI engineering article on the Codex sandbox, as listed in the post's
 
 ## Cited by
 
+- [[posts/how-codex-sandboxes-local-commands]]
 - [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]
 
 ## Used to support
 
+- Codex's platform backends and the process-level scope of its sandbox ([[tools/codex]], [[concepts/execution-boundary-scope]], [[posts/how-codex-sandboxes-local-commands]]).
 - Codex as a host-sandbox example for local commands ([[tools/codex]], [[concepts/process-sandbox]], [[posts/how-process-sandboxes-containers-and-microvms-isolate-code]]).
 
-> Maintainer note: The post does not link this article inline. Because it is the only Codex-specific source in the references, I have mapped it to the Codex example by inference. Check it before using it for any Codex claim.
+> Maintainer note: Neither post links this article inline. Both mappings are my inference from its title and from the post's references. The Codex-specific claims in [[posts/how-codex-sandboxes-local-commands]] are stated by that post, and I have not checked them against this article. Check it before using it for any Codex claim.
