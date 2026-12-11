@@ -1,0 +1,95 @@
+problem_id	match	note_ref	quote
+P001	yes	wiki/posts/ai-agent-3d-printing-creality-k2.md:52	uses "CFS" and "K2 family" without defining them
+P002	yes	wiki/sources/creality-support-wiki.md:19	It does not name this wiki
+P003	no		
+P004	yes	wiki/posts/ai-agent-3d-printing-creality-k2.md:48	gives no versions for the K2, Creality Print, Codex, the skills CLI
+P005	yes	wiki/posts/ai-agent-3d-printing-creality-k2.md:58	does not say which Codex product or interface it used
+P006	no		
+P007	no		
+P008	yes	wiki/posts/automating-weekly-sentry-triage-github-actions-copilot.md:72	asks for a search by numeric ID, which the workflow does not do
+P009	yes	wiki/posts/automating-weekly-sentry-triage-github-actions-copilot.md:70	selector code implements only some of the eleven hard gates
+P010	yes	wiki/posts/automating-weekly-sentry-triage-github-actions-copilot.md:72	searches open issues only, and only by short ID
+P011	yes	wiki/posts/automating-weekly-sentry-triage-github-actions-copilot.md:74	retry with backoff for 429 and 5xx, cursor pagination, and detail fetches for the top candidates appear in the post's prose but not in its code
+P012	no		
+P013	no		
+P014	yes	wiki/concepts/isolation-boundaries.md:29	This post says a worktree is not a sandbox
+P015	yes	wiki/posts/why-git-worktrees-matter-coding-agents.md:63	pubDate is 2026-08-14, but the body says the product documentation was checked on August 16, 2026
+P016	yes	wiki/posts/how-codex-sandboxes-local-commands.md:52	The post names no Codex version for its claims
+P017	yes	wiki/posts/how-codex-sandboxes-local-commands.md:54	The post does not explain the mechanism
+P018	yes	wiki/sources/openai-inside-the-codex-sandbox.md:20	Because the body does not link this article
+P019	yes	wiki/posts/how-codex-sandboxes-local-commands.md:52	no body claim is tied to it
+P020	no		
+P021	no		
+P022	no		
+P023	yes	wiki/posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms.md:65	provider breakdown is for "the previous month," while the comparison table calls it the April 2026 request snapshot
+P024	yes	wiki/posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms.md:63	later paragraph refers to "the same 14-billion-parameter model."
+P025	yes	wiki/posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms.md:67	"fewer than four billion parameters" and also describes pretraining "the four-billion-parameter base model."
+P026	no		
+P027	no		
+P028	no		
+P029	no		
+P030	yes	wiki/posts/how-early-bubble-warnings-ai-2026.md:74	Neither has an inline link
+P031	no		
+P032	yes	wiki/posts/how-early-bubble-warnings-ai-2026.md:70	"Limitation" column sits inside a JSX comment
+P033	yes	wiki/posts/how-early-bubble-warnings-ai-2026.md:72	After "current demand and monetisation are real" it has "(???)"
+P034	yes	wiki/posts/how-early-bubble-warnings-ai-2026.md:72	"I can't believe that I'll tell that,"
+P035	no		
+P036	no		
+P037	yes	wiki/posts/how-much-autonomy-should-an-ai-agent-have.md:77	The body contains no inline links to the References list
+P038	no		
+P039	yes	wiki/posts/how-process-sandboxes-containers-and-microvms-isolate-code.md:56	The body does not map Codex's backend onto the four runtimes
+P040	no		
+P041	yes	wiki/posts/how-process-sandboxes-containers-and-microvms-isolate-code.md:62	gives no check date and no version for its Docker Desktop, gVisor, or Firecracker behavior
+P042	no		
+P043	no		
+P044	no		
+P045	yes	wiki/posts/how-to-build-a-reliable-coding-agent-harness.md:65	The body calls arXiv:2604.01518 "the STING preprint." The reference list gives the title as
+P046	yes	wiki/posts/human-approval-agent-workflows-evidence.md:63	The post does not name the four strategies
+P047	no		
+P048	yes	wiki/posts/hype-check-on-loop-engineering.md:23	links no source near a claim
+P049	no		
+P050	no		
+P051	yes	wiki/concepts/harness-engineering.md:26	The two posts define a harness at different scopes
+P052	yes	wiki/concepts/comprehension-debt.md:19	The two posts use the term differently
+P053	no		
+P054	yes	wiki/posts/intention-is-all-you-need.md:66	introduction says intention should be recognized "before starting to judge the result." The closing section says to judge intention
+P055	no		
+P056	no		
+P057	no		
+P058	yes	wiki/posts/running-a-bot-without-access-to-personal-files.md:72	Later it says that if the marker request fails, the host route is still available
+P059	yes	wiki/posts/running-a-bot-without-access-to-personal-files.md:66	appear only in the post's References. The body does not link them to a claim
+P060	no		
+P061	no		
+P062	no		
+P063	no		
+P064	no		
+P065	yes	wiki/posts/software-factory-with-github-actions.md:75	does not say whether a workflow path check enforces this or whether only the prompt asks for it
+P066	yes	wiki/posts/software-factory-with-github-actions.md:71	maker and checker roles therefore share one model family
+P067	no		
+P068	yes	wiki/posts/software-factory-with-github-actions.md:81	credit the recorded runs inconsistently
+P069	yes	wiki/posts/software-factory-with-github-actions.md:77	what happens when `agent-repair` is applied again after its one attempt is used
+P070	yes	wiki/posts/software-factory-with-github-actions.md:79	It does not describe how the workflow finds an existing issue
+P071	no		
+P072	no		
+P073	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:75	The API figure (US$ 28.67) does not follow from the stated inputs
+P074	yes	wiki/sources/becker-early-2025-ai-open-source-productivity-2025.md:21	The identification is the wiki's inference from matching counts
+P075	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:79	None is in the References list
+P076	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:77	Neither figure is cited in the body
+P077	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:89	marks CLI and terminal as unavailable, though Gemini CLI is a command-line product
+P078	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:85	Take some notes about your usage and we'll use it later on this article
+P079	no		
+P080	yes	wiki/posts/turning-unknown-duplication-into-solid-architecture.md:44	15,887 / 144,979 is about 10.96%
+P081	no		
+P082	yes	wiki/posts/turning-unknown-duplication-into-solid-architecture.md:48	does not give the date of the 168-clone measurement
+P083	no		
+P084	yes	wiki/posts/what-happens-when-you-run-uv-run-fastapi-dev.md:60	links to the uv home page, which is not in its References list
+P085	no		
+P086	no		
+P087	yes	wiki/posts/why-git-worktrees-matter-coding-agents.md:67	The post gives no product versions
+P088	no		
+P089	no		
+P090	yes	wiki/posts/writing-code-coding-agents-can-navigate.md:55	bare numbers (87.3 and 58.7) and does not name a unit
+P091	no		
+P092	no		
+P093	yes	wiki/posts/your-code-looks-professional-can-you-explain-it.md:22	The body names only Ahmad, Barke, and GitHub Copilot
+P094	yes	wiki/sources/kruchten-technical-debt-2012.md:20	No claim in the body is attributed to this paper

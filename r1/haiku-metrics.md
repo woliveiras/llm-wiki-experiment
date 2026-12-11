@@ -1,4 +1,6 @@
-# Haiku rerun metrics (branch haiku-run)
+# Haiku R1 metrics (branch haiku-run, run after the Opus R1 run; no attempt was discarded)
+
+The notes column was written by the orchestrator, not by the model.
 | ingest | created | updated(ex index/log) | tokens | time | tool uses |
 | 1 human-approval | 14 | 0 | 87293 | 102s | 21 |
 | 2 sandboxes | 20 | 2 | 100493 | 134s | 17 |

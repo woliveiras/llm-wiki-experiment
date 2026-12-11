@@ -1,0 +1,33 @@
+problem_id	match	note_ref	quote
+P016	no		
+P017	yes	wiki/posts/how-codex-sandboxes-local-commands.md:21	the post does not spell out the mechanism
+P018	yes	wiki/posts/how-codex-sandboxes-local-commands.md:23	none is linked near a specific claim
+P019	yes	wiki/sources/openai-codex-cli-release-0-171-0.md:15	this is a guess, not stated in the post
+P020	no		
+P021	no		
+P037	yes	wiki/posts/how-much-autonomy-should-an-ai-agent-have.md:57	The other four appear only under References
+P038	yes	wiki/posts/how-much-autonomy-should-an-ai-agent-have.md:29	two near-duplicate lead-in sentences
+P039	yes	wiki/posts/how-process-sandboxes-containers-and-microvms-isolate-code.md:23	the body only points to a separate post for that
+P040	yes	wiki/posts/how-process-sandboxes-containers-and-microvms-isolate-code.md:52	none is linked inline near a specific claim
+P041	no		
+P042	no		
+P043	no		
+P044	yes	wiki/posts/how-codex-sandboxes-local-commands.md:52	This post contains no such experiment
+P046	no		
+P047	no		
+P057	no		
+P058	no		
+P059	yes	wiki/posts/running-a-bot-without-access-to-personal-files.md:56	references appear only under ## References, not inline near claims
+P060	no		
+P061	no		
+P062	no		
+P063	no		
+P064	yes	wiki/posts/running-a-bot-without-access-to-personal-files.md:25	two of them act in the host-to-guest direction
+P071	no		
+P072	no		
+P073	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:28	the post gives no usage cost
+P074	yes	wiki/sources/becker-2025-early-2025-ai-developer-productivity.md:16	the match to this reference is inferred from title and date
+P075	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:24	Several body claims have no entry under References
+P076	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:24	does not match the 26% from Cui et al.
+P078	no		
+P079	yes	wiki/tools/gemini-cli-and-antigravity.md:19	The post does not say whether the transition is complete

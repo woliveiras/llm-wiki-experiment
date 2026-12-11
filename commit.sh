@@ -1,4 +1,6 @@
 #!/bin/sh
+# Kept as used. It lived in <RUNS>, next to the pilot20-<model>/ worktrees and the metrics files,
+# so it does not run from this repository as is. The notes argument was written by the orchestrator.
 # usage: commit.sh <opus|haiku> <n> <slug> <tokens> <seconds> <tooluses> [notes]
 R=$(dirname "$0"); cd "$R/pilot20-$1/llm-wiki" || exit 1
 git add -A

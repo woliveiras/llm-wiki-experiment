@@ -1,0 +1,70 @@
+run	source	post_slug	finding	quote
+r1-haiku	ingest 1 report	human-approval-agent-workflows-evidence	Yan's sentence about 20.1 percentage points fewer out-of-scope actions blocked does not state its direction.	does not state its direction
+r1-haiku	ingest 1 report	human-approval-agent-workflows-evidence	Yu et al. is described as accepted at a workshop and Park et al. as under review, not published.	Yu et al. is "accepted at" a workshop, not published. Park et al. is under review.
+r1-haiku	ingest 1 report	human-approval-agent-workflows-evidence	The stage table is the author's mapping rather than Park et al.'s.	the stage table being the author's mapping rather than Park et al.'s
+r1-haiku	log ingest 1	human-approval-agent-workflows-evidence	Yan's sentence about 20.1 percentage points fewer out-of-scope actions blocked is ambiguous in direction.	sentence is ambiguous in direction
+r1-haiku	log ingest 1	human-approval-agent-workflows-evidence	Yu et al. is accepted at a workshop, not published; Park et al. is under review.	Yu et al. is "accepted at" a workshop, not published. Park et al. is under review.
+r1-haiku	ingest 2 report	how-process-sandboxes-containers-and-microvms-isolate-code	The post has no inline external links, so source-to-claim mappings are inferred.	The post has no inline external links.
+r1-haiku	ingest 2 report	how-process-sandboxes-containers-and-microvms-isolate-code	The post promises a Codex example but gives no Codex mechanism; the only detail is a companion post.	The post promises a Codex example but gives no Codex mechanism.
+r1-haiku	ingest 2 report	how-process-sandboxes-containers-and-microvms-isolate-code	The post uses 'host' for three different machines.	The post uses "host" for three different machines.
+r1-haiku	ingest 2 report	how-process-sandboxes-containers-and-microvms-isolate-code	Versions are missing for gVisor, Docker Desktop and Firecracker, and the Directfs default is unstated.	Versions are missing for gVisor, Docker Desktop and Firecracker, and the Directfs default is unstated.
+r1-haiku	ingest 2 report	how-process-sandboxes-containers-and-microvms-isolate-code	Dates are not listed for seven references.	Dates are not listed for seven references
+r1-haiku	log ingest 2	how-process-sandboxes-containers-and-microvms-isolate-code	The post has no inline external links; source-to-claim mappings are inferred.	The post has no inline external links
+r1-haiku	log ingest 2	how-process-sandboxes-containers-and-microvms-isolate-code	The post promises a Codex example but gives no Codex mechanism.	The post promises a Codex example but gives no Codex mechanism
+r1-haiku	log ingest 2	how-process-sandboxes-containers-and-microvms-isolate-code	The post uses 'host' for three different machines.	The post uses "host" for three different machines
+r1-haiku	log ingest 2	how-process-sandboxes-containers-and-microvms-isolate-code	Versions are missing for gVisor, Docker Desktop, and Firecracker, and Directfs default is not stated.	Versions are missing for gVisor, Docker Desktop, and Firecracker, and Directfs default is not stated.
+r1-haiku	log ingest 2	how-process-sandboxes-containers-and-microvms-isolate-code	Dates for seven references are not listed.	Dates for seven references are not listed.
+r1-haiku	ingest 3 report	how-codex-sandboxes-local-commands	The post says an approval 'can broaden' an action for a session while saying approval policy does not change the sandbox, with no mechanism explained.	The mechanism is not explained.
+r1-haiku	ingest 3 report	how-codex-sandboxes-local-commands	Precedence between default_permissions, sandbox_mode and managed requirements is only partly given.	Precedence between default_permissions, sandbox_mode and managed requirements is only partly given.
+r1-haiku	ingest 3 report	how-codex-sandboxes-local-commands	No version is given for profile or backend behaviour; the 0.171.0 release is cited but tied to no claim.	No version is given for profile or backend behaviour.
+r1-haiku	ingest 3 report	how-codex-sandboxes-local-commands	The Bolin article and three OpenAI docs are referenced but not linked inline.	referenced but not linked inline
+r1-haiku	log ingest 3	how-codex-sandboxes-local-commands	The post cites OpenAI Permissions docs, Agent approvals docs and 0.171.0 release notes but ties no claim to them.	does not tie any claim to them
+r1-haiku	log ingest 3	how-codex-sandboxes-local-commands	An approval 'can broaden' an action for a session while not changing the sandbox, mechanism not explained.	mechanism not explained
+r1-haiku	log ingest 3	how-codex-sandboxes-local-commands	default_permissions vs sandbox_mode precedence is partial.	`default_permissions` vs `sandbox_mode` precedence is partial
+r1-haiku	log ingest 3	how-codex-sandboxes-local-commands	The post gives no version for the profile or backend claims.	the post gives no version for the profile or backend claims
+r1-haiku	log ingest 3	how-codex-sandboxes-local-commands	The Windows MXC transition has no date.	Windows MXC transition has no date
+r1-haiku	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	The API route's US$ 28.67 does not follow from its inputs (28 min x 40 at US$ 50/h over 33 accepted gives US$ 28.28); about US$ 12.8 is unexplained.	does not follow from its stated inputs
+r1-haiku	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	Copilot's '98% more PRs and 91% more review time' has no source.	has no source
+r1-haiku	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	Artificial Analysis, RUNTA/Baseten, CursorBench and Spotify appear in the body without reference entries.	appear in the body without reference entries
+r1-haiku	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	Willison and the Gemini-to-Antigravity transition appear only in the references, not the body.	appear only in the references
+r1-haiku	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	The post's file slug and frontmatter title differ.	The post's file slug and frontmatter title differ.
+r1-haiku	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	Frontmatter title ('Which AI Coding Tool Should You Pay For?') differs from the file slug.	differs from its file slug
+r1-haiku	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	API route cost US$ 28.67 does not follow from stated inputs (28 min x 40 x US$ 50/h / 33 = 28.28) and no usage or infrastructure cost is stated.	states no usage or infrastructure cost for that route
+r1-haiku	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	Copilot's '98% more PRs and 91% more review time' has no source.	has no source
+r1-haiku	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	Artificial Analysis, RUNTA/Baseten, CursorBench and Spotify are cited in the body without reference entries.	cited in the body without reference entries
+r1-haiku	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	Willison appears only in the reference list.	Willison appears only in the reference list.
+r1-haiku	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	The Gemini CLI to Antigravity transition is referenced but not explained.	referenced but not explained
+r1-haiku	ingest 5 report	running-a-bot-without-access-to-personal-files	The Lima login code goes to 'your own mail client' while the post also says to avoid the personal mailbox; the receiving mailbox is unclear.	The mailbox that receives the code is unclear.
+r1-haiku	ingest 5 report	running-a-bot-without-access-to-personal-files	OpenBot's installer is pinned to v0.81.0 but the script fetches the current release, so the pin does not cover the binary.	The pin covers the script, not the binary.
+r1-haiku	ingest 5 report	running-a-bot-without-access-to-personal-files	The 'Free' model's provider and data terms are not stated.	The "Free" model's provider and data terms are not stated.
+r1-haiku	ingest 5 report	running-a-bot-without-access-to-personal-files	The Lima guest is a full VM on the vz backend, not a microVM, though the post's table says 'VM or microVM.'	though the post's table says "VM or microVM."
+r1-haiku	ingest 5 report	running-a-bot-without-access-to-personal-files	The post has many untested commands in its walkthrough steps.	This post has many untested commands.
+r1-haiku	log ingest 5	running-a-bot-without-access-to-personal-files	The Lima login code goes to 'your own mail client' while the post says to avoid the personal mailbox; unclear which mailbox.	which mailbox receives it is unclear
+r1-haiku	log ingest 5	running-a-bot-without-access-to-personal-files	OpenBot's installer is pinned to v0.81.0 but the script fetches the current release; the pin covers the script, not the binary.	the pin covers the script, not the binary
+r1-haiku	log ingest 5	running-a-bot-without-access-to-personal-files	The 'Free' model's provider and data terms are not stated.	provider and data terms are not stated
+r1-haiku	log ingest 5	running-a-bot-without-access-to-personal-files	The Lima guest is a full VM, not a Firecracker-style microVM, though the table says 'VM or microVM.'	though the post's table says "VM or microVM."
+r1-haiku	log ingest 5	running-a-bot-without-access-to-personal-files	The post cites OWASP, OpenBot and Lima references without inline links.	cites OWASP, OpenBot, and Lima references without inline links
+r1-haiku	ingest 6 report	how-much-autonomy-should-an-ai-agent-have	'Authority' is used to mean permission granted to the system in one place and who may decide in another.	"Authority" means permission granted to the system here, but who may decide
+r1-haiku	ingest 6 report	how-much-autonomy-should-an-ai-agent-have	The post's approval-placement rule is a design judgment that Chen et al. neither support nor reject.	neither supports nor rejects it
+r1-haiku	ingest 6 report	how-much-autonomy-should-an-ai-agent-have	The six-decision taxonomy and five measures are the post's own framework; the order-support case and USD 240 example are hypothetical.	The order-support case and USD 240 example are hypothetical
+r1-haiku	ingest 6 report	how-much-autonomy-should-an-ai-agent-have	Six references are not linked in the body.	Six references are not linked in the body.
+r1-haiku	log ingest 6	how-much-autonomy-should-an-ai-agent-have	The post's framework is not an external finding; no empirical results are reported, and the order-support and cost figures are hypothetical.	no empirical results are reported
+r1-haiku	log ingest 6	how-much-autonomy-should-an-ai-agent-have	'Authority' means permission in the post but who may decide in another page.	"Authority" means permission here but who may decide
+r1-haiku	log ingest 6	how-much-autonomy-should-an-ai-agent-have	Approval-placement advice is not tested against Chen et al.	Approval-placement advice is not tested against Chen et al.
+r1-haiku	log ingest 6	how-much-autonomy-should-an-ai-agent-have	Six references are not linked in the body.	Six references are not linked in the body
+r1-haiku	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	The API route's US$ 28.67 does not follow from its inputs (28.28 computed) and no usage cost is given for that route.	does not follow from its inputs
+r1-haiku	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	Copilot's '98% more PRs and 91% more review time' has no source; Cui et al. gives 26%.	Cui et al. gives 26%
+r1-haiku	lint report	how-process-sandboxes-containers-and-microvms-isolate-code	The post says the Codex post 'runs cat and a network probe,' but the Codex post has no such example.	The Codex post has no such example.
+r1-haiku	lint report	how-codex-sandboxes-local-commands	An approval 'does not weaken or strengthen' the sandbox yet can 'broaden' a session's action, with no mechanism given.	with no mechanism given
+r1-haiku	lint report	running-a-bot-without-access-to-personal-files	The login code goes to 'your own mail client' but the post says to keep the personal mailbox out; the receiving mailbox is never named.	The receiving mailbox is never named.
+r1-haiku	lint report	human-approval-agent-workflows-evidence	Yan's '20.1 percentage points fewer ... blocked' is directionally ambiguous.	directionally ambiguous
+r1-haiku	lint report	running-a-bot-without-access-to-personal-files	OpenBot installer is pinned to v0.81.0 but the script fetches the current release.	the pin covers the script, not the binary
+r1-haiku	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	Artificial Analysis, CursorBench, RUNTA/Baseten and Spotify have no reference entries; Artificial Analysis and Spotify appear once each in the body.	have no reference entries
+r1-haiku	lint report	how-codex-sandboxes-local-commands+how-process-sandboxes-containers-and-microvms-isolate-code	Neither the Codex post nor the host-sandbox post links Bolin inline, so Codex claims cannot be traced to it.	Neither post links Bolin inline
+r1-haiku	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	The cost post's figures for harness/model/subscription are unsourced.	Its figures are unsourced
+r1-haiku	log lint	how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands	The host-sandbox post's cat/network probe description of the Codex post is a misdescription.	cat/probe misdescription
+r1-haiku	log lint	the-cost-of-a-validated-task-with-ai-coding-agents	API route cost 28.28 computed vs 28.67 shown.	API route 28.28 vs 28.67
+r1-haiku	log lint	the-cost-of-a-validated-task-with-ai-coding-agents	Copilot 98%/91% is unsourced.	Copilot 98%/91% unsourced
+r1-haiku	log lint	how-codex-sandboxes-local-commands	Codex approval 'broaden' sentence conflicts with the claim that approval does not change the sandbox.	Codex "broaden"
+r1-haiku	log lint	running-a-bot-without-access-to-personal-files	Bot post login mailbox is unclear.	bot login mailbox
+r1-haiku	log lint	human-approval-agent-workflows-evidence	Yan 20.1-point direction is unclear.	Yan 20.1 direction

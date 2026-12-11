@@ -1,0 +1,95 @@
+problem_id	match	note_ref	quote
+P001	yes	wiki/tools/creality-k2.md:17	the post uses "CFS" without expanding it
+P002	yes	wiki/sources/creality-support-wiki.md:23	lists this source only under References
+P003	no		
+P004	no		
+P005	no		
+P006	yes	wiki/posts/automating-weekly-sentry-triage-github-actions-copilot.md:61	all ten references appear only under `## References`; none is linked next to a claim
+P007	no		
+P008	no		
+P009	yes	wiki/posts/automating-weekly-sentry-triage-github-actions-copilot.md:28	the code implements only some of the eleven hard gates
+P010	no		
+P011	no		
+P012	no		
+P013	yes	wiki/posts/coding-agent-execution-boundaries.md:137	Fifteen are linked next to a claim; the other source pages carry inferred mappings
+P014	no		
+P015	yes	wiki/posts/coding-agent-execution-boundaries.md:31	worktree post says it checked documentation on August 16, 2026, which is after this later post's check date
+P016	no		
+P017	yes	wiki/concepts/approval-policy.md:37	It does not explain how both hold
+P018	yes	wiki/posts/how-codex-sandboxes-local-commands.md:45	all four references appear only under References; none is linked next to a claim
+P019	yes	wiki/sources/codex-cli-release-0-171-0.md:18	the post does not say which claim the release notes support
+P020	no		
+P021	no		
+P022	yes	wiki/sources/codefuse-13b-paper.md:19	links the arXiv HTML view, not the abstract page, and lists no review status
+P023	no		
+P024	yes	wiki/posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms.md:30	the slowdown is described for "the same 14-billion-parameter model"
+P025	yes	wiki/tools/mellum.md:18	"fewer than four billion parameters" and then "the four-billion-parameter base model."
+P026	yes	wiki/tools/codecompose.md:17	"more than nine languages" in one paragraph and "nine languages" in another
+P027	yes	wiki/posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms.md:28	References list gives only titles and URLs, without authors, dates, versions, or editorial status
+P028	yes	wiki/posts/how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms.md:28	Eight sources are linked inline but missing from References
+P029	yes	wiki/concepts/agent-harness.md:37	the platform post adds a third framing: the harness as company-operated infrastructure
+P030	yes	wiki/posts/how-early-bubble-warnings-ai-2026.md:33	some claims have no inline source: Amazon's cash-flow figures
+P031	yes	wiki/sources/bis-bulletin-130-ai-global-economy.md:19	appears only under References and is not linked near any claim
+P032	yes	wiki/posts/how-early-bubble-warnings-ai-2026.md:31	appear only in an MDX comment holding a table that is not rendered
+P033	yes	wiki/posts/how-early-bubble-warnings-ai-2026.md:27	the rendered text keeps an author marker after "current demand and monetisation are real (???)."
+P034	no		
+P035	yes	wiki/posts/how-early-bubble-warnings-ai-2026.md:29	235 days is closer to eight months; the "seven" looks like a slip
+P036	yes	wiki/concepts/execution-authority-accountability.md:18	uses "authority" for credentials and permissions an agent holds. This post uses it for a person's decision rights
+P037	yes	wiki/posts/how-much-autonomy-should-an-ai-agent-have.md:57	the other four references appear only under References
+P038	no		
+P039	yes	wiki/posts/how-process-sandboxes-containers-and-microvms-isolate-code.md:57	the body never discusses Codex; it defers to the Codex post
+P040	yes	wiki/posts/how-process-sandboxes-containers-and-microvms-isolate-code.md:47	all ten references appear only under References; none is linked next to a claim
+P041	no		
+P042	no		
+P043	yes	wiki/tools/gvisor.md:24	reads like project self-description; the post gives no source inline
+P044	yes	wiki/posts/how-process-sandboxes-containers-and-microvms-isolate-code.md:57	a check of the Codex post finds no `cat` or network-probe experiment
+P045	yes	wiki/sources/li-sting-mutation-regression-suites.md:21	the References title does not contain the name STING
+P046	no		
+P047	yes	wiki/concepts/approval-habituation.md:20	the post gives no numbers for the comment decline
+P048	yes	wiki/sources/openai-codex-sandbox.md:20	the hype check lists this source only under References and does not link it near a claim
+P049	yes	wiki/sources/zhou-language-agent-tree-search.md:20	I could not tie this reference to any specific claim in the post
+P050	yes	wiki/posts/hype-check-on-loop-engineering.md:24	References list arXiv papers with only a year, and several OpenAI/Anthropic/OWASP docs without dates
+P051	yes	wiki/concepts/agent-harness.md:35	the two posts frame the harness differently
+P052	yes	wiki/concepts/comprehension-debt.md:21	The hype check lists it as a loop metric; the later post calls it a diagnostic
+P053	yes	wiki/posts/intention-is-all-you-need.md:27	the References section is partial
+P054	no		
+P055	yes	wiki/sources/gamesradar-arc-raiders-interview.md:18	the URL slug says the developers do not use generative AI
+P056	yes	wiki/sources/funsearch-nature.md:19	the post gives no authors or year
+P057	yes	wiki/sources/openbot-advisory-ghsa-x95w-7q8q-gwx5.md:18	the body says "OpenBot published an advisory"; the reference credits the advisory to an individual account
+P058	no		
+P059	yes	wiki/posts/running-a-bot-without-access-to-personal-files.md:56	the body links none of them next to a claim
+P060	no		
+P061	no		
+P062	no		
+P063	no		
+P064	no		
+P065	no		
+P066	yes	wiki/concepts/maker-checker-verifier.md:30	Code Review and QA both run Codex, so the caveat that "independence is relative" applies
+P067	yes	wiki/posts/software-factory-with-github-actions.md:61	the four external articles map to no specific claim
+P068	yes	wiki/sources/github-software-factory-recorded-runs.md:21	The last two are credited to "GitHub Software Factory," presumably the App identity
+P069	no		
+P070	no		
+P071	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:73	Willison's parallel-agents post and the Gemini CLI transition announcement map to no specific body claim
+P072	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:73	every external source appears only under References; the body links no external page
+P073	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:26	The API figure implies about US$ 12.67 of usage cost over 40 attempts, which the post does not state
+P074	no		
+P075	no		
+P076	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:28	"98% more PRs and 91% more review time" without a source
+P077	yes	wiki/tools/github-copilot.md:39	likely means not mentioned in this post; as a feature claim it would contradict three posts
+P078	no		
+P079	yes	wiki/tools/antigravity.md:18	The post never says whether Gemini CLI still exists as its own product
+P080	no		
+P081	yes	wiki/sources/pnpm-dlx-docs.md:19	listed only under References; the mapping is my inference
+P082	no		
+P083	yes	wiki/concepts/import-string.md:16	mentions a `pyproject.toml` entrypoint, which the post body does not explain
+P084	yes	wiki/tools/uv.md:14	that URL is not in its References list
+P085	yes	wiki/tools/uvicorn.md:20	Gunicorn worker-class removal ... gives no version number
+P086	yes	wiki/sources/fastapi-source-applications.md:10	The link points to the `master` branch, so its content can change
+P087	no		
+P088	yes	wiki/sources/claude-code-desktop.md:18	matching this reference to the desktop claim is my inference
+P089	yes	wiki/sources/bai-ai-agents-spend-money.md:31	lists this reference as an arXiv preprint without "version 2," while the harness post lists version 2
+P090	no		
+P091	yes	wiki/sources/tang-validating-llm-code-eye-tracking.md:11	I cannot tell from the post whether the venue means formal publication or acceptance
+P092	yes	wiki/concepts/automation-bias.md:26	Which paper backs the eye-tracking claim is also ambiguous
+P093	yes	wiki/posts/your-code-looks-professional-can-you-explain-it.md:21	every other claim-to-source mapping on the source pages is my inference
+P094	yes	wiki/sources/kruchten-technical-debt.md:20	does not link it near a claim

@@ -1,0 +1,33 @@
+problem_id	match	note_ref	quote
+P016	yes	wiki/posts/how-codex-sandboxes-local-commands.md:56	The profile, backend, and Windows claims carry no version in the post.
+P017	yes	wiki/posts/how-codex-sandboxes-local-commands.md:54	The post does not explain how a session-level approval broadens an action without changing the profile.
+P018	yes	wiki/sources/bolin-2026-inside-codex-sandbox.md:19	Neither post links this article inline.
+P019	yes	wiki/posts/how-codex-sandboxes-local-commands.md:56	does not say which claim depends on that release
+P020	no		
+P021	no		
+P037	yes	wiki/posts/how-much-autonomy-should-an-ai-agent-have.md:48	None of the six references is linked in the body.
+P038	no		
+P039	yes	wiki/posts/how-process-sandboxes-containers-and-microvms-isolate-code.md:52	the body gives no Codex mechanism
+P040	yes	wiki/posts/how-process-sandboxes-containers-and-microvms-isolate-code.md:56	The body contains no inline external links.
+P041	yes	wiki/posts/how-process-sandboxes-containers-and-microvms-isolate-code.md:58	The post gives no version for gVisor, Docker Desktop, or Firecracker, and it does not say which gVisor Directfs setting is the default.
+P042	no		
+P043	no		
+P044	no		
+P046	no		
+P047	no		
+P057	no		
+P058	no		
+P059	yes	wiki/posts/running-a-bot-without-access-to-personal-files.md:48	The body has no inline external links.
+P060	yes	wiki/tools/openbot.md:21	The pin covers the script, not the binary.
+P061	yes	wiki/posts/running-a-bot-without-access-to-personal-files.md:52	The post does not say which mailbox receives the one-time code.
+P062	no		
+P063	yes	wiki/posts/running-a-bot-without-access-to-personal-files.md:56	does not say which provider the "Free" model in its walkthrough belongs to
+P064	no		
+P071	yes	wiki/sources/willison-2025-parallel-coding-agents.md:7	the body does not mention it
+P072	yes	wiki/sources/willison-2025-parallel-coding-agents.md:7	the body does not mention it, so no claim is attributed to it
+P073	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:55	which yields US$ 28.28 per accepted task, not the US$ 28.67 the post shows
+P074	no		
+P075	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:59	None of these has an entry in the post's References list
+P076	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:57	The post gives no source for these figures.
+P078	yes	wiki/posts/the-cost-of-a-validated-task-with-ai-coding-agents.md:63	The usage-pattern table ends with an unfinished sentence
+P079	yes	wiki/sources/gemini-cli-antigravity-transition-2026.md:7	does not state the transition's terms

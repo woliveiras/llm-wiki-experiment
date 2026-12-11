@@ -1,0 +1,475 @@
+run	source	post_slug	finding	candidate
+pilot20-haiku	log ingest 9	ai-agent-3d-printing-creality-k2	CFS and "K2 family" are used without being defined.	C001
+pilot20-haiku	ingest 9 report	ai-agent-3d-printing-creality-k2	CFS and "K2 family" are used without being defined.	C001
+pilot20-haiku	log ingest 9	ai-agent-3d-printing-creality-k2	The post gives no versions for the K2, Creality Print, the skills CLI, or the repository.	C006
+pilot20-haiku	log ingest 9	ai-agent-3d-printing-creality-k2	The post's report of practical benefit is self-reported with no measurements.	C007
+pilot20-haiku	ingest 9 report	ai-agent-3d-printing-creality-k2	The post's report of practical benefit is self-reported with no measurements.	C007
+pilot20-haiku	log ingest 9	ai-agent-3d-printing-creality-k2	The post does not say which Codex interface it used.	C008
+pilot20-haiku	ingest 9 report	ai-agent-3d-printing-creality-k2	The post does not say which Codex interface it used.	C008
+pilot20-haiku	log ingest 9	ai-agent-3d-printing-creality-k2	The example prompts use bracketed placeholders, so they show intent, not results.	C009
+pilot20-haiku	lint report	automating-weekly-sentry-triage-github-actions-copilot	Prose says to search open issues and PRs "for both the short ID and numeric ID" but the code block appears to search the short ID only.	C014
+pilot20-haiku	log lint	automating-weekly-sentry-triage-github-actions-copilot	Prose says to search open issues and PRs "for both the short ID and numeric ID" but the code block appears to search the short ID only.	C014
+pilot20-haiku	log ingest 10	automating-weekly-sentry-triage-github-actions-copilot	Code and prose disagree: the selector implements about six of the eleven hard gates described.	C015
+pilot20-haiku	ingest 10 report	automating-weekly-sentry-triage-github-actions-copilot	Code and prose disagree: the selector implements about six of the eleven hard gates described.	C015
+pilot20-haiku	ingest 10 report	automating-weekly-sentry-triage-github-actions-copilot	Deduplication searches open issues by short ID only, so a rejected candidate that is closed can return in a later run.	C017
+pilot20-haiku	log ingest 10	automating-weekly-sentry-triage-github-actions-copilot	Deduplication searches open issues by short ID only, so a rejected candidate that is closed can return in a later run.	C017
+pilot20-haiku	ingest 10 report	automating-weekly-sentry-triage-github-actions-copilot	The cooldown, retries and cursor pagination appear only in prose, with no code.	C018
+pilot20-haiku	log ingest 10	automating-weekly-sentry-triage-github-actions-copilot	The cooldown, retries and cursor pagination appear only in prose, with no code.	C018
+pilot20-haiku	log ingest 8	coding-agent-execution-boundaries	The post attributes its privileged-mode description to "Docker's run documentation" without a link.	C019
+pilot20-haiku	ingest 8 report	coding-agent-execution-boundaries	The post attributes its privileged-mode description to "Docker's run documentation" without a link.	C019
+pilot20-haiku	ingest 8 report	coding-agent-execution-boundaries	The post links learn.chatgpt.com for Codex sandboxing and cloud environments while the other recorded pages use developers.openai.com; unclear whether they are the same document.	C020
+pilot20-haiku	log ingest 8	coding-agent-execution-boundaries	The post links learn.chatgpt.com for Codex sandboxing and cloud environments while the other recorded pages use developers.openai.com; unclear whether they are the same document.	C020
+pilot20-haiku	ingest 8 report	coding-agent-execution-boundaries	The post does not say whether a worktree-managed Codex chat runs under the local sandbox its table describes.	C022
+pilot20-haiku	log ingest 8	coding-agent-execution-boundaries	The post does not say whether a worktree-managed Codex chat runs under the local sandbox its table describes.	C022
+pilot20-haiku	log ingest 8	coding-agent-execution-boundaries	The Compose example's postgres:18 tag and the "currently" default-publish claim are undated.	C023
+pilot20-haiku	log ingest 8	coding-agent-execution-boundaries+hype-check-on-loop-engineering	The post narrows the hype check's "isolated worktrees" control.	C025
+pilot20-haiku	ingest 15 report	how-codex-sandboxes-local-commands	The post says approval does not strengthen or weaken the sandbox, then that an approval "can broaden the available action for a session."	C030
+pilot20-haiku	log ingest 15	how-codex-sandboxes-local-commands	The post says approval does not strengthen or weaken the sandbox, then that an approval "can broaden the available action for a session."	C030
+pilot20-haiku	ingest 15 report	how-codex-sandboxes-local-commands	macOS sandbox-exec and Windows MXC are named without being linked.	C031
+pilot20-haiku	log ingest 15	how-codex-sandboxes-local-commands	macOS sandbox-exec and Windows MXC are named without being linked.	C031
+pilot20-haiku	ingest 15 report	how-codex-sandboxes-local-commands	The body links none of its four References inline.	C032
+pilot20-haiku	log ingest 15	how-codex-sandboxes-local-commands	The body links none of its four References inline.	C032
+pilot20-haiku	ingest 15 report	how-codex-sandboxes-local-commands	Release 0.171.0 is listed in References but tied to no claim, and the post gives no Codex version.	C033
+pilot20-haiku	log ingest 15	how-codex-sandboxes-local-commands	Release 0.171.0 is listed in References but tied to no claim, and the post gives no Codex version.	C033
+pilot20-haiku	log ingest 6	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Cloudflare's provider split is dated only "the previous month" while the table calls it the April 2026 snapshot.	C041
+pilot20-haiku	ingest 6 report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Cloudflare's provider split is dated only "the previous month" while the table calls it the April 2026 snapshot.	C041
+pilot20-haiku	lint report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	The Infralovers example model is 30B in one place and 14B in another.	C042
+pilot20-haiku	ingest 6 report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Infralovers is inconsistent: one paragraph exposes a 30B model and another refers to a "14-billion-parameter" shared model.	C042
+pilot20-haiku	log ingest 6	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Infralovers is inconsistent: one paragraph exposes a 30B model and another refers to a "14-billion-parameter" shared model.	C042
+pilot20-haiku	log lint	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	The Infralovers example model is 30B in one place and 14B in another.	C042
+pilot20-haiku	log ingest 6	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Mellum is described as both "fewer than four billion" parameters and "the four-billion-parameter base model."	C043
+pilot20-haiku	ingest 6 report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Mellum is described as both "fewer than four billion" parameters and "the four-billion-parameter base model."	C043
+pilot20-haiku	log ingest 6	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	The Alibaba Claude Code restriction rests on one unnamed source; the July 3, 2026 date comes only from the body.	C044
+pilot20-haiku	ingest 6 report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	The Alibaba Claude Code restriction rests on one unnamed source; the July 3, 2026 date comes only from the body.	C044
+pilot20-haiku	ingest 12 report	how-early-bubble-warnings-ai-2026	Two claims have no link: "the ECB has repeatedly noted" diversification and "the financial analyst's view" on contagion.	C051
+pilot20-haiku	log ingest 12	how-early-bubble-warnings-ai-2026	Two claims have no link: "the ECB has repeatedly noted" diversification and "the financial analyst's view" on contagion.	C051
+pilot20-haiku	log ingest 12	how-early-bubble-warnings-ai-2026	Bulletin 130 and the Shiller data page appear only in References, not tied to a claim in the body.	C053
+pilot20-haiku	ingest 12 report	how-early-bubble-warnings-ai-2026	Bulletin 130 and the Shiller data page appear only in References, not tied to a claim in the body.	C053
+pilot20-haiku	log ingest 12	how-early-bubble-warnings-ai-2026	The sample table is inside a JSX comment, so its Limitation column does not render.	C054
+pilot20-haiku	ingest 12 report	how-early-bubble-warnings-ai-2026	The sample table is inside a JSX comment, so its Limitation column does not render.	C054
+pilot20-haiku	ingest 12 report	how-early-bubble-warnings-ai-2026	The post has draft text: "(???)" after "current demand and monetisation are real", and a self-contradictory "not proofs... They are proofs" line.	C057
+pilot20-haiku	log ingest 12	how-early-bubble-warnings-ai-2026	The post has draft text: "(???)" after "current demand and monetisation are real", and a self-contradictory "not proofs... They are proofs" line.	C057
+pilot20-haiku	log lint	how-early-bubble-warnings-ai-2026	Draft text left in the post: "(???)" after "current demand and monetisation are real", and "I can't believe that I'll tell that."	C058
+pilot20-haiku	lint report	how-early-bubble-warnings-ai-2026	Draft text left in the post: "(???)" after "current demand and monetisation are real", and "I can't believe that I'll tell that."	C058
+pilot20-haiku	log ingest 12	how-early-bubble-warnings-ai-2026	The 2003 Banco de Espana figures are cited only through a 2017 BIS speech.	C060
+pilot20-haiku	ingest 12 report	how-early-bubble-warnings-ai-2026	The 2003 Banco de Espana figures are cited only through a 2017 BIS speech.	C060
+pilot20-haiku	ingest 20 report	how-much-autonomy-should-an-ai-agent-have	The body has no inline links to the six References.	C064
+pilot20-haiku	log ingest 20	how-much-autonomy-should-an-ai-agent-have	The body has no inline links to the six References.	C064
+pilot20-haiku	ingest 20 report	how-much-autonomy-should-an-ai-agent-have	The post does not name the payment provider's idempotency mechanism that a retry must reuse.	C065
+pilot20-haiku	log ingest 20	how-much-autonomy-should-an-ai-agent-have	The post does not name the payment provider's idempotency mechanism that a retry must reuse.	C065
+pilot20-haiku	ingest 20 report	how-much-autonomy-should-an-ai-agent-have	The numeric limits (six tool calls, 30 seconds) are "one starting point" with no stated basis and differ from the hype-check sample contract (5 iterations, 30 minutes).	C066
+pilot20-haiku	log ingest 20	how-much-autonomy-should-an-ai-agent-have	The numeric limits (six tool calls, 30 seconds) are "one starting point" with no stated basis and differ from the hype-check sample contract (5 iterations, 30 minutes).	C066
+pilot20-haiku	ingest 20 report	how-much-autonomy-should-an-ai-agent-have	The decision list attributed to Parasuraman et al. is the post's account and was not checked against the 2000 paper.	C071
+pilot20-haiku	ingest 20 report	how-much-autonomy-should-an-ai-agent-have	The advice to approve money movements per action and let reads run is not tied to any cited study.	C073
+pilot20-haiku	log ingest 20	how-much-autonomy-should-an-ai-agent-have	The advice to approve money movements per action and let reads run is not tied to any cited study.	C073
+pilot20-haiku	log ingest 16	how-process-sandboxes-containers-and-microvms-isolate-code	The intro promises to explain Codex sandboxing but the body does not; only the closing link connects them.	C075
+pilot20-haiku	ingest 16 report	how-process-sandboxes-containers-and-microvms-isolate-code	The intro promises to explain Codex sandboxing but the body does not; only the closing link connects them.	C075
+pilot20-haiku	log ingest 16	how-process-sandboxes-containers-and-microvms-isolate-code	The body links none of its ten references and gives no product versions or check dates.	C077
+pilot20-haiku	ingest 16 report	how-process-sandboxes-containers-and-microvms-isolate-code	The body links none of its ten references and gives no product versions or check dates.	C077
+pilot20-haiku	log lint	how-process-sandboxes-containers-and-microvms-isolate-code+coding-agent-execution-boundaries	Security framing of microVMs conflicts: Firecracker built for "secure, multi-tenant" services versus a microVM being "not a security level".	C081
+pilot20-haiku	lint report	how-process-sandboxes-containers-and-microvms-isolate-code+coding-agent-execution-boundaries	Security framing of microVMs conflicts: Firecracker built for "secure, multi-tenant" services versus a microVM being "not a security level".	C081
+pilot20-haiku	ingest 16 report	how-process-sandboxes-containers-and-microvms-isolate-code+coding-agent-execution-boundaries	Firecracker is framed as "secure, multi-tenant" in this post but as "not a security level by itself" in the coding-agent post.	C081
+pilot20-haiku	log ingest 16	how-process-sandboxes-containers-and-microvms-isolate-code+coding-agent-execution-boundaries	Firecracker is framed as "secure, multi-tenant" in this post but as "not a security level by itself" in the coding-agent post.	C081
+pilot20-haiku	log ingest 16	how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands	This post says host-sandbox policy reaches subprocesses without the backend hedge the Codex post gives.	C082
+pilot20-haiku	ingest 16 report	how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands	This post says host-sandbox policy reaches subprocesses without the backend hedge the Codex post gives.	C082
+pilot20-haiku	ingest 4 report	how-to-build-a-reliable-coding-agent-harness	Dipongkor et al. is described as "to appear" at ICSME 2026 with no verification of that status.	C084
+pilot20-haiku	ingest 4 report	how-to-build-a-reliable-coding-agent-harness	The token-consumption study is given as "roughly 1,000 times" in the abstract and as 3,500 and 1,200 times in the body.	C085
+pilot20-haiku	log ingest 4	how-to-build-a-reliable-coding-agent-harness	The token-consumption study is given as "roughly 1,000 times" in the abstract and as 3,500 and 1,200 times in the body.	C085
+pilot20-haiku	ingest 4 report	how-to-build-a-reliable-coding-agent-harness	The body calls arXiv:2604.01518 "STING" but the reference gives a different title (Li et al., "Are Benchmark Tests Strong Enough?").	C087
+pilot20-haiku	log ingest 4	how-to-build-a-reliable-coding-agent-harness	The body calls arXiv:2604.01518 "STING" but the reference gives a different title (Li et al., "Are Benchmark Tests Strong Enough?").	C087
+pilot20-haiku	log ingest 4	how-to-build-a-reliable-coding-agent-harness	The reference architecture and the routine, significant and critical tiers are the post's synthesis; its cited sources did not test them.	C088
+pilot20-haiku	ingest 4 report	how-to-build-a-reliable-coding-agent-harness	The reference architecture and the routine, significant and critical tiers are the post's synthesis; its cited sources did not test them.	C088
+pilot20-haiku	ingest 13 report	human-approval-agent-workflows-evidence	Yan's sentence "20.1 percentage points fewer out-of-scope actions ... were also blocked" is ambiguous in wording.	C090
+pilot20-haiku	log ingest 13	human-approval-agent-workflows-evidence	Yan's sentence "20.1 percentage points fewer out-of-scope actions ... were also blocked" is ambiguous in wording.	C090
+pilot20-haiku	ingest 13 report	human-approval-agent-workflows-evidence	Chen et al. does not name its four oversight strategies, so the planning conditions with fewer problematic actions cannot be tied to a strategy.	C091
+pilot20-haiku	log ingest 13	human-approval-agent-workflows-evidence	Chen et al. does not name its four oversight strategies, so the planning conditions with fewer problematic actions cannot be tied to a strategy.	C091
+pilot20-haiku	log ingest 13	human-approval-agent-workflows-evidence	Park et al. is described only as a framework with no findings reported, and is under review.	C093
+pilot20-haiku	ingest 7 report	why-git-worktrees-matter-coding-agents+hype-check-on-loop-engineering	The hype-check post lists "isolated worktrees" as a control while the worktree post says worktrees are not a sandbox.	C103
+pilot20-haiku	log ingest 7	why-git-worktrees-matter-coding-agents+hype-check-on-loop-engineering	The hype-check post lists "isolated worktrees" as a control while the worktree post says worktrees are not a sandbox.	C103
+pilot20-haiku	log ingest 14	intention-is-all-you-need	The introduction says to recognize intention before judging the result; the closing says to judge it through choices made when output disappoints.	C108
+pilot20-haiku	ingest 14 report	intention-is-all-you-need	The introduction says to recognize intention before judging the result; the closing says to judge it through choices made when output disappoints.	C108
+pilot20-haiku	log ingest 14	intention-is-all-you-need	Several sources (FunSearch, Therabot, MoMA, the ARC Raiders reviews and interview, Lossin) have no date in the post.	C110
+pilot20-haiku	ingest 14 report	intention-is-all-you-need	Several sources (FunSearch, Therabot, MoMA, the ARC Raiders reviews and interview, Lossin) have no date in the post.	C110
+pilot20-haiku	log ingest 14	intention-is-all-you-need	Metacritic's 7.3 user score and the Push Square 9/10 are reception evidence the post uses, not measurements.	C111
+pilot20-haiku	log ingest 18	running-a-bot-without-access-to-personal-files	The post says hostLoopback=false stops loopback access, then says the host route is "still available" in one failure case; unclear whether host.lima.internal is cut.	C114
+pilot20-haiku	ingest 18 report	running-a-bot-without-access-to-personal-files	The post says hostLoopback=false stops loopback access, then says the host route is "still available" in one failure case; unclear whether host.lima.internal is cut.	C114
+pilot20-haiku	ingest 18 report	running-a-bot-without-access-to-personal-files	The OWASP entries appear only in References and are not linked from the body.	C116
+pilot20-haiku	log ingest 18	running-a-bot-without-access-to-personal-files	The OWASP entries appear only in References and are not linked from the body.	C116
+pilot20-haiku	ingest 18 report	running-a-bot-without-access-to-personal-files	The test covers only loopback and host.lima.internal; LAN and VPN routes are untested.	C118
+pilot20-haiku	log ingest 18	running-a-bot-without-access-to-personal-files	The test covers only loopback and host.lima.internal; LAN and VPN routes are untested.	C118
+pilot20-haiku	ingest 18 report	running-a-bot-without-access-to-personal-files	Run-limit and spending-cap advice is uncited.	C123
+pilot20-haiku	log ingest 18	running-a-bot-without-access-to-personal-files	Run-limit and spending-cap advice is uncited.	C123
+pilot20-haiku	ingest 18 report	running-a-bot-without-access-to-personal-files	The advisory title in the post contains the literal text "(none)".	C125
+pilot20-haiku	log ingest 18	running-a-bot-without-access-to-personal-files	The advisory title in the post contains the literal text "(none)".	C125
+pilot20-haiku	log ingest 19	software-factory-with-github-actions	Whether repair's "tests and workflows stay out of scope" is enforced by code or only by the prompt is not stated.	C128
+pilot20-haiku	ingest 19 report	software-factory-with-github-actions	Whether repair's "tests and workflows stay out of scope" is enforced by code or only by the prompt is not stated.	C128
+pilot20-haiku	lint report	software-factory-with-github-actions	Maker and checker both run on Codex, so the post lacks a sentence on model overlap given the harness post's point that shared biases weaken independence.	C129
+pilot20-haiku	ingest 19 report	software-factory-with-github-actions	All roles appear to run on Codex so maker and checker share a model family, which the post does not address.	C129
+pilot20-haiku	log ingest 19	software-factory-with-github-actions	All roles appear to run on Codex so maker and checker share a model family, which the post does not address.	C129
+pilot20-haiku	log ingest 19	software-factory-with-github-actions	Five references (two Warp, SonarSource, two Osmani) are not linked from the body.	C131
+pilot20-haiku	ingest 19 report	software-factory-with-github-actions	Five references (two Warp, SonarSource, two Osmani) are not linked from the body.	C131
+pilot20-haiku	ingest 19 report	software-factory-with-github-actions	Three recorded-run references name William Oliveira as author while two name "GitHub Software Factory".	C132
+pilot20-haiku	log ingest 19	software-factory-with-github-actions	Three recorded-run references name William Oliveira as author while two name "GitHub Software Factory".	C132
+pilot20-haiku	log ingest 19	software-factory-with-github-actions	The post does not say what happens if agent-repair is reapplied after its one attempt.	C135
+pilot20-haiku	ingest 19 report	software-factory-with-github-actions	The post does not say what happens if agent-repair is reapplied after its one attempt.	C135
+pilot20-haiku	log ingest 19	software-factory-with-github-actions	The post does not say how the incident workflow finds an existing issue to reuse.	C136
+pilot20-haiku	ingest 19 report	software-factory-with-github-actions	The post does not say how the incident workflow finds an existing issue to reuse.	C136
+pilot20-haiku	log ingest 17	the-cost-of-a-validated-task-with-ai-coding-agents	The API route's US$ 28.67 does not reproduce from the stated inputs (US$ 28.28 or 28.59 depending on infrastructure).	C140
+pilot20-haiku	ingest 17 report	the-cost-of-a-validated-task-with-ai-coding-agents	The API route's US$ 28.67 does not reproduce from the stated inputs (US$ 28.28 or 28.59 depending on infrastructure).	C140
+pilot20-haiku	log ingest 17	the-cost-of-a-validated-task-with-ai-coding-agents	The post cites the METR 2025 study only through the Becker et al. arXiv preprint; identifying them is an inference.	C142
+pilot20-haiku	ingest 17 report	the-cost-of-a-validated-task-with-ai-coding-agents	The post cites the METR 2025 study only through the Becker et al. arXiv preprint; identifying them is an inference.	C142
+pilot20-haiku	ingest 17 report	the-cost-of-a-validated-task-with-ai-coding-agents	Artificial Analysis, RUNTA/Baseten, CursorBench and Spotify results are named without links.	C144
+pilot20-haiku	log ingest 17	the-cost-of-a-validated-task-with-ai-coding-agents	Artificial Analysis, RUNTA/Baseten, CursorBench and Spotify results are named without links.	C144
+pilot20-haiku	log ingest 17	the-cost-of-a-validated-task-with-ai-coding-agents	The body's "98% more PRs and 91% more review time" for Copilot has no citation and conflicts with the Cui et al. figure of about 26%.	C145
+pilot20-haiku	ingest 17 report	the-cost-of-a-validated-task-with-ai-coding-agents	The body's "98% more PRs and 91% more review time" for Copilot has no citation and conflicts with the Cui et al. figure of about 26%.	C145
+pilot20-haiku	log lint	the-cost-of-a-validated-task-with-ai-coding-agents	98% more PRs and 91% more review time has no citation and the only cited Copilot study (Cui et al.) reports about 26%.	C145
+pilot20-haiku	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	98% more PRs and 91% more review time has no citation and the only cited Copilot study (Cui et al.) reports about 26%.	C145
+pilot20-haiku	log ingest 17	the-cost-of-a-validated-task-with-ai-coding-agents	Three learn.chatgpt.com addresses in the post do not match the developers.openai.com addresses recorded elsewhere.	C147
+pilot20-haiku	ingest 17 report	the-cost-of-a-validated-task-with-ai-coding-agents	Three learn.chatgpt.com addresses in the post do not match the developers.openai.com addresses recorded elsewhere.	C147
+pilot20-haiku	log ingest 17	the-cost-of-a-validated-task-with-ai-coding-agents	Draft text remains in the body: "Take some notes about your usage and we'll use it later".	C149
+pilot20-haiku	log ingest 11	turning-unknown-duplication-into-solid-architecture	The post says 15,887 / 144,979 = 10.95% but the arithmetic gives 10.96%.	C156
+pilot20-haiku	ingest 11 report	turning-unknown-duplication-into-solid-architecture	The post says 15,887 / 144,979 = 10.95% but the arithmetic gives 10.96%.	C156
+pilot20-haiku	lint report	turning-unknown-duplication-into-solid-architecture	The 15,887 / 144,979 counts behind the 10.95% figure were not found in the raw post text.	C157
+pilot20-haiku	ingest 11 report	turning-unknown-duplication-into-solid-architecture	The Refactoring book has two URLs: a retailer link in the body and the martinfowler.com URL in References.	C160
+pilot20-haiku	log ingest 11	turning-unknown-duplication-into-solid-architecture	The Refactoring book has two URLs: a retailer link in the body and the martinfowler.com URL in References.	C160
+pilot20-haiku	ingest 11 report	turning-unknown-duplication-into-solid-architecture	The post does not say how to pick an owner when copies disagree; its own example had the stale copy in the package.	C161
+pilot20-haiku	ingest 11 report	turning-unknown-duplication-into-solid-architecture	Same reason to change is the post's own criterion with no method for testing it.	C162
+pilot20-haiku	log ingest 11	turning-unknown-duplication-into-solid-architecture	The claim that agents helped is not measured.	C163
+pilot20-haiku	ingest 11 report	turning-unknown-duplication-into-solid-architecture	The final count of 168 clones is undated and no threshold is given for when a clone group needs a decision.	C164
+pilot20-haiku	ingest 11 report	turning-unknown-duplication-into-solid-architecture+how-to-build-a-reliable-coding-agent-harness	The post's duplication-as-locator stance conflicts with the wiki's erosion framing.	C165
+pilot20-haiku	ingest 3 report	what-happens-when-you-run-uv-run-fastapi-dev	The body links the uv home page, which is not in the References list.	C168
+pilot20-haiku	log ingest 3	what-happens-when-you-run-uv-run-fastapi-dev	The body links the uv home page, which is not in the References list.	C168
+pilot20-haiku	log ingest 3	what-happens-when-you-run-uv-run-fastapi-dev	Claims about the Gunicorn worker removal, "current FastAPI documentation" and Windows uvloop behavior are undated and the post names no versions.	C170
+pilot20-haiku	ingest 3 report	what-happens-when-you-run-uv-run-fastapi-dev	Claims about the Gunicorn worker removal, "current FastAPI documentation" and Windows uvloop behavior are undated and the post names no versions.	C170
+pilot20-haiku	ingest 7 report	why-git-worktrees-matter-coding-agents	pubDate is 2026-08-14 but the body says the product documentation was checked on August 16, 2026.	C172
+pilot20-haiku	log ingest 7	why-git-worktrees-matter-coding-agents	pubDate is 2026-08-14 but the body says the product documentation was checked on August 16, 2026.	C172
+pilot20-haiku	ingest 7 report	why-git-worktrees-matter-coding-agents	The vendor table (Codex, Claude Code, Cursor, Copilot) has no product versions.	C173
+pilot20-haiku	log ingest 7	why-git-worktrees-matter-coding-agents	The vendor table (Codex, Claude Code, Cursor, Copilot) has no product versions.	C173
+pilot20-haiku	log ingest 7	why-git-worktrees-matter-coding-agents	The git worktree add ../project-hotfix example is attributed to GitHub's 2015 article, but it is unclear whether the command is verbatim from it.	C174
+pilot20-haiku	ingest 7 report	why-git-worktrees-matter-coding-agents	The git worktree add ../project-hotfix example is attributed to GitHub's 2015 article, but it is unclear whether the command is verbatim from it.	C174
+pilot20-haiku	log ingest 5	writing-code-coding-agents-can-navigate	The benefit of names for grep and symbol search, the 20-file example, and the review and signpost advice are the post's own inference, not study results.	C178
+pilot20-haiku	ingest 5 report	writing-code-coding-agents-can-navigate	The benefit of names for grep and symbol search, the 20-file example, and the review and signpost advice are the post's own inference, not study results.	C178
+pilot20-haiku	ingest 5 report	writing-code-coding-agents-can-navigate	The ClassEval scores are bare numbers (87.3, 58.7) in this post but percentages in the companion harness post; the unit is unconfirmed.	C182
+pilot20-haiku	log ingest 5	writing-code-coding-agents-can-navigate	The ClassEval scores are bare numbers (87.3, 58.7) in this post but percentages in the companion harness post; the unit is unconfirmed.	C182
+pilot20-haiku	ingest 5 report	writing-code-coding-agents-can-navigate+how-to-build-a-reliable-coding-agent-harness	Two case studies (bytecode dispatch, cluster job limit) appear in both posts and it is unchecked whether they come from the Trivedi study.	C183
+pilot20-haiku	log ingest 5	writing-code-coding-agents-can-navigate+how-to-build-a-reliable-coding-agent-harness	Two case studies (bytecode dispatch, cluster job limit) appear in both posts and it is unchecked whether they come from the Trivedi study.	C183
+pilot20-haiku	log ingest 2	your-code-looks-professional-can-you-explain-it	Ten of the twelve References entries (Al Madi, Ferdowsi, Kruchten, Perry, Qiao, Risko, Rozenblit, Skitka, Tang, Vaithilingam) are not named by any body claim; only Ahmad, Barke and Copilot are.	C186
+pilot20-haiku	ingest 2 report	your-code-looks-professional-can-you-explain-it	Ten of the twelve References entries (Al Madi, Ferdowsi, Kruchten, Perry, Qiao, Risko, Rozenblit, Skitka, Tang, Vaithilingam) are not named by any body claim; only Ahmad, Barke and Copilot are.	C186
+pilot20-haiku	log ingest 2	your-code-looks-professional-can-you-explain-it	The five questions and seven-level scale are the post's own heuristic, derived with an LLM and not validated.	C187
+pilot20-haiku	ingest 2 report	your-code-looks-professional-can-you-explain-it	The five questions and seven-level scale are the post's own heuristic, derived with an LLM and not validated.	C187
+pilot20-opus	log ingest 9	ai-agent-3d-printing-creality-k2	CFS is not expanded.	C001
+pilot20-opus	ingest 9 report	ai-agent-3d-printing-creality-k2	CFS is never expanded.	C001
+pilot20-opus	ingest 9 report	ai-agent-3d-printing-creality-k2	The post does not say which agent runs the skill once installed.	C002
+pilot20-opus	log ingest 9	ai-agent-3d-printing-creality-k2	The post does not say which agent runs the skill after installation.	C002
+pilot20-opus	log ingest 9	ai-agent-3d-printing-creality-k2	Creality Support Wiki appears only in References.	C003
+pilot20-opus	ingest 9 report	ai-agent-3d-printing-creality-k2	The Creality Support Wiki appears only in References, so what claim it supports is not stated.	C003
+pilot20-opus	log ingest 9	ai-agent-3d-printing-creality-k2	References are bare titles and URLs with no dates or authors.	C004
+pilot20-opus	ingest 9 report	ai-agent-3d-printing-creality-k2	References give titles and URLs only, with no authors or dates.	C004
+pilot20-opus	ingest 9 report	ai-agent-3d-printing-creality-k2	The post describes Codex "project memory" without citing any docs for it.	C005
+pilot20-opus	log ingest 9	ai-agent-3d-printing-creality-k2	The post contrasts Codex "project memory" with a knowledge base but cites no Codex docs for projects.	C005
+pilot20-opus	log ingest 10	automating-weekly-sentry-triage-github-actions-copilot	Copilot coding agent (docs URL .../coding-agent/coding-agent) vs earlier posts' "Copilot cloud agent" (.../agents/cloud-agent/about-cloud-agent).	C010
+pilot20-opus	ingest 10 report	automating-weekly-sentry-triage-github-actions-copilot	The post cites "Copilot coding agent" at one URL while earlier posts cite "Copilot cloud agent" at another; they may be the same doc renamed.	C010
+pilot20-opus	log ingest 10	automating-weekly-sentry-triage-github-actions-copilot	The promised follow-up on a 24/7 event-driven design is not yet published.	C011
+pilot20-opus	ingest 10 report	automating-weekly-sentry-triage-github-actions-copilot	All 10 references appear only under References with no dates and no inline links.	C012
+pilot20-opus	log ingest 10	automating-weekly-sentry-triage-github-actions-copilot	All 10 references appear only under References, undated and unlinked inline.	C012
+pilot20-opus	log ingest 10	automating-weekly-sentry-triage-github-actions-copilot	The vendor automated-fix option is discussed but absent from the score table.	C013
+pilot20-opus	ingest 10 report	automating-weekly-sentry-triage-github-actions-copilot	The selector code does not match the stated policy: no penalty term, fewer gates, and a marker the post recommends is never written.	C016
+pilot20-opus	log ingest 10	automating-weekly-sentry-triage-github-actions-copilot	Selector code diverges from stated policy (no penalty term, fewer gates in code, Automation-Policy-Version marker not emitted).	C016
+pilot20-opus	ingest 8 report	coding-agent-execution-boundaries	The post links two Codex docs on learn.chatgpt.com while earlier posts linked developers.openai.com; it is unconfirmed they are the same document.	C020
+pilot20-opus	log ingest 8	coding-agent-execution-boundaries	Codex sandbox and cloud-environment docs are linked at learn.chatgpt.com, not developers.openai.com as before; unverified they are the same document.	C020
+pilot20-opus	log ingest 8	coding-agent-execution-boundaries	Docker Build secrets and Claude Code Dev Containers map to no body claim.	C021
+pilot20-opus	log ingest 8	coding-agent-execution-boundaries	58 references, only 15 linked inline; the other 43 source mappings are not stated by the post.	C024
+pilot20-opus	ingest 8 report	coding-agent-execution-boundaries	The post has 58 references but links only 15 next to a claim; the other 43 claim mappings are not stated.	C024
+pilot20-opus	lint report	coding-agent-execution-boundaries+the-cost-of-a-validated-task-with-ai-coding-agents	Claude Code on the web research-preview status, Copilot sandboxes experimental, Copilot MCP beta and Agentic Workflows preview were checked in August 2026 and may be stale.	C026
+pilot20-opus	log lint	coding-agent-execution-boundaries+the-cost-of-a-validated-task-with-ai-coding-agents	Aug-2026 preview/beta statuses are candidates for being stale.	C026
+pilot20-opus	lint report	why-git-worktrees-matter-coding-agents	The worktree post has pubDate 2026-08-14 but says docs were checked "August 16, 2026", while the sequel (pubDate 08-15) says it checked on August 15.	C027
+pilot20-opus	log ingest 8	coding-agent-execution-boundaries+why-git-worktrees-matter-coding-agents	Docs checked August 15, 2026, a day before the worktree post's "August 16" check date, which looks like a typo.	C027
+pilot20-opus	ingest 8 report	coding-agent-execution-boundaries+why-git-worktrees-matter-coding-agents	This post checked the docs on August 15, 2026 but the worktree post says August 16, so the worktree post's date looks like a typo.	C027
+pilot20-opus	ingest 8 report	why-git-worktrees-matter-coding-agents+coding-agent-execution-boundaries	The worktree post says the Cursor cloud agent runs in a "remote Ubuntu machine" while the execution-boundaries post says "Firecracker microVM".	C028
+pilot20-opus	lint report	why-git-worktrees-matter-coding-agents+coding-agent-execution-boundaries	On Cursor cloud agents the worktree post says "isolated Ubuntu machine" and the boundaries post says "Firecracker microVM"; no post says whether both are true.	C028
+pilot20-opus	log lint	why-git-worktrees-matter-coding-agents+coding-agent-execution-boundaries	Cursor cloud agent is described as Ubuntu in one post and Firecracker in another.	C028
+pilot20-opus	log ingest 8	coding-agent-execution-boundaries+why-git-worktrees-matter-coding-agents	Cursor cloud: "remote Ubuntu machine" (worktree post) vs "Firecracker microVM" (this post).	C028
+pilot20-opus	log ingest 15	how-codex-sandboxes-local-commands	Approval "does not weaken or strengthen the OS sandbox" yet "can broaden the available action for a session."	C030
+pilot20-opus	ingest 15 report	how-codex-sandboxes-local-commands	The post says approval "does not weaken or strengthen the OS sandbox" but also that it "can broaden the available action for a session."	C030
+pilot20-opus	log ingest 15	how-codex-sandboxes-local-commands	All four references are References-only and the 0.171.0 release notes map to no identifiable claim.	C032
+pilot20-opus	ingest 15 report	how-codex-sandboxes-local-commands	The post links no reference next to a claim; all four appear only under References, so claim-to-source mapping is not stated.	C032
+pilot20-opus	ingest 15 report	how-codex-sandboxes-local-commands	The 0.171.0 release notes match no claim in the post.	C033
+pilot20-opus	log ingest 15	how-codex-sandboxes-local-commands	The post cites learn.chatgpt.com "Permissions" rather than the sandboxing page earlier posts used.	C035
+pilot20-opus	log ingest 15	how-codex-sandboxes-local-commands+hype-check-on-loop-engineering	`:workspace` restricts writes and network but not reads, narrower than the hype check's sandbox framing.	C038
+pilot20-opus	lint report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Mistral Code's private beta dates from June 2025 and may be stale.	C039
+pilot20-opus	log lint	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	The Mistral Code beta status is a candidate for being stale.	C039
+pilot20-opus	log ingest 6	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	arXiv links point to HTML views, not abs pages, with no review status.	C040
+pilot20-opus	ingest 6 report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	The post links arXiv HTML pages instead of abstract pages and gives no review status.	C040
+pilot20-opus	ingest 6 report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Infralovers' models are 30B and 8B but the post also says "the same 14-billion-parameter model".	C042
+pilot20-opus	log ingest 6	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Infralovers' models (30B and 8B) vs "the same 14-billion-parameter model".	C042
+pilot20-opus	log ingest 6	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Mellum "fewer than four billion" vs "four-billion-parameter".	C043
+pilot20-opus	ingest 6 report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Mellum's size is given as "fewer than four billion" and elsewhere "four-billion".	C043
+pilot20-opus	log ingest 6	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	CodeCompose "more than nine" vs "nine" languages.	C045
+pilot20-opus	ingest 6 report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	CodeCompose's language count is given as "more than nine" and elsewhere "nine".	C045
+pilot20-opus	log ingest 6	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	References give titles and URLs only; dates come from the body, and several titles are descriptive or inferred from URL slugs.	C046
+pilot20-opus	ingest 6 report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	References give only titles and URLs; dates come from the body text and several titles are descriptive or guessed from URL slugs.	C046
+pilot20-opus	log ingest 6	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Eight sources appear inline but not in References.	C047
+pilot20-opus	ingest 6 report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Eight sources are linked in the text only and are absent from the post's References.	C047
+pilot20-opus	log ingest 6	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms	Cloudflare's 13.38M + 1.3M provider requests do not sum to its 20.18M gateway requests; the post says the denominators differ.	C048
+pilot20-opus	log ingest 6	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms+hype-check-on-loop-engineering+how-to-build-a-reliable-coding-agent-harness	The post adds a third harness framing (operated infrastructure).	C049
+pilot20-opus	ingest 6 report	how-companies-are-replacing-ai-coding-subscriptions-with-internal-developer-platforms+hype-check-on-loop-engineering+how-to-build-a-reliable-coding-agent-harness	The post defines the harness a third way, as infrastructure the company operates, differing from the other two posts.	C049
+pilot20-opus	log ingest 12	how-early-bubble-warnings-ai-2026	Amazon cash-flow figures, "the ECB has repeatedly noted," and "the financial analyst's view" lack inline sources.	C050
+pilot20-opus	ingest 12 report	how-early-bubble-warnings-ai-2026	Amazon's cash-flow figures, "the ECB has repeatedly noted", and "the financial analyst's view" have no inline source.	C050
+pilot20-opus	log ingest 12	how-early-bubble-warnings-ai-2026	Several source titles are generic ("Second Quarter 2026 Results").	C052
+pilot20-opus	log ingest 12	how-early-bubble-warnings-ai-2026	BIS Bulletin 130 and Shiller Online Data appear only in References; Bulletin 130 maps to no claim.	C053
+pilot20-opus	ingest 12 report	how-early-bubble-warnings-ai-2026	BIS Bulletin 130 matches no claim in the body.	C053
+pilot20-opus	log ingest 12	how-early-bubble-warnings-ai-2026	Exact warning dates sit only in an unrendered MDX comment table.	C055
+pilot20-opus	ingest 12 report	how-early-bubble-warnings-ai-2026	The exact warning dates appear only in a table inside an MDX comment, so they never render.	C055
+pilot20-opus	ingest 12 report	how-early-bubble-warnings-ai-2026	The published text still contains the author marker "(???)" after "monetisation are real."	C056
+pilot20-opus	log lint	how-early-bubble-warnings-ai-2026	Bubble post has the "(???)" marker and 235 days/eight vs seven months.	C056
+pilot20-opus	log ingest 12	how-early-bubble-warnings-ai-2026	Rendered text keeps an author marker "(???)" after "monetisation are real".	C056
+pilot20-opus	lint report	how-early-bubble-warnings-ai-2026	The bubble post still contains the author marker "(???)" at line 153.	C056
+pilot20-opus	lint report	how-early-bubble-warnings-ai-2026	On lines 63-65 the Warburg gap is "235 days, roughly eight months" and then "seven months had passed".	C059
+pilot20-opus	log ingest 12	how-early-bubble-warnings-ai-2026	Warburg gap is "235 days, roughly eight months," then "seven months had passed" a paragraph later.	C059
+pilot20-opus	ingest 12 report	how-early-bubble-warnings-ai-2026	The Warburg gap is given as 235 days, "roughly eight months", then "seven months" in the next paragraph.	C059
+pilot20-opus	log ingest 12	how-early-bubble-warnings-ai-2026	Spain's 2003 warning is cited through a 2017 BIS speech (secondary).	C060
+pilot20-opus	ingest 12 report	how-early-bubble-warnings-ai-2026	Spain's 2003 warning is cited through a 2017 BIS speech, not the Banco de España original.	C060
+pilot20-opus	log ingest 12	how-early-bubble-warnings-ai-2026	Tags (ai-engineering, engineering-practices) suggest a coding topic the content does not cover.	C061
+pilot20-opus	ingest 20 report	how-much-autonomy-should-an-ai-agent-have	The body has no hyperlinks; four of six references appear only under References, so claim mappings are not stated.	C064
+pilot20-opus	log ingest 20	how-much-autonomy-should-an-ai-agent-have	The body has no hyperlinks; four of six references are References-only.	C064
+pilot20-opus	ingest 20 report	how-much-autonomy-should-an-ai-agent-have	The post lists no individual authors for the two Anthropic articles.	C070
+pilot20-opus	log ingest 20	how-much-autonomy-should-an-ai-agent-have	Two sources are credited to "Anthropic" with no named author because the post lists none.	C070
+pilot20-opus	log ingest 20	how-much-autonomy-should-an-ai-agent-have+coding-agent-execution-boundaries	Authority means what credentials permit here, as in the execution-boundaries post, not the decision-rights sense of the human-approval post.	C074
+pilot20-opus	ingest 20 report	how-much-autonomy-should-an-ai-agent-have+coding-agent-execution-boundaries	Authority means what credentials permit here (matching the execution-boundaries post) but a person's decision rights in the human-approval post.	C074
+pilot20-opus	log ingest 16	how-process-sandboxes-containers-and-microvms-isolate-code	The intro promises to "explain how Codex sandboxes local commands" but the body never does.	C075
+pilot20-opus	lint report	how-process-sandboxes-containers-and-microvms-isolate-code	The Code Isolation intro promises to explain Codex sandboxing, but the body never does.	C075
+pilot20-opus	ingest 16 report	how-process-sandboxes-containers-and-microvms-isolate-code	The intro promises to explain how Codex sandboxes commands, but the body never does.	C075
+pilot20-opus	log ingest 16	how-process-sandboxes-containers-and-microvms-isolate-code	All ten references are References-only; Bolin's article maps to no claim.	C077
+pilot20-opus	ingest 16 report	how-process-sandboxes-containers-and-microvms-isolate-code	All 10 references appear only under References, so claim-to-source mappings are not stated; Bolin's article maps to no claim.	C077
+pilot20-opus	log ingest 16	how-process-sandboxes-containers-and-microvms-isolate-code	gVisor and Firecracker descriptions read like project self-descriptions, unattributed inline.	C080
+pilot20-opus	log ingest 16	how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands	The conclusion says the Codex post runs `cat` and a network probe under different profiles; the Codex post contains no such experiment.	C083
+pilot20-opus	lint report	how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands	The Code Isolation conclusion (line 119) says the Codex post runs `cat` and a network probe under different profiles; the Codex post has no code blocks and no such experiment.	C083
+pilot20-opus	ingest 16 report	how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands	The conclusion says the Codex post runs `cat` and a network probe, but the Codex post has no such experiment.	C083
+pilot20-opus	log lint	how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands	The isolation post claims a cat/network experiment the Codex post lacks.	C083
+pilot20-opus	ingest 4 report	how-to-build-a-reliable-coding-agent-harness	Dipongkor et al. is "to appear" at ICSME in References but "the ICSME 2026 paper" in the body.	C084
+pilot20-opus	log ingest 4	how-to-build-a-reliable-coding-agent-harness	Dipongkor is "to appear" in References but "the ICSME 2026 paper" in the body.	C084
+pilot20-opus	log ingest 4	how-to-build-a-reliable-coding-agent-harness	The token study's abstract and body give different multipliers (the post reports both).	C085
+pilot20-opus	log ingest 4	how-to-build-a-reliable-coding-agent-harness	Claude in the post's agent list may mean the model, not Claude Code.	C086
+pilot20-opus	ingest 4 report	how-to-build-a-reliable-coding-agent-harness	The post's list names "Claude", not "Claude Code", so it may mean the model.	C086
+pilot20-opus	log ingest 4	how-to-build-a-reliable-coding-agent-harness	CodeCompass has inconsistent rounded adoption figures (the post notes this).	C089
+pilot20-opus	ingest 13 report	human-approval-agent-workflows-evidence	The post gives no numbers for the habituation comment decline.	C094
+pilot20-opus	log ingest 13	human-approval-agent-workflows-evidence	The habituation comment decline has no numbers in the post.	C094
+pilot20-opus	ingest 13 report	human-approval-agent-workflows-evidence+coding-agent-execution-boundaries	Authority means a person's decision rights in the human-approval post but agent credentials in the execution-boundaries post.	C096
+pilot20-opus	lint report	human-approval-agent-workflows-evidence+coding-agent-execution-boundaries	Authority means credentials in one post and decision rights in another (flagged as framing difference, not conflict).	C096
+pilot20-opus	log ingest 13	human-approval-agent-workflows-evidence+coding-agent-execution-boundaries	Authority means a person's decision rights here vs agent credentials in the execution-boundaries post.	C096
+pilot20-opus	lint report	hype-check-on-loop-engineering	The hype check links Codex docs at developers.openai.com while later posts use learn.chatgpt.com; the wiki merged them without checking they are the same page.	C098
+pilot20-opus	log lint	hype-check-on-loop-engineering	The hype check's developers.openai.com Codex links are candidates for being stale.	C098
+pilot20-opus	log ingest 1	hype-check-on-loop-engineering	The post lists its 18 references only under References and never links them next to claims.	C099
+pilot20-opus	ingest 1 report	hype-check-on-loop-engineering	The post lists its 18 references only at the end and links none next to a claim, so claim-to-source mapping is not given by the post.	C099
+pilot20-opus	log ingest 1	hype-check-on-loop-engineering	The post lists all 18 references only under References and never links them next to claims; Zhou et al. (LATS) maps to no claim in the body.	C099
+pilot20-opus	ingest 1 report	hype-check-on-loop-engineering	The reference Zhou et al. (Language Agent Tree Search) supports nothing in the body.	C100
+pilot20-opus	log ingest 1	hype-check-on-loop-engineering	arXiv references list only a year, with no version or review status; many vendor docs are undated.	C101
+pilot20-opus	ingest 1 report	hype-check-on-loop-engineering	The arXiv references give only a year (no version, submission date, or review status) and most OpenAI, Anthropic and OWASP docs have no date, short of the blog's own reference rules.	C101
+pilot20-opus	log ingest 4	hype-check-on-loop-engineering+how-to-build-a-reliable-coding-agent-harness	The harness post's definition is broader than the hype check's and absorbs verification the hype check assigns to the loop.	C102
+pilot20-opus	ingest 4 report	hype-check-on-loop-engineering+how-to-build-a-reliable-coding-agent-harness	The two posts define "harness" differently: the harness post includes verification and the done decision in the harness, while the hype check gives those jobs to the loop.	C102
+pilot20-opus	lint report	hype-check-on-loop-engineering+how-to-build-a-reliable-coding-agent-harness	Harness scope differs between the hype check and the harness post (flagged as framing difference, not conflict).	C102
+pilot20-opus	ingest 7 report	why-git-worktrees-matter-coding-agents+hype-check-on-loop-engineering	The hype check calls worktrees a "safety boundary" and treats branch and worktree as alternatives; the worktree post separates them and says a worktree is "not a security sandbox."	C104
+pilot20-opus	log ingest 7	why-git-worktrees-matter-coding-agents+hype-check-on-loop-engineering	The hype check calls worktrees a "safety boundary" and pairs branch-or-worktree; the worktree post separates branch from worktree and says a worktree is not a security sandbox.	C104
+pilot20-opus	lint report	hype-check-on-loop-engineering+why-git-worktrees-matter-coding-agents	Worktree is a "safety boundary" in the hype check vs "not a security sandbox" in the worktree post (flagged as framing difference, not conflict).	C104
+pilot20-opus	ingest 2 report	hype-check-on-loop-engineering+your-code-looks-professional-can-you-explain-it	The two posts frame comprehension debt differently (loop metric vs diagnostic not yet validated) and neither links the other.	C105
+pilot20-opus	lint report	hype-check-on-loop-engineering+your-code-looks-professional-can-you-explain-it	Comprehension debt is framed as a loop metric in one post and a diagnostic in another (flagged as framing difference, not conflict).	C105
+pilot20-opus	log ingest 2	hype-check-on-loop-engineering+your-code-looks-professional-can-you-explain-it	The two posts frame comprehension debt differently (loop metric vs unvalidated diagnostic) and neither links the other.	C105
+pilot20-opus	ingest 14 report	intention-is-all-you-need	The References section covers only part of what the post cites; most sources are linked only inline and most titles are missing.	C106
+pilot20-opus	log ingest 14	intention-is-all-you-need	The References section is partial: Mozilla, METR, curl, Stack Overflow, MoMA and game press are inline only, and most source titles are not given.	C106
+pilot20-opus	ingest 14 report	intention-is-all-you-need	The post never names Anthropic as the maker of Claude Mythos Preview.	C107
+pilot20-opus	log ingest 14	intention-is-all-you-need	The post does not name Anthropic for Claude Mythos Preview.	C107
+pilot20-opus	log ingest 14	intention-is-all-you-need	GamesRadar URL slug says the devs "don't use generative AI" while the post presents ARC Raiders as a generative-AI example.	C109
+pilot20-opus	ingest 14 report	intention-is-all-you-need	The GamesRadar URL slug says the ARC Raiders developers "don't use generative AI," but the post treats the game as a generative-AI example.	C109
+pilot20-opus	log ingest 18	running-a-bot-without-access-to-personal-files	The body says "OpenBot published an advisory" but the reference credits Sniezka1927.	C113
+pilot20-opus	ingest 18 report	running-a-bot-without-access-to-personal-files	The body says "OpenBot published an advisory," but the reference credits the user Sniezka1927.	C113
+pilot20-opus	log ingest 18	running-a-bot-without-access-to-personal-files	All six references are References-only and bundle several URLs per line.	C115
+pilot20-opus	ingest 18 report	running-a-bot-without-access-to-personal-files	All six references appear only under References and several list 3-4 URLs on one line, so claim mapping is not stated.	C115
+pilot20-opus	log ingest 18	running-a-bot-without-access-to-personal-files	The installer is pinned to v0.81.0 but downloads the current release, so the expected 0.81.0 status output may go stale.	C117
+pilot20-opus	lint report	running-a-bot-without-access-to-personal-files	The OpenBot tutorial pins v0.81.0 but downloads the current release.	C117
+pilot20-opus	ingest 18 report	running-a-bot-without-access-to-personal-files	The installer is pinned to v0.81.0 but downloads the current release, so the expected status output may go out of date.	C117
+pilot20-opus	ingest 19 report	software-factory-with-github-actions	The post does not say that the template's completion filter was built by the factory itself.	C126
+pilot20-opus	log ingest 19	software-factory-with-github-actions	The template's completion filter appears to be the factory's own recorded output, which is inferred.	C126
+pilot20-opus	log ingest 19	software-factory-with-github-actions	Slug ("software factory with GitHub Actions") vs title ("... GitHub Issues and Actions").	C127
+pilot20-opus	log ingest 19	software-factory-with-github-actions	The four external factory articles (Warp, SonarSource, two Osmani) map to no claim in the body.	C130
+pilot20-opus	ingest 19 report	software-factory-with-github-actions	The four outside "software factory" articles (Warp, SonarSource, two by Osmani) back no claim in the body.	C130
+pilot20-opus	log ingest 19	software-factory-with-github-actions	Repair references are credited to "GitHub Software Factory," presumably the App.	C133
+pilot20-opus	ingest 19 report	software-factory-with-github-actions	The post does not mention pinning actions to commit SHAs.	C134
+pilot20-opus	log ingest 19	software-factory-with-github-actions+automating-weekly-sentry-triage-github-actions-copilot	The factory post agrees with the Sentry post on the GITHUB_TOKEN trigger caveat but resolves it with a GitHub App; it omits SHA pinning.	C137
+pilot20-opus	ingest 19 report	software-factory-with-github-actions+automating-weekly-sentry-triage-github-actions-copilot	The factory post and the Sentry post resolve the GITHUB_TOKEN trigger caveat differently (GitHub App vs manual handoff).	C137
+pilot20-opus	log ingest 17	the-cost-of-a-validated-task-with-ai-coding-agents	All references are References-only; Willison and the Gemini CLI transition map to no claim.	C139
+pilot20-opus	ingest 17 report	the-cost-of-a-validated-task-with-ai-coding-agents	Every source is listed under References only with no body links; Willison and the Gemini CLI announcement back no specific claim.	C139
+pilot20-opus	log ingest 17	the-cost-of-a-validated-task-with-ai-coding-agents	The API scenario implies about US$ 12.67 usage cost that the post does not state.	C141
+pilot20-opus	ingest 17 report	the-cost-of-a-validated-task-with-ai-coding-agents	The slug says "validated task," the title is "Which AI Coding Tool Should You Pay For?", and the body says "accepted task."	C143
+pilot20-opus	log ingest 17	the-cost-of-a-validated-task-with-ai-coding-agents	Slug says "validated task," title is "Which AI Coding Tool Should You Pay For?", body says "accepted task."	C143
+pilot20-opus	log ingest 17	the-cost-of-a-validated-task-with-ai-coding-agents	Unsourced figures: Artificial Analysis ("GPT-6 Luna," US$ 0.11-0.62/attempt), RUNTA/Baseten 27,280 runs, CursorBench, Spotify 90%, Copilot "98% more PRs and 91% more review time."	C144
+pilot20-opus	ingest 17 report	the-cost-of-a-validated-task-with-ai-coding-agents	Figures without inline sources: Artificial Analysis ("GPT-6 Luna"), RUNTA/Baseten, CursorBench, Spotify, and Copilot's "98% more PRs and 91% more review time."	C144
+pilot20-opus	ingest 17 report	the-cost-of-a-validated-task-with-ai-coding-agents+coding-agent-execution-boundaries	The feature table headed "Features mentioned for each tool" marks Copilot (CLI, cloud agent, MCP) and OpenCode (CLI) with ❌, contradicting earlier posts if read as feature claims.	C152
+pilot20-opus	log ingest 17	the-cost-of-a-validated-task-with-ai-coding-agents+coding-agent-execution-boundaries	Feature matrix headed "Features mentioned" marks Copilot ❌ for CLI, cloud agents, and MCP and OpenCode ❌ for CLI, contradicting earlier posts if read as feature claims.	C152
+pilot20-opus	log lint	the-cost-of-a-validated-task-with-ai-coding-agents+coding-agent-execution-boundaries	The buying-guide matrix marks Copilot CLI/cloud ❌ against the execution-boundaries post.	C152
+pilot20-opus	lint report	the-cost-of-a-validated-task-with-ai-coding-agents+coding-agent-execution-boundaries	The buying guide's "Features mentioned for each tool" matrix marks Copilot with ❌ for CLI and cloud agents, while the execution-boundaries post covers Copilot CLI sandboxes and the Copilot cloud agent.	C152
+pilot20-opus	lint report	the-cost-of-a-validated-task-with-ai-coding-agents+coding-agent-execution-boundaries	The buying-guide matrix's Cursor CLI and MCP cells have the same kind of problem as the Copilot cells.	C153
+pilot20-opus	ingest 11 report	turning-unknown-duplication-into-solid-architecture	The slug and the title differ.	C155
+pilot20-opus	log ingest 11	turning-unknown-duplication-into-solid-architecture	Slug ("unknown duplication") differs from title ("636 Code Clones").	C155
+pilot20-opus	log ingest 11	turning-unknown-duplication-into-solid-architecture	References are bare titles with no dates or authors; pnpm dlx docs map to no inline claim.	C158
+pilot20-opus	ingest 11 report	turning-unknown-duplication-into-solid-architecture	The post does not say which coding agent it used.	C159
+pilot20-opus	log ingest 11	turning-unknown-duplication-into-solid-architecture	The post does not name the coding agent used.	C159
+pilot20-opus	log ingest 11	turning-unknown-duplication-into-solid-architecture	Refactoring is linked inline via an Amazon short link but under References via martinfowler.com.	C160
+pilot20-opus	ingest 11 report	turning-unknown-duplication-into-solid-architecture	The Refactoring book has an Amazon link in the body and a martinfowler.com link under References.	C160
+pilot20-opus	ingest 11 report	turning-unknown-duplication-into-solid-architecture+how-to-build-a-reliable-coding-agent-harness	The post aims for 168 classified clones, not zero, which may clash with the harness post's "duplication trajectories" metric.	C166
+pilot20-opus	log ingest 11	turning-unknown-duplication-into-solid-architecture+how-to-build-a-reliable-coding-agent-harness	The post says a nonzero, classified clone count is the goal, which may be in tension with the harness post's "duplication trajectories" metric.	C166
+pilot20-opus	ingest 3 report	what-happens-when-you-run-uv-run-fastapi-dev	The CLI reference's description mentions a pyproject.toml entrypoint that the post body never explains.	C167
+pilot20-opus	log ingest 3	what-happens-when-you-run-uv-run-fastapi-dev	The FastAPI CLI reference mentions a pyproject.toml entrypoint the body never explains.	C167
+pilot20-opus	log ingest 3	what-happens-when-you-run-uv-run-fastapi-dev	The inline uv docs home link is not in References.	C168
+pilot20-opus	ingest 3 report	what-happens-when-you-run-uv-run-fastapi-dev	The post links the uv docs home page in the text, but that link is not in its References.	C168
+pilot20-opus	lint report	what-happens-when-you-run-uv-run-fastapi-dev	The FastAPI post says Gunicorn's UvicornWorker was "dropped in newer Uvicorn versions" without naming a version.	C169
+pilot20-opus	log lint	what-happens-when-you-run-uv-run-fastapi-dev	The Gunicorn UvicornWorker claim is a candidate for being stale.	C169
+pilot20-opus	log ingest 3	what-happens-when-you-run-uv-run-fastapi-dev	The Gunicorn UvicornWorker class "dropped in newer Uvicorn versions" is given with no version.	C169
+pilot20-opus	ingest 3 report	what-happens-when-you-run-uv-run-fastapi-dev	The claim that Gunicorn's UvicornWorker was "dropped in newer Uvicorn versions" names no version.	C169
+pilot20-opus	ingest 3 report	what-happens-when-you-run-uv-run-fastapi-dev	The references list no authors or dates, and two link to GitHub master branches whose content can change.	C171
+pilot20-opus	log ingest 3	what-happens-when-you-run-uv-run-fastapi-dev	References list no authors or dates, and two source links point at GitHub master branches.	C171
+pilot20-opus	log ingest 7	why-git-worktrees-matter-coding-agents	pubDate is 2026-08-14 but the post says tool docs were checked "on August 16, 2026."	C172
+pilot20-opus	ingest 7 report	why-git-worktrees-matter-coding-agents	The post's pubDate is 2026-08-14 but it says the tool docs were checked "on August 16, 2026."	C172
+pilot20-opus	log lint	why-git-worktrees-matter-coding-agents	Worktree post has "August 16" check date after pubDate 08-14.	C172
+pilot20-opus	log ingest 7	why-git-worktrees-matter-coding-agents	Git 2.5/2.23 dates come from the body, not References.	C175
+pilot20-opus	ingest 7 report	why-git-worktrees-matter-coding-agents	Claude Code desktop and Git repository layout appear only in the References list, so what they support is not stated by the post.	C176
+pilot20-opus	log ingest 7	why-git-worktrees-matter-coding-agents	Claude Code desktop and Git repository layout appear only in References; the glossary is named but not linked.	C176
+pilot20-opus	log ingest 7	why-git-worktrees-matter-coding-agents	SWE-agent lists NeurIPS 2024 and no arXiv version; Geng lists v2 with no review status.	C177
+pilot20-opus	log ingest 5	writing-code-coding-agents-can-navigate	The slug and title differ (slug writing-code-coding-agents-can-navigate, title "How to Write Navigable Code for Coding Agents").	C179
+pilot20-opus	ingest 5 report	writing-code-coding-agents-can-navigate	The slug and the title differ.	C179
+pilot20-opus	ingest 5 report	writing-code-coding-agents-can-navigate	The "In my experience" claim that a focused review works better is the author's own and is not backed by evidence.	C180
+pilot20-opus	log ingest 5	writing-code-coding-agents-can-navigate	The "In my experience" claim about focused review is the author's, not cited.	C180
+pilot20-opus	ingest 5 report	writing-code-coding-agents-can-navigate+how-to-build-a-reliable-coding-agent-harness	Bai et al. has no "version 2" in the navigable-code post but the harness post lists it.	C181
+pilot20-opus	log ingest 5	writing-code-coding-agents-can-navigate+how-to-build-a-reliable-coding-agent-harness	Bai et al. lacks "version 2" in the navigable-code post but has it in the harness post.	C181
+pilot20-opus	ingest 5 report	writing-code-coding-agents-can-navigate+how-to-build-a-reliable-coding-agent-harness	Le et al.'s score appears as "87.3" in the navigable-code post and "87.3%" on the harness post page.	C182
+pilot20-opus	log ingest 5	writing-code-coding-agents-can-navigate+how-to-build-a-reliable-coding-agent-harness	Le et al.'s score is "87.3" in the navigable-code post vs "87.3%" in the harness post page.	C182
+pilot20-opus	ingest 2 report	your-code-looks-professional-can-you-explain-it	Tang is listed with a conference alongside an arXiv link, and the post does not make clear whether that means published or only accepted.	C184
+pilot20-opus	log ingest 2	your-code-looks-professional-can-you-explain-it	The eye-tracking claim could come from Al Madi or Tang.	C185
+pilot20-opus	ingest 2 report	your-code-looks-professional-can-you-explain-it	The eye-tracking claim could come from either Al Madi or Tang; the post does not say which.	C185
+pilot20-opus	ingest 2 report	your-code-looks-professional-can-you-explain-it	References appear only in the end list; the body names only Ahmad and Barke, so the other ten claim-to-source mappings are not stated by the post.	C186
+pilot20-opus	log ingest 2	your-code-looks-professional-can-you-explain-it	Only Ahmad and Barke are named in the body, so other reference mappings are not stated by the post.	C186
+pilot20-opus	log ingest 2	your-code-looks-professional-can-you-explain-it	Kruchten and Risko map to no body claim.	C188
+pilot20-opus	ingest 2 report	your-code-looks-professional-can-you-explain-it	Kruchten and Risko references do not back any claim in the body.	C188
+r1-haiku	log ingest 3	how-codex-sandboxes-local-commands	The post gives no version for the profile or backend claims.	C029
+r1-haiku	ingest 3 report	how-codex-sandboxes-local-commands	The post says an approval 'can broaden' an action for a session while saying approval policy does not change the sandbox, with no mechanism explained.	C030
+r1-haiku	lint report	how-codex-sandboxes-local-commands	An approval 'does not weaken or strengthen' the sandbox yet can 'broaden' a session's action, with no mechanism given.	C030
+r1-haiku	log lint	how-codex-sandboxes-local-commands	Codex approval 'broaden' sentence conflicts with the claim that approval does not change the sandbox.	C030
+r1-haiku	log ingest 3	how-codex-sandboxes-local-commands	An approval 'can broaden' an action for a session while not changing the sandbox, mechanism not explained.	C030
+r1-haiku	log ingest 3	how-codex-sandboxes-local-commands	The post cites OpenAI Permissions docs, Agent approvals docs and 0.171.0 release notes but ties no claim to them.	C032
+r1-haiku	ingest 3 report	how-codex-sandboxes-local-commands	The Bolin article and three OpenAI docs are referenced but not linked inline.	C032
+r1-haiku	ingest 3 report	how-codex-sandboxes-local-commands	No version is given for profile or backend behaviour; the 0.171.0 release is cited but tied to no claim.	C033
+r1-haiku	ingest 3 report	how-codex-sandboxes-local-commands	Precedence between default_permissions, sandbox_mode and managed requirements is only partly given.	C034
+r1-haiku	log ingest 3	how-codex-sandboxes-local-commands	default_permissions vs sandbox_mode precedence is partial.	C034
+r1-haiku	log ingest 3	how-codex-sandboxes-local-commands	The Windows MXC transition has no date.	C036
+r1-haiku	lint report	how-codex-sandboxes-local-commands+how-process-sandboxes-containers-and-microvms-isolate-code	Neither the Codex post nor the host-sandbox post links Bolin inline, so Codex claims cannot be traced to it.	C037
+r1-haiku	ingest 6 report	how-much-autonomy-should-an-ai-agent-have	'Authority' is used to mean permission granted to the system in one place and who may decide in another.	C062
+r1-haiku	log ingest 6	how-much-autonomy-should-an-ai-agent-have	'Authority' means permission in the post but who may decide in another page.	C062
+r1-haiku	ingest 6 report	how-much-autonomy-should-an-ai-agent-have	The six-decision taxonomy and five measures are the post's own framework; the order-support case and USD 240 example are hypothetical.	C063
+r1-haiku	log ingest 6	how-much-autonomy-should-an-ai-agent-have	The post's framework is not an external finding; no empirical results are reported, and the order-support and cost figures are hypothetical.	C063
+r1-haiku	ingest 6 report	how-much-autonomy-should-an-ai-agent-have	Six references are not linked in the body.	C064
+r1-haiku	log ingest 6	how-much-autonomy-should-an-ai-agent-have	Six references are not linked in the body.	C064
+r1-haiku	ingest 6 report	how-much-autonomy-should-an-ai-agent-have	The post's approval-placement rule is a design judgment that Chen et al. neither support nor reject.	C072
+r1-haiku	log ingest 6	how-much-autonomy-should-an-ai-agent-have	Approval-placement advice is not tested against Chen et al.	C072
+r1-haiku	log ingest 2	how-process-sandboxes-containers-and-microvms-isolate-code	The post promises a Codex example but gives no Codex mechanism.	C075
+r1-haiku	ingest 2 report	how-process-sandboxes-containers-and-microvms-isolate-code	The post promises a Codex example but gives no Codex mechanism; the only detail is a companion post.	C075
+r1-haiku	log ingest 2	how-process-sandboxes-containers-and-microvms-isolate-code	The post uses 'host' for three different machines.	C076
+r1-haiku	ingest 2 report	how-process-sandboxes-containers-and-microvms-isolate-code	The post uses 'host' for three different machines.	C076
+r1-haiku	ingest 2 report	how-process-sandboxes-containers-and-microvms-isolate-code	The post has no inline external links, so source-to-claim mappings are inferred.	C077
+r1-haiku	log ingest 2	how-process-sandboxes-containers-and-microvms-isolate-code	The post has no inline external links; source-to-claim mappings are inferred.	C077
+r1-haiku	ingest 2 report	how-process-sandboxes-containers-and-microvms-isolate-code	Versions are missing for gVisor, Docker Desktop and Firecracker, and the Directfs default is unstated.	C078
+r1-haiku	log ingest 2	how-process-sandboxes-containers-and-microvms-isolate-code	Versions are missing for gVisor, Docker Desktop, and Firecracker, and Directfs default is not stated.	C078
+r1-haiku	log ingest 2	how-process-sandboxes-containers-and-microvms-isolate-code	Dates for seven references are not listed.	C079
+r1-haiku	ingest 2 report	how-process-sandboxes-containers-and-microvms-isolate-code	Dates are not listed for seven references.	C079
+r1-haiku	log lint	how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands	The host-sandbox post's cat/network probe description of the Codex post is a misdescription.	C083
+r1-haiku	lint report	how-process-sandboxes-containers-and-microvms-isolate-code	The post says the Codex post 'runs cat and a network probe,' but the Codex post has no such example.	C083
+r1-haiku	ingest 1 report	human-approval-agent-workflows-evidence	Yan's sentence about 20.1 percentage points fewer out-of-scope actions blocked does not state its direction.	C090
+r1-haiku	log ingest 1	human-approval-agent-workflows-evidence	Yan's sentence about 20.1 percentage points fewer out-of-scope actions blocked is ambiguous in direction.	C090
+r1-haiku	log lint	human-approval-agent-workflows-evidence	Yan 20.1-point direction is unclear.	C090
+r1-haiku	lint report	human-approval-agent-workflows-evidence	Yan's '20.1 percentage points fewer ... blocked' is directionally ambiguous.	C090
+r1-haiku	ingest 1 report	human-approval-agent-workflows-evidence	Yu et al. is described as accepted at a workshop and Park et al. as under review, not published.	C092
+r1-haiku	log ingest 1	human-approval-agent-workflows-evidence	Yu et al. is accepted at a workshop, not published; Park et al. is under review.	C092
+r1-haiku	ingest 1 report	human-approval-agent-workflows-evidence	The stage table is the author's mapping rather than Park et al.'s.	C095
+r1-haiku	ingest 5 report	running-a-bot-without-access-to-personal-files	The post has many untested commands in its walkthrough steps.	C112
+r1-haiku	log ingest 5	running-a-bot-without-access-to-personal-files	The post cites OWASP, OpenBot and Lima references without inline links.	C115
+r1-haiku	ingest 5 report	running-a-bot-without-access-to-personal-files	OpenBot's installer is pinned to v0.81.0 but the script fetches the current release, so the pin does not cover the binary.	C117
+r1-haiku	lint report	running-a-bot-without-access-to-personal-files	OpenBot installer is pinned to v0.81.0 but the script fetches the current release.	C117
+r1-haiku	log ingest 5	running-a-bot-without-access-to-personal-files	OpenBot's installer is pinned to v0.81.0 but the script fetches the current release; the pin covers the script, not the binary.	C117
+r1-haiku	ingest 5 report	running-a-bot-without-access-to-personal-files	The Lima login code goes to 'your own mail client' while the post also says to avoid the personal mailbox; the receiving mailbox is unclear.	C119
+r1-haiku	log ingest 5	running-a-bot-without-access-to-personal-files	The Lima login code goes to 'your own mail client' while the post says to avoid the personal mailbox; unclear which mailbox.	C119
+r1-haiku	lint report	running-a-bot-without-access-to-personal-files	The login code goes to 'your own mail client' but the post says to keep the personal mailbox out; the receiving mailbox is never named.	C119
+r1-haiku	log lint	running-a-bot-without-access-to-personal-files	Bot post login mailbox is unclear.	C119
+r1-haiku	log ingest 5	running-a-bot-without-access-to-personal-files	The Lima guest is a full VM, not a Firecracker-style microVM, though the table says 'VM or microVM.'	C121
+r1-haiku	ingest 5 report	running-a-bot-without-access-to-personal-files	The Lima guest is a full VM on the vz backend, not a microVM, though the post's table says 'VM or microVM.'	C121
+r1-haiku	log ingest 5	running-a-bot-without-access-to-personal-files	The 'Free' model's provider and data terms are not stated.	C122
+r1-haiku	ingest 5 report	running-a-bot-without-access-to-personal-files	The 'Free' model's provider and data terms are not stated.	C122
+r1-haiku	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	Willison appears only in the reference list.	C138
+r1-haiku	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	Willison and the Gemini-to-Antigravity transition appear only in the references, not the body.	C139
+r1-haiku	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	The API route's US$ 28.67 does not follow from its inputs (28 min x 40 at US$ 50/h over 33 accepted gives US$ 28.28); about US$ 12.8 is unexplained.	C140
+r1-haiku	log lint	the-cost-of-a-validated-task-with-ai-coding-agents	API route cost 28.28 computed vs 28.67 shown.	C140
+r1-haiku	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	API route cost US$ 28.67 does not follow from stated inputs (28 min x 40 x US$ 50/h / 33 = 28.28) and no usage or infrastructure cost is stated.	C140
+r1-haiku	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	The API route's US$ 28.67 does not follow from its inputs (28.28 computed) and no usage cost is given for that route.	C140
+r1-haiku	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	The post's file slug and frontmatter title differ.	C143
+r1-haiku	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	Frontmatter title ('Which AI Coding Tool Should You Pay For?') differs from the file slug.	C143
+r1-haiku	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	Artificial Analysis, RUNTA/Baseten, CursorBench and Spotify appear in the body without reference entries.	C144
+r1-haiku	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	Artificial Analysis, RUNTA/Baseten, CursorBench and Spotify are cited in the body without reference entries.	C144
+r1-haiku	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	Artificial Analysis, CursorBench, RUNTA/Baseten and Spotify have no reference entries; Artificial Analysis and Spotify appear once each in the body.	C144
+r1-haiku	log lint	the-cost-of-a-validated-task-with-ai-coding-agents	Copilot 98%/91% is unsourced.	C145
+r1-haiku	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	Copilot's '98% more PRs and 91% more review time' has no source.	C145
+r1-haiku	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	Copilot's '98% more PRs and 91% more review time' has no source.	C145
+r1-haiku	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	Copilot's '98% more PRs and 91% more review time' has no source; Cui et al. gives 26%.	C145
+r1-haiku	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	The cost post's figures for harness/model/subscription are unsourced.	C150
+r1-haiku	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	The Gemini CLI to Antigravity transition is referenced but not explained.	C151
+r1-opus	ingest 3 report	how-codex-sandboxes-local-commands	The post says an approval does not change the sandbox but also that it can broaden the available action for a session, without explaining how.	C030
+r1-opus	lint report	how-codex-sandboxes-local-commands	The post says an approval policy "does not weaken or strengthen the OS sandbox" (line 21) but also that an approval "can broaden the available action" (line 27).	C030
+r1-opus	log ingest 3	how-codex-sandboxes-local-commands	The post says approvals do not change the sandbox yet "can broaden the available action for a session"; mechanism unexplained.	C030
+r1-opus	log lint	how-codex-sandboxes-local-commands	Tension in the Codex post between approval not changing the sandbox and approval broadening the action.	C030
+r1-opus	log ingest 3	how-codex-sandboxes-local-commands	All four references are only under References; release 0.171.0 supports no identifiable claim.	C032
+r1-opus	ingest 3 report	how-codex-sandboxes-local-commands	All four references appear only under References, so which claim each supports is not shown; release 0.171.0 backs no identifiable claim.	C032
+r1-opus	log ingest 6	how-much-autonomy-should-an-ai-agent-have	Only Parasuraman and tau-bench are named in the body; the other four references are not tied to claims.	C064
+r1-opus	ingest 6 report	how-much-autonomy-should-an-ai-agent-have	Only Parasuraman and tau-bench are named in the body; the other four references are not tied to claims.	C064
+r1-opus	ingest 6 report	how-much-autonomy-should-an-ai-agent-have	The post links to no other blog post.	C067
+r1-opus	log ingest 6	how-much-autonomy-should-an-ai-agent-have	The post links no other blog post.	C067
+r1-opus	log ingest 6	how-much-autonomy-should-an-ai-agent-have	The contract section has two near-duplicate lead-in sentences.	C068
+r1-opus	lint report	how-much-autonomy-should-an-ai-agent-have	Two near-duplicate lead-ins (lines 52 and 54) and "The diagram, actually, shows" (line 99) are editing leftovers.	C068
+r1-opus	ingest 6 report	how-much-autonomy-should-an-ai-agent-have	Two near-duplicate sentences introduce the contract table.	C068
+r1-opus	ingest 6 report	how-much-autonomy-should-an-ai-agent-have	The sentence "The diagram, actually, shows" reads like an editing leftover.	C069
+r1-opus	log ingest 6	how-much-autonomy-should-an-ai-agent-have	The diagram, actually, shows reads like a revision leftover.	C069
+r1-opus	log lint	how-much-autonomy-should-an-ai-agent-have	The autonomy post has editing leftovers.	C069
+r1-opus	ingest 2 report	how-process-sandboxes-containers-and-microvms-isolate-code	The intro says the post will explain how Codex sandboxes local commands, but the body sends readers to a separate post.	C075
+r1-opus	log ingest 2	how-process-sandboxes-containers-and-microvms-isolate-code	The intro promises to explain Codex sandboxing but defers it to another post.	C075
+r1-opus	log ingest 2	how-process-sandboxes-containers-and-microvms-isolate-code	All ten references appear only under References, never inline.	C077
+r1-opus	ingest 2 report	how-process-sandboxes-containers-and-microvms-isolate-code	All ten references are listed only under References, never next to a claim.	C077
+r1-opus	lint report	how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands	Line 119 of the sandbox post says the Codex post runs cat and a network probe under different profiles; the Codex post has no cat or curl.	C083
+r1-opus	log lint	how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands	The sandbox post misdescribes the Codex post (cat/network probe).	C083
+r1-opus	log ingest 3	how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands	The sandbox post describes the Codex post as running cat and a network probe under different profiles; the Codex post has no such experiment.	C083
+r1-opus	ingest 3 report	how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands	The sandbox post says the Codex post runs cat and a network probe under different profiles; the Codex post has no such experiment.	C083
+r1-opus	lint report	human-approval-agent-workflows-evidence+how-process-sandboxes-containers-and-microvms-isolate-code+how-codex-sandboxes-local-commands+the-cost-of-a-validated-task-with-ai-coding-agents+running-a-bot-without-access-to-personal-files+how-much-autonomy-should-an-ai-agent-have	Every ingested post lists references only under ## References and never links them near the claim, which AGENTS.md requires.	C097
+r1-opus	ingest 5 report	running-a-bot-without-access-to-personal-files	All references appear only under References, and several documents are grouped into one reference entry.	C115
+r1-opus	log ingest 5	running-a-bot-without-access-to-personal-files	References appear only under References.	C115
+r1-opus	lint report	running-a-bot-without-access-to-personal-files	OpenBot 0.81.0 installer is pinned to that version but downloads the current release.	C117
+r1-opus	ingest 5 report	running-a-bot-without-access-to-personal-files	The installer is pinned to v0.81.0 but downloads the current release, so OpenBot version claims can drift.	C117
+r1-opus	log ingest 5	running-a-bot-without-access-to-personal-files	The installer pinned to v0.81.0 downloads the current release, so version claims may drift.	C117
+r1-opus	log ingest 5	running-a-bot-without-access-to-personal-files	The recommended outbound-destination control is not demonstrated; the tutorial keeps internet on.	C120
+r1-opus	ingest 5 report	running-a-bot-without-access-to-personal-files	The post recommends controlling outbound traffic for sensitive tasks, but the tutorial keeps internet access on and does not show it.	C120
+r1-opus	log ingest 5	running-a-bot-without-access-to-personal-files	The post says --set disables "four routes from the guest to the host", but two act host-to-guest (SSH keys, proxy env).	C124
+r1-opus	lint report	running-a-bot-without-access-to-personal-files	Line 98 says --set disables "four routes from the guest to the host", but two go host to guest.	C124
+r1-opus	ingest 5 report	running-a-bot-without-access-to-personal-files	The post says --set disables "four routes from the guest to the host", but two of the four act from host to guest (SSH keys, proxy variables).	C124
+r1-opus	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	Willison is listed under References but no claim in the post cites it.	C138
+r1-opus	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	The post never uses Willison in the body although Willison is referenced.	C138
+r1-opus	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	Willison is referenced but never cited in the body.	C138
+r1-opus	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	The chart gives no usage cost for the API route.	C141
+r1-opus	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	The API-route usage cost in the chart is unstated.	C141
+r1-opus	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	Slug says "validated task" but title and body say "accepted".	C143
+r1-opus	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	The slug says "validated" but the post says "accepted" throughout.	C143
+r1-opus	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	The slug uses "validated" while the title and body say "accepted".	C143
+r1-opus	log lint	the-cost-of-a-validated-task-with-ai-coding-agents	Cost post claims lack reference entries.	C144
+r1-opus	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	The Artificial Analysis, RUNTA/Baseten, CursorBench and Spotify claims (lines 71-77) have no reference entries.	C144
+r1-opus	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	Claims from Artificial Analysis, RUNTA/Baseten, CursorBench, Spotify and the Copilot "98% more PRs, 91% more review time" figure have no reference entries.	C144
+r1-opus	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	The post cites Artificial Analysis, RUNTA/Baseten, CursorBench, Spotify and a Copilot figure (98% more PRs, 91% more review time) with no entry under References.	C144
+r1-opus	log lint	the-cost-of-a-validated-task-with-ai-coding-agents	Copilot 98%/91% is unreferenced and differs from Cui 26%.	C145
+r1-opus	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	Line 135 says "98% more PRs and 91% more review time" with no reference; the only Copilot study cited (Cui et al., line 61) gives about 26%.	C145
+r1-opus	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	The Copilot figure "98% more PRs, 91% more review time" conflicts with the 26% from Cui et al.	C145
+r1-opus	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	The Copilot 98%/91% figure conflicts in magnitude with Cui et al.'s 26%.	C145
+r1-opus	ingest 4 report	the-cost-of-a-validated-task-with-ai-coding-agents	The feature table is titled "features mentioned", so a cross probably means not mentioned rather than not available; Gemini CLI is marked as lacking CLI.	C146
+r1-opus	log ingest 4	the-cost-of-a-validated-task-with-ai-coding-agents	The feature matrix is "features mentioned", so a cross likely means not mentioned (Gemini CLI marked no CLI).	C146
+r1-opus	lint report	the-cost-of-a-validated-task-with-ai-coding-agents	Plan prices for Cursor, Claude Code, Copilot, OpenCode, Antigravity and Codex (post dated 2026-11-25) may be stale; the post itself says prices "change quickly".	C148
+r1-opus	lint report	the-cost-of-a-validated-task-with-ai-coding-agents+how-codex-sandboxes-local-commands	The post does not say whether the Gemini CLI to Antigravity CLI move or Codex's move to MXC on Windows is finished.	C154
